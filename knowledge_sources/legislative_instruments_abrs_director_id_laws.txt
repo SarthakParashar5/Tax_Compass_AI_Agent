@@ -1,0 +1,364 @@
+# Legislative instruments
+## Australian Business Registry Services
+
+### LI 2023/1 . Corporations Act 2001
+Legislative Instrument
+I, Chris Jordan, Commissioner of Taxation, in my capacity as the Registrar make the following legislative instrument.
+1 Name
+This instrument is the Corporations (Eligible Officer Exclusion - non-individuals and resigned directors) Determination 2023.
+2 Commencement
+(1) Each provision of this instrument specified in column 1 of the table commences, or is taken to have commenced, in accordance with column 2 of the table. Any other statement in column 2 has effect according to its terms.
+Commencement information
+Column 1 Column 2 Column 3
+Provisions Commencement Date/Details
+1. The whole of this instrument 1 December 2022.  
+Note: This table relates only to the provisions of this instrument as originally made. It will not be amended to deal with any later amendments of this instrument.
+(2) Any information in column 3 of the table is not part of this instrument. Information may be inserted in this column, or information in it may be edited, in any published version of this instrument.
+3 Authority
+This instrument is made under subsection 1272B(3) of the Corporations Act 2001.
+4 Classes of persons who are not eligible officers
+(1) For the purposes of subsection 1272B(3) of the Corporations Act 2001, the classes of persons specified in subsections (2) and (3) are not eligible officers.
+(2) A person who:
+(a)
+was:
+(i)
+an eligible officer, within the meaning of the Corporations Act 2001, immediately before 4 April 2021; or
+(ii)
+not an eligible officer immediately before 4 April 2021, but became an eligible officer between 4 April 2021 and 31 October 2021; and
+(b)
+does not hold any role as an appointed director or alternate director acting in that capacity (regardless of the name given to that position) of a company, a body corporate that is a registered Australian body, a registered foreign company, or an Aboriginal and Torres Strait Islander corporation after 30 November 2022; and
+(c)
+does not have a director identification number.
+(3) A person who:
+(a)
+would otherwise be an eligible officer within the meaning of the Corporations Act 2001; and
+(b)
+is not an individual.
+5 Class of persons who are not eligible officers for the period 4 April 2021 to 30 November 2022
+(1) For the purposes of subsection 1272B(3) of the Corporations Act 2001, the class of persons specified in subsection (2) are not eligible officers for the period 4 April 2021 to 30 November 2022.
+(2) A person who:
+(a)
+was:
+(i)
+an eligible officer, within the meaning of the Corporations Act 2001, immediately before 4 April 2021; or
+(ii)
+not an eligible officer immediately before 4 April 2021, but became an eligible officer between 4 April 2021 and 31 October 2021; and
+(b)
+stopped holding any role as an appointed director or alternate director acting in that capacity (regardless of the name given to that position) of a company, a body corporate that is a registered Australian body, a registered foreign company, or an Aboriginal and Torres Strait Islander corporation prior to 1 December 2022; and
+(c)
+does not have a director identification number.
+
+### LI 2023/2 . Corporations (Aboriginal and Torres Strait Islander) Act 2006
+Legislative Instrument
+I, Chris Jordan, Commissioner of Taxation, in my capacity as the Commonwealth Registrar make the following legislative instrument.
+1 Name
+This instrument is the Corporations (Aboriginal and Torres Strait Islander) (Eligible Officer Exclusion - resigned directors) Determination 2023.
+2 Commencement
+(1) Each provision of this instrument specified in column 1 of the table commences, or is taken to have commenced, in accordance with column 2 of the table. Any other statement in column 2 has effect according to its terms.
+Commencement information
+Column 1 Column 2 Column 3
+Provisions Commencement Date/Details
+1. The whole of this instrument The day after this instrument is registered.  
+Note: This table relates only to the provisions of this instrument as originally made. It will not be amended to deal with any later amendments of this instrument.
+(2) Any information in column 3 of the table is not part of this instrument. Information may be inserted in this column, or information in it may be edited, in any published version of this instrument.
+3 Authority
+This instrument is made under subsection 308-15(3) of the Corporations (Aboriginal and Torres Strait Islander) Act 2006.
+4 Definitions
+In this instrument:
+registered Australian body has the same meaning as in the Corporations Act 2001.
+registered foreign company has the same meaning as in the Corporations Act 2001.
+Note: Terms used in this instrument that are defined in the Corporations (Aboriginal and Torres Strait Islander) Act 2006 have the same meaning as in that Act.
+5 Class of persons who are not eligible officers
+(1) For the purposes of subsection 308-15(3) of the Corporations (Aboriginal and Torres Strait Islander) Act 2006, the class of persons specified in subsection (2) are not eligible officers.
+(2) A person who:
+(a)
+was:
+(i)
+an eligible officer, within the meaning of the Corporations (Aboriginal and Torres Strait Islander) Act 2006, immediately before 4 April 2021; or
+(ii)
+not an eligible officer immediately before 4 April 2021, but became an eligible officer between 4 April 2021 and 31 October 2022; and
+(b)
+does not hold any role as an appointed director or an alternate director acting in that capacity (regardless of the name given to that role) of an Aboriginal and Torres Strait Islander corporation, a company, a body corporate that is a registered Australian body or registered foreign company after 30 November 2023; and
+(c)
+does not have a director identification number.
+6 Class of persons who are not eligible officers for the period 4 April 2021 to 30 November 2023
+(1) For the purposes of subsection 308-15(3) of the Corporations (Aboriginal and Torres Strait Islander) Act 2006, the class of persons specified in subsection (2) are not eligible officers for the period 4 April 2021 to 30 November 2023.
+(2) A person who:
+(a)
+was:
+(i)
+an eligible officer, within the meaning of the Corporations (Aboriginal and Torres Strait Islander) Act 2006, immediately before 4 April 2021; or
+(ii)
+not an eligible officer immediately before 4 April 2021, but became an eligible officer between 4 April 2021 and 31 October 2022; and
+(b)
+stopped holding any role as an appointed director or an alternate director acting in that capacity (regardless of the name given to that role) of an Aboriginal and Torres Strait Islander corporation, a company, a body corporate that is a registered Australian body or registered foreign company prior to 1 December 2023; and
+(c)
+does not have a director identification number.
+
+### LI 2022/4 . Corporations Act 2001; Commonwealth Registers Act 2020
+Legislative Instrument
+I, Chris Jordan, Commissioner of Taxation, in my capacity as the Registrar, make this instrument under the following provisions:
+•
+section 1270G of the Corporations Act 2001 for the purposes of Part 9.1A of the Corporations Act 2001; and
+•
+section 13 of the Commonwealth Registers Act 2020 for the purposes of Part 6-7A of the Corporations (Aboriginal and Torres Strait Islander) Act 2006.
+1. Name of instrument
+This data standard is the Director Identification Number Laws (Application) Data Standard 2022.
+2. Commencement
+This instrument commences on the day after it is registered on the Federal Register of Legislation.
+3. Application
+This instrument is made under section 1270G of the Corporations Act 2001 and section 13 of the Commonwealth Registers Act 2020 and provides for a data standard relating to the application for director ID for the purpose of subsection 1272A(4) of the Corporations Act 2001 and subsection 308-10(4) of the Corporations (Aboriginal and Torres Strait Islander) Act 2006.
+4. Definitions
+Note: Paragraph 13(1)(b) of the Legislation Act 2003 has the effect that expressions have the same meaning in this instrument as in the Commonwealth Registers Act 2020, Corporations Act 2001 and the Corporations (Aboriginal and Torres Strait Islander) Act 2006 as in force from time to time.
+In this instrument:
+director ID means director identification number.
+director ID information means all protected information collected in connection with the functions or powers of the Registrar under Part 9.1A of the Corporations Act 2001 and Part 6-7A of the Corporations (Aboriginal and Torres Strait Islander) Act 2006 including but not limited to, the director ID, information collected in an application for a director ID under section 1272A of the Corporations Act 2001 or section 308-10 of the Corporations (Aboriginal and Torres Strait Islander) Act 2006, and updated or corrected information in respect of the individual provided to the Registrar.
+eligible officer
+(a)
+has the same meaning as in section 1272B of the Corporations Act 2001 for a director ID application made under that Act; and
+(b)
+has the same meaning as in section 308-15 of the Corporations (Aboriginal and Torres Strait Islander) Act 2006 for a director ID application made under that Act.
+individual has the same meaning as in the Acts Interpretation Act 1901.
+Registrar means the Commonwealth body appointed under:
+(a)
+section 1270 of the Corporations Act 2001; and
+(b)
+section 6 of the Commonwealth Registers Act 2020 and referred to as the Commonwealth Registrar under section 694-120 of the Corporations (Aboriginal and Torres Strait Islander) Act 2006.
+5. What information may be required, requested and collected
+(1) For the purposes of giving an individual a director ID or to update that individual's director ID information the Registrar may require and collect the following information:
+(a)
+the individual's names and any former names;
+(b)
+the individual's addresses and any former addresses;
+(c)
+contact details; and
+(d)
+the individual's date and place of birth.
+(2) For the purposes of giving an individual a director ID or to update that individual's director ID information the Registrar may request, but not compel, the individual's tax file number.
+(3) For the purpose of establishing a person's identity the Registrar may request and collect identity documents or information evidencing the individual's identity.
+(4) If the Registrar is not satisfied that the individual's identity has been established from the information provided, the Registrar may request and collect other information necessary to establish the individual's identity.
+(5) If the:
+(a)
+individual is unable to provide the information required or requested under subsections 5(1), (2) and (3) of this instrument; and
+(b)
+Registrar considers it reasonable in the individual's circumstances,
+the Registrar may establish the individual's identity in another manner, which may include verification of the individual's identity by third parties known by the individual.
+6. How the Registrar may collect information
+(1) The Registrar may collect information electronically.
+(2) If an individual is unable to provide information electronically, the Registrar may collect information in another way, such as through a paper form.
+7. How an individual is to apply for a director ID
+(1) An individual must make an application for a director ID through the electronic platform provided by the Registrar or in the form approved by the Registrar.
+(2) An application for a director ID must be made by the individual to whom the application relates. An application must not be made by another person on behalf of the individual, unless the Registrar is satisfied that the individual is unable to make the application on their own behalf.
+Note: Subsection 14(4) of the Legislation Act 2003 applies to any forms made under this subsection.
+8. When information is given to the Registrar
+(1) An individual must provide to the Registrar the information required under section 5 of this instrument at the time of applying for a director ID.
+Note 1: The time in which an individual is required to have a director ID under the Corporations Act 2001 is set out in section 1272C of the Corporations Act 2001 (subject to section 1653 of the Corporations Act 2001) and may be extended under section 1272E of the Corporations Act 2001.
+Note 2: The time in which an individual is required to have a director ID under the Corporations (Aboriginal and Torres Strait Islander) Act 2006 is set out in section 308-20 (subject to item 9 in Schedule 1 to the Treasury Laws Amendment (Registries Modernisation and Other Measures) Act 2020) of the Corporations (Aboriginal and Torres Strait Islander) Act 2006 and may be extended under section 308-30 of the Corporations (Aboriginal and Torres Strait Islander) Act 2006.
+(2) An individual who has a director ID may request the Registrar to update the following:
+(a)
+the individual's name;
+(b)
+the individual's addresses; and
+(c)
+the contact details.
+(3) An individual, who has a director ID must inform the Registrar of any errors or corrections to the information provided under section 5 of this instrument.
+9. How the Registrar uses the information
+(1) The Registrar may use director ID information collected to establish the identity of the individual for the purposes of giving the individual a director ID and maintaining the accuracy of director ID information.
+(2) The Registrar may make a record of information collected or generated in the course of processing the individual's director ID application or subsequent updates or corrections of the director ID information.
+Note: Information collected under this data standard is "protected information" within the meaning of section 9 of the Corporations Act 2001 and section 5 of the Commonwealth Registers Act 2020 and is subject to the secrecy and disclosure provisions in Part 9.1 of the Corporations Act 2001 and Part 4 of the Commonwealth Registers Act 2020.
+(3) The Registrar may confirm that the information provided by an individual in an application for a director ID or an update or correction is correct by validating, verifying or authenticating information collected and stored by the Registrar.
+(4) The Registrar may use the director ID information for the performance of the Registrar's functions and exercise of the Registrar's powers, which may include the Registrar facilitating the director or associated entities to meet their obligations under the Corporations Act 2001 and the Corporations (Aboriginal and Torres Strait Islander) Act 2006.
+10. How the Registrar must record and store information
+The Registrar must record and store information provided to, or other information generated by, the Registrar in a secure environment.
+Note: Records Authorities may be issued by the National Archives of Australia in accordance with the Archives Act (1983).
+11. How the Registrar may correct information held by the Registrar
+The Registrar may correct any information recorded and held relating to an individual's director ID if the Registrar has reason to believe the information is incorrect.
+12. Communication
+(1) Generally, the Registrar will communicate electronically with individuals, who provide information to the Registrar, unless the individual cannot communicate electronically.
+(2) An individual who has applied for a director ID can access information provided to the Registrar in relation to their director ID.
+(3) Generally, other persons who are permitted by law to access information in relation to a director ID will access this information electronically.
+13. Signed Declaration
+(1) An individual who makes an application for a director ID must provide a signed declaration that:
+(a)
+the individual is the applicant identified in the application;
+(b)
+information provided in the application is true and correct;
+(c)
+the individual is an eligible officer, or intends to become an eligible officer within 12 months of applying for a director ID; and
+(d)
+the individual does not already have a director ID, or the individual has been directed by the Registrar to apply, or apply again, for a director ID.
+(2) A declaration will be signed if it identifies the individual making the declarations required at section 13(1) of this instrument and in the manner that accords with section 7(1) of this instrument .
+Note: A person may commit an offence if the person knowingly gives false or misleading information (see section 1308 of the Corporations Act 2001, section 561-1 of the Corporations (Aboriginal and Torres Strait Islander) Act 2006 and section 137.1 of Schedule 1 to the Criminal Code Act 1995).
+14. Compliance with data standard
+The Registrar may accept that an individual's application for a director ID meets the requirement of this data standard if the application is substantially in accordance with this instrument or has only such variations as the nature of the individual's circumstances requires.
+15. Repeals
+This instrument repeals Corporations Director Identification Number Data Standard 2021 (F2021L00454) registered on 16 April 2021.
+
+### LI 2022/5 . Corporations Act 2001; Commonwealth Registers Act 2020
+Legislative Instrument
+I, Chris Jordan, Commissioner of Taxation in my capacity as the Registrar, make this instrument under the following provisions:
+•
+section 1270K of the Corporations Act 2001 for the purposes of Part 9.1A of the Corporations Act 2001; and
+•
+section 16 of the Commonwealth Registers Act 2020 for the purposes of Part 6-7A of the Corporations (Aboriginal and Torres Strait Islander) Act 2006.
+1. Name of instrument
+This instrument is the Director Identification Number Laws (Other Government Bodies) Disclosure Framework 2022.
+2. Commencement
+This instrument commences on the day after it is registered on the Federal Register of Legislation.
+3. Application
+This instrument is made under section 1270K of the Corporations Act 2001 and section 16 of the Commonwealth Registers Act 2020 and provides for a disclosure framework relating to the disclosure of protected information that is director ID information.
+4. Definitions
+Note: Paragraph 13(1)(b) of the Legislation Act 2003 has the effect that expressions have the same meaning in this instrument as in the Commonwealth Registers Act 2020, Corporations Act 2001 and the Corporations (Aboriginal and Torres Strait Islander) Act 2006 as in force from time to time.
+In this instrument:
+director ID means director identification number.
+director ID information means all protected information collected in connection with the functions or powers of the Registrar under Part 9.1A of the Corporations Act 2001 and Part 6-7A of the Corporations (Aboriginal and Torres Strait Islander) Act 2006 including but not limited to, the director ID, information collected in an application for a director ID under section 1272A of the Corporations Act 2001 or section 308-10 of the Corporations (Aboriginal and Torres Strait Islander) Act 2006, and updated or corrected information in respect of the individual provided to the Registrar.
+government entity has the same meaning given by section 41 of the A New Tax System (Australian Business Number) Act 1999.
+individual has the same meaning as in the Acts Interpretation Act 1901.
+multi-agency taskforce means a taskforce prescribed in regulation 67 of the Taxation Administration Regulations 2017.
+other government bodies mean the bodies mentioned in paragraphs 5(1)(a) to (d) of this instrument.
+PGPA body means an entity or company which is not a government entity within the meaning of section 9 of the Corporations Act 2001 and section 5 of the Commonwealth Registers Act 2020, but which is a Commonwealth entity or Commonwealth company within the meaning of the Public Governance, Performance and Accountability Act 2013.
+Registrar means the Commonwealth body appointed under:
+(a)
+section 1270 of the Corporations Act 2001; and
+(b)
+section 6 of the Commonwealth Registers Act 2020 and referred to as the Commonwealth Registrar under section 694-120 of the Corporations (Aboriginal and Torres Strait Islander) Act 2006.
+taskforce officer has the meaning given by subsection 355-70(11) of Schedule 1 to the Taxation Administration Act 1953.
+5. Disclosure of director ID information to other government bodies
+(1) The following disclosures of protected information are permitted by this instrument and are therefore authorised by paragraph 1270L(3)(f) of the Corporations Act 2001 and paragraph 17(3)(e) of the Commonwealth Registers Act 2020:
+(a)
+The disclosure of director ID information to a person for use, in the course of the performance of duties of the person's official employment, in relation to the performance or exercise of the functions or powers of a PGPA body.
+(b)
+Subject to section 1270Q of the Corporations Act 2001 and section 21 of the Commonwealth Registers Act 2020, the disclosure of director ID information to a court or tribunal.
+(c)
+The disclosure of director ID information to a person who is an employee of a State or Territory (including a local government body) for the use, in the course of performance of duties of that employment, in relation to the performance or exercise of the functions or powers in relation to a government entity.
+(d)
+The disclosure of director ID information to a taskforce officer for or in connection with a purpose of a multi-agency taskforce.
+(2) The disclosure of director ID information under paragraphs 5(1)(a) to (d) of this instrument will not require payment of a fee and will generally be provided electronically.
+(3) This instrument applies to persons who, but for paragraph 1270L(3)(f) of the Corporations Act 2001 and paragraph 17(3)(e) of the Commonwealth Registers Act 2020 and the operation of the instrument, would commit an offence under subsection 1270L(1) of the Corporations Act 2001 and subsection 17(1) of the Commonwealth Registers Act 2020.
+(4) The disclosure of director ID information in accordance with this instrument is permitted, however, nothing in this instrument requires the disclosure of director ID information.
+6. Other matters
+Individuals making an application under subsection 1270N(1) of the Corporations Act 2001 or subsection 19(1) of the Commonwealth Registers Act 2020 to not disclose director ID information that may be disclosed to other government bodies under this instrument, must provide information to demonstrate how the detrimental consequence to the individual of disclosure outweighs the benefit of the disclosure to other government bodies to perform their functions.
+7. Repeals
+This instrument repeals Corporations (Director Identification Number) Disclosure Framework (PGPA Bodies, Courts and Tribunals) 2021 (F2021L00455) registered on 16 April 2021.
+
+### ABRS 2021/3 . Corporations (Aboriginal and Torres Strait Islander) Act 2006 . I, Melinda Smith, acting Commissioner of Taxation and Chief Service Delivery Officer in my capacity as the Commonwealth Registrar, make this instrument under subsection 308-30(2) of the Corporations (Aboriginal and Torres Strait Islander) Act 2006.
+Legislative Instrument
+1. Name of instrument
+This instrument is the Corporations (Aboriginal and Torres Strait Islander) (Transitional) Director Identification Number Extended Application Period 2021.
+2. Commencement
+This instrument commences on the later of:
+a.
+the day after it is registered on the Federal Register of Legislation; and
+b.
+the day on which Part 6-7A of the Corporations (Aboriginal and Torres Strait Islander) Act 2006 commences.
+3. Application
+This instrument applies from the day the Commonwealth Registrar is appointed for the purposes of Part 6-7A of the Corporations (Aboriginal and Torres Strait Islander) Act 2006.
+4. What this instrument is about
+The commencement of the director identification number (director ID) legislation will trigger the requirement for eligible officers to have a director ID. Individuals who were not an eligible officer prior to the commencement of the director ID legislation (new eligible officers) are required in the transitional period (first 12 months after the legislation commences) to apply for a director ID within 28 days of becoming an eligible officer.
+This instrument extends the application period in which new eligible officers are required to apply for a director ID if the individual becomes an eligible officer in the period;
+•
+starting when the director ID legislation commences, and
+•
+ending 31 October 2022.
+5. Definitions
+In this instrument:
+Act means the Corporations (Aboriginal and Torres Strait Islander) Act 2006
+director ID means director identification number
+director ID legislation means Schedule 2 of the Treasury Laws Amendment (Registries Modernisation and Other Measures) Act 2020
+transitional application period means the period the Minister specifies by legislative instrument for the purposes of subitem 9(2) in Schedule 2 to the Treasury Laws Amendment (Registries Modernisation and Other Measures) Act 2020
+Note: A number of expressions used in this instrument are defined in the Act, including the following:
+(a)
+application day;
+(b)
+eligible officer;
+(c)
+Commonwealth Registrar.
+6. Class of person to whom this instrument applies
+For the purposes of subsection 308-30(2) of the Act the following class of person is defined for the purposes of allowing an extended period to apply for a director ID.
+A person falls within the class if the person:
+a.
+was not an eligible officer immediately before the application day; and
+b.
+becomes an eligible officer within the period:
+i.
+starting on the application day, and
+ii.
+ending 31 October 2022.
+7. Extended application period
+For the purposes of paragraph 308-20(2)(a)(iii) of the Act a person within the class defined by section 6 has until 30 November 2023 to apply for a director ID.
+
+### ABRS 2021/4 . Corporations Act 2001 . I, Melinda Smith, acting Commissioner of Taxation and Chief Service Delivery Officer in my capacity as the Commonwealth Registrar, make this instrument under subsection 1272E(2) of the Corporations Act 2001.
+Legislative Instrument
+1. Name of instrument
+This instrument is the Corporations (Transitional) Director Identification Number Extended Application Period 2021.
+2. Commencement
+This instrument commences on the later of:
+a.
+the day after it is registered on the Federal Register of Legislation; and
+b.
+the day on which Part 9.1A of the Corporations Act 2001 commences.
+3. Application
+This instrument applies from the day the Registrar is appointed for the purposes of Part 9.1A of the Corporations Act 2001.
+4. What this instrument is about
+The commencement of the director ID legislation will trigger the requirement for eligible officers to have a director identification number (director ID). Individuals who were not an eligible officer prior to the commencement of the director ID legislation (new eligible officers) are required in the transitional period (first 12 months after the legislation commences) to apply for a director ID within 28 days of becoming an eligible officer.
+This instrument extends the application period in which new eligible officers are required to apply for a director ID if the individual becomes an eligible officer in the period;
+•
+starting when the director ID legislation commences, and
+•
+ending 31 October 2021.
+5. Definitions
+In this instrument:
+Act means the Corporations Act 2001
+director ID means director identification number
+director ID legislation means Schedule 2 of the Treasury Laws Amendment (Registries Modernisation and Other Measures) Act 2020
+transitional application period means the period the Minister specifies by legislative instrument for the purposes of subsection 1653(2) of the Corporations Act 2001
+Note: A number of expressions used in this instrument are defined in the Act, including the following:
+(a)
+application day;
+(b)
+eligible officer;
+(c)
+Registrar.
+6. Class of person to whom this instrument applies
+For the purposes of subsection 1272E(2) of the Act the following class of person is defined for the purposes of allowing an extended period to apply for a director ID.
+A person falls within the class if the person:
+a.
+was not an eligible officer immediately before the application day; and
+b.
+becomes an eligible officer within the period:
+i.
+starting on the application day, and
+ii.
+ending 31 October 2021.
+7. Extended application period
+For the purposes of paragraph 1272C(2)(a)(iii) of the Act a person within the class defined by section 6 has until 30 November 2022 to apply for a director ID.
+
+### ABRS 2021/5 . Corporations Act 2001
+Legislative Instrument
+I, Jane Hume, Minister for Superannuation, Financial Services and the Digital Economy, and Minister for Women's Economic Security, make the following instrument.
+1. Name of instrument
+This instrument is the Corporations (Director Identification Numbers - Transitional Application Period) Instrument 2021.
+2 Commencement
+(1) Each provision of this determination specified in column 1 of the table commences, or is taken to have commenced, in accordance with column 2 of the table. Any other statement in column 2 has effect according to its terms.
+Commencement information
+Column 1 Column 2 Column 3
+Provisions Commencement Date/Details
+1. The whole of this instrument The day after this instrument is registered.
+Note: This table relates only to the provisions of this instrument as originally made. It will not be amended to deal with any later amendments of this instrument.
+(2) Any information in column 3 of the table is not part of this instrument. Information may be inserted in this column, or information in it may be edited, in any published version of this instrument.
+3. Authority
+This instrument is made under the following:
+(a)
+the Corporations Act 2001; and
+(b)
+the Treasury Laws Amendment (Registries Modernisation and Other Measures) Act 2020.
+4. Definitions
+Note: Paragraph 13(1)(b) of the Legislation Act 2003 has the effect that expressions have the same meaning in this instrument as in the Corporations Act 2001 and as in force from time to time.
+In this instrument:
+the Act means the Corporations Act 2001.
+Part 2 - Director identification numbers: transitional period
+5 Transitional application period under the Corporations Act
+For the purposes of subsection 1653(2) of the Act, the transitional application period is 4 April 2021 to 30 November 2022.
+6 Transitional application period under the Corporations (Aboriginal and Torres Strait Islander) Act
+For the purposes of subitem 9(2) in Schedule 2 to the Treasury Laws Amendment (Registries Modernisation and Other Measures) Act 2020, the transitional application period is 4 April 2021 to 30 November 2023.
+

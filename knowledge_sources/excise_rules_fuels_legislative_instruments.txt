@@ -1,0 +1,253 @@
+# Legislative instruments
+## Excise - Rules (Fuels)
+
+### LI 2024/21 . Excise Act 1901
+Legislative Instrument
+I, Ben Kelly, Deputy Commissioner of Taxation, make the following instrument.
+1 Name
+This instrument is the Excise (Blending Exemptions) Instrument 2024.
+2 Commencement
+(1) Each provision of this instrument specified in column 1 of the table commences, or is taken to have commenced, in accordance with column 2 of the table. Any other statement in column 2 has effect according to its terms.
+Commencement information
+Column 1 Column 2 Column 3
+Provisions Commencement Date/Details
+1. The whole of this instrument The day after this instrument is registered.
+Note: This table relates only to the provisions of this instrument as originally made. It will not be amended to deal with any later amendments of this instrument.
+(2) Any information in column 3 of the table is not part of this instrument. Information may be inserted in this column, or information in it may be edited, in any published version of this instrument.
+3 Authority
+This instrument is made under subsection 77H(4) of the Act.
+4 Definitions
+Note: A number of expressions used in this instrument are defined in section 4 of the Act, including the following:
+(a)
+Duty or Excise duty;
+(b)
+fuel;
+(c)
+LPG.
+In this instrument:
+Act means the Excise Act 1901.
+eligible goods has the meaning given by subsection 77H(5) of the Act.
+motor vehicle has the meaning given by section 995-1 of the Income Tax Assessment Act 1997, except that it does not include a vehicle:
+(a)
+designed merely to move goods with a forklift that is for use primarily off public roads; or
+(b)
+of a kind prescribed by regulations made for the purposes of paragraph 41-10(4)(b) of the Fuel Tax Act 2006.
+Excise Tariff Schedule means the Schedule to the Excise Tariff Act 1921.
+prescribed container or tank means:
+(a)
+a container that is capable of containing not more than 210 kilograms of LPG;
+(b)
+a tank at a residential premises in which blending of eligible goods occurs, where the resultant blend is not for use in carrying on an enterprise; or
+(c)
+a tank that is for use in a system for supplying LPG to at least two residential premises (whether or not the system also supplies fuel to premises other than residential premises).
+v/v means volume per volume, which is a measure of the concentration of a substance in a solution.
+5 Schedules
+Each instrument that is specified in a Schedule to this instrument is amended or repealed as set out in the applicable items in the Schedule concerned, and any other item in a Schedule to this instrument has effect according to its terms.
+6 Specified circumstances
+For the purposes of subsection 77H(3) of the Act, goods that are the product of the blending of one or more eligible goods (with or without other substances) are taken not to be goods covered by paragraph 10(g) of the Excise Tariff Schedule in circumstances where:
+(a)
+oil and gasoline are blended for use as two-stroke gasoline and duty has been paid on the:
+(i)
+oil at the rate specified in item 15 of the Excise Tariff Schedule; and
+(ii)
+gasoline at the rate specified in subitem 10.5 of the Excise Tariff Schedule;
+(b)
+an incidental blend occurs because eligible goods are placed in a tank containing remnants of eligible goods or another substance;
+(c)
+diesel or biodiesel, on which duty has been paid, is blended with stabilised crude petroleum oil not covered by paragraph 10(a) of the Excise Tariff Schedule;
+(d)
+eligible goods, on which duty has been paid, are blended with a dye;
+(e)
+eligible goods, on which duty has been paid, are blended with prepared additives and:
+(i)
+the prepared additives enhance the performance of an internal combustion engine or assist in its maintenance;
+(ii)
+the prepared additives are not methanol or eligible goods (or their imported equivalents); and
+(iii)
+if the resultant blend is packaged into packages of more than 10 litres capacity, the total amount of all prepared additives in the blend does not exceed 0.5% v/v; or
+(f)
+the goods are the product of the blending of amounts of LPG without other substances and:
+(i)
+any applicable excise duty or an excise equivalent duty of Customs that is payable on each quantity of the LPG has been paid;
+(ii)
+the blending occurs in a prescribed container or tank; and
+(iii)
+the tank in which the blending occurs is not for use in a system for supplying fuel to an internal combustion engine of either a motor vehicle or a vessel, either directly or by filling another tank connected to such an engine.
+Schedule 1—Repeals
+Excise (Blending Exemptions) Determination 2014 (No. 1)
+1 The whole of the instrument
+Repeal the instrument
+
+### EXC 2016/4 . Commonwealth of Australia . This legislative instrument replaces and repeals F2006L02173 - registered on 30 June 2006 . Excise Act 1901 . I, Deborah Jenkins, Acting Deputy Commissioner of Taxation make this determination under section 65 of the Excise Act 1901 ( 'Excise Act' ).
+Name of determination
+1. This determination may is the Excise (Volume - recycled waste oil) Determination 2016 (No. 1).
+Commencement
+2. This determination will have effect from the day after it is registered.
+Repeal of previous determination
+3. Excise (Volume - recycled waste oil) Determination 2006 (No. 2) registered on 30 June 2006 is repealed on commencement of this determination.
+4. The new instrument is a restatement of the previous determination which is scheduled to be repealed on 1 October 2016 under the sunsetting provisions as prescribed in Part 4 of Chapter 3 of the Legislation Act 2003 ( 'Legislation Act' ).
+Determination
+5. This determination is a legislative instrument for the purposes of the Legislation Act 2003 ('Legislation Act' ).
+6. This determination applies to recycled waste oil entered for home consumption on or after the date of commencement.
+Object
+6. Under section 65 of the Excise Act, the CEO may determine rules for working out the volume or weight of excisable goods.
+7. These rules govern the measurement of volume, for excise purposes, of recycled waste oil produced and consumed by an oil recycler in the course or furtherance of carrying on its enterprise.
+Measuring and equipment
+8. The instruments and processes used to measure the volume of recycled waste oil must produce a true measurement of the volume of the recycled waste oil.
+9. An oil recycler who uses the recycled waste oil in the course or furtherance of carrying on an enterprise may measure the volume of the recycled waste oil by means of:
+•
+a properly calibrated flow meter;
+•
+a formula that determines the volume of output by reference to historical data from similar feedstock; or
+•
+any other similarly accurate method.
+Definitions
+10. The following expressions are defined for the purposes of this determination:
+CEO means the Commissioner of Taxation (see subsection 4(1) of the Excise Act).
+in the course or furtherance of carrying on an enterprise has the same meaning as that expression when used in the A New Tax System (Australian Business Number) Act 1999.
+oil recycler means a person who engages in the 'recycling of oils' as defined in subsection 6(1) of the Product Stewardship (Oil) Act 2000.
+recycled waste oil has a meaning consistent with related terms in subsection 6(1) of the Product Stewardship (Oil) Act 2000.
+
+### EXC 2016/7 . Commonwealth of Australia . This legislative instrument replaces and repeals F2016L00133 - registered on 22 February 2016 . Excise Act 1901 . I, Deborah Jenkins, Acting Deputy Commissioner of Taxation, make this determination under section 65 of the Excise Act 1901 ( 'Excise Act ').
+Name of determination
+1. This determination may be cited as the Excise (Volume of Liquid Fuels - Temperature Correction) Determination 2016 (No. 2).
+Commencement
+2. This determination commences on the day after it is registered.
+Repeal of previous determination
+3. Excise (Volume of Liquid Fuels - Temperature Correction) Determination 2016 (No. 1) (the previous determination) - F2016L00133, registered on 22 February 2016, is repealed on commencement of this determination.
+Determination
+5. This determination is a legislative instrument for the purposes of the Legislation Act 2003 ('Legislation Act').
+6. This determination applies to liquid fuel delivered for home consumption pursuant to section 61C of the Excise Act on or after the date of commencement.
+Object
+6. Under section 65 of the Excise Act, the CEO may determine rules for working out the volume of excisable goods including fuel.
+7. These rules govern the volume of liquid fuel for the purposes of working out the amount of excise duty payable on such fuel.
+Determining the volume of fuel
+8. The volume of liquid fuel for working out the amount of excise duty payable must be determined at the time of delivery for home consumption using one of the permissible methods.
+9. Permissible methods for determining the volume of fuel are:
+a.
+Method 1 - depending on the type of liquid fuel, the use of the appropriate temperature correcting method as set out in sub-paragraphs 10(a) or 10(b) below to convert the volume of the fuel to 15º Celsius; or
+b.
+Method 2 - measurement of volume at ambient temperature.
+10. For the purposes of sub-paragraph 9(a), the appropriate temperature correcting method depends on the type of liquid fuel as follows:
+a.
+For fuels classified to sub-items 10.5, 10.6, 10.7, 10.10, 10.12, 10.17, 10.18, 10.21 and 10.30 of the Schedule - the use of the American Society for Testing and Materials (ASTM) Petroleum Measurement Tables Volume Correction Factors, Volume VIII, to convert the volume of the fuel to 15° Celsius; or
+b.
+For fuel classifiable to sub-item 10.20 of the Schedule,
+i.
+the use of the American Society for Testing and Materials (ASTM) Petroleum Measurement Tables Volume Correction Factors, Volume VIII, to convert the volume of the fuel ethanol to 15° Celsius wherein the density of the fuel ethanol is taken to be 785 kg/m3 at 15°C; or
+ii.
+the use of the Practical Alcohol Tables, to convert the volume of the fuel ethanol to 20° Celsius and then multiplying the result with a conversion factor of 0.995 to convert the volume of fuel from 20° Celsius to 15° Celsius.
+11. A person who has aggregated clearances of liquid transport fuels exceeding 50,000 litres per accounting period must use Method 1 for all fuel other than fuel to which Excise (Volume - recycled waste oil) Determination 2006 (No. 2) (or any subsequent Determination that replaces it) applies.
+12. A person who does not have aggregated clearances of liquid transport fuels exceeding 50,000 litres per accounting period and does not have a requirement on their periodic settlement permission to correct to 15º Celsius on all their liquid fuel clearances may use either Method 1 or 2 for all liquid fuel.
+13. For the purposes of paragraph 10, the versions of the incorporated ASTM Petroleum Measurement Tables Volume Correction Factors and the Practical Alcohol Tables that are current at the time of commencement of this determination are to be used.
+14. A person must use one Method for the duration of an accounting period, unless authorised in writing by the CEO to do otherwise.
+Definitions
+15. The following expressions are defined for the purposes of this determination:
+accounting period means the 12 month period adopted for income tax purposes as provided by section 18 of the Income Tax Assessment Act 1936, or another period approved in writing by the CEO;
+aggregated clearances means the volume of liquid transport fuels delivered for home consumption in the accounting period from a person's excise licensed establishments based on historical data, or the volume of liquid fuels reasonably expected to be delivered for home consumption in an accounting period if no historical data is available;
+biodiesel has the meaning given by subsection 3(1) of the Excise Tariff Act 1921;
+CEO means the Commissioner of Taxation (see subsection 4(1) of the Excise Act);
+excise licensed establishment means premises that are specified in an Excise licence issued pursuant to section 39A of the Excise Act;
+fuel ethanol means denatured ethanol for use as fuel in an internal combustion engine;
+liquid fuels means goods of a kind that fall within a classification in item 10 of the Schedule to the Excise Tariff Act 1921 (the Schedule) excluding goods classified to sub-items 10.19A, 10.19B and 10.19C;
+liquid transport fuels means gasoline (including that used in an aircraft), diesel, kerosene (for use in an aircraft), fuel oil, fuel ethanol, biodiesel and blends of gasoline or diesel; and
+volume correction factor (VCF) means a figure that is used to convert a volume taken at ambient temperature to a volume at 15º Celsius.
+
+### EXC 2016/8 . Commonwealth of Australia . This legislative instrument replaces and repeals F2016L00130 - registered on 19 February 2016 . Excise Act 1901 . I, Deborah Jenkins, Acting Deputy Commissioner of Taxation, make this determination under section 65 of the Excise Act 1901 ( 'Excise Act ').
+Name of determination
+1. This determination may be cited as the Excise (Volume of LPG - Temperature and Pressure Correction) Determination 2016 (No. 2).
+Commencement
+2. This determination commences on the day after registration.
+Repeal of previous determination
+3. Excise (Volume of LPG - Temperature and Pressure Correction) Determination 2016 (No. 1) - F2016L00130, registered on 22 February 2016, is repealed on commencement of this determination.
+Determination
+4. This determination is a legislative instrument for the purposes of the Legislation Act 2003 ('Legislation Act').
+5. This determination applies to Liquefied Petroleum Gas (LPG) delivered for home consumption pursuant to section 61C of the Excise Act on or after the date of commencement.
+Object
+6. Under section 65 of the Excise Act, the CEO may determine rules for working out the volume of excisable goods.
+7. These rules govern the volume of LPG for the purposes of determining the amount of excise duty payable on LPG.
+Determining the volume of LPG
+8. In determining the volume of LPG (in litres) delivered into home consumption, the following methods are permissible subject to paragraphs 9, 10 and 12:
+Method 1 - Determining the volume of LPG in litres by use of a factor based on density.
+This method allows for the conversion from kilograms to litres of a quantity of LPG delivered for home consumption by either:
+(a)
+the use of a factor based on the measured density of the LPG at ambient temperature corrected to 15° Celsius using the American Society for Testing and Materials (ASTM) Petroleum Measurement Tables for Light Hydrocarbon Liquids - Density Range 0.500 to 0.653 Kg/L at 15° C; or
+(b)
+the use of the conversion factor stipulated in Section 24(1) of the Excise Regulation 2015 (Excise Regulation).
+Method 2 - Determining the volume of LPG in litres at 15° Celsius by use of equilibrium vapour pressure and a temperature correction factor.
+Method 2 requires the use of the American Petroleum Institute (API) Manual of Petroleum Measurement Standards, Chapter 11.2.2M - Compressibility Factors for Hydrocarbons: 350-637 kg/m3 Density (15° C) and -46° C to 60° C Metering Temperature to correct the volume of LPG metered under operating pressure to the corresponding volume at the equilibrium vapour pressure for the metered temperature and the use of the American Society for Testing and Materials (ASTM) Petroleum Measurement Tables for Light Hydrocarbon Liquids - Density Range 0.500 to 0.653 Kg/L at 15° C, to correct the volume of the LPG to 15° Celsius.
+Method 3 - Determining the volume of LPG in litres at ambient temperature and operating pressure for aggregated clearances of transport LPG not exceeding 150,000 litres
+9. A person who has aggregated clearances of transport LPG exceeding 150,000 litres per accounting period must use either Method 1 or 2 for determining the volume of their transport LPG.
+10. A person who does not have aggregated clearances of transport LPG exceeding 150,000 litres per accounting period and does not have a requirement on their permission issued under section 61C of the Excise Act to use Method 1 or 2 to correct the volume of LPG delivered on all their clearances may use Method 1, 2 or 3 for determining the volume of LPG.
+11. For the purposes of paragraph 8, the versions of the incorporated API Manual of Petroleum Measurement Standards and the ASTM Petroleum Measurement Tables for Light Hydrocarbon Liquids that are current at the time of commencement of this determination are to be used.
+12. A person must use one Method for the duration of an accounting period as stipulated in Section 24(2) of the Excise Regulation, unless authorised in writing by the CEO to do otherwise.
+Definitions
+13. The following expressions are defined for the purposes of this determination:
+accounting period means the 12 month period adopted for income tax purposes as provided by section 18 of the Income Tax Assessment Act 1936, or another period approved in writing by the CEO
+aggregated clearances means the volume of liquid transport fuels delivered for home consumption in the accounting period from a person's excise licensed establishments based on historical data, or the volume of liquid fuels reasonably expected to be delivered for home consumption in an accounting period if no historical data is available;
+aggregated clearances means the volume of LPG delivered for home consumption by you in the accounting period from excise licensed establishments based on historical data, or the volume of LPG reasonably expected to be delivered for home consumption by you in an accounting period if no historical data is available;
+CEO means the Commissioner of Taxation (see subsection 4(1) of the Excise Act);
+excise licensed establishment means premises that are specified in an Excise licence issued pursuant to section 39A of the Excise Act;
+LPG (or liquefied petroleum gas) means goods classified to sub-item 10.19A of the Schedule to the Excise Tariff Act 1921 (the Schedule);
+Transport LPG means LPG which is supplied or used in a system for supplying fuel to an internal combustion engine of either a motor vehicle or a vessel, either directly or by filling another tank connected to such an engine.
+
+### EXC 2016/9 . Commonwealth of Australia . This legislative instrument replaces and repeals F2016L00131 - registered on 19 February 2016 . Excise Act 1901 . I, Deborah Jenkins, Acting Deputy Commissioner of Taxation, make this determination under section 65 of the Excise Act 1901 ( 'Excise Act ').
+Name of Determination
+1. This determination is the Excise (Mass of CNG) Determination 2016 (No. 2) 2016.
+Commencement
+2. This determination commences on the day after registration.
+Repeal of previous determination
+3. Excise (Mass of CNG) Determination 2016 (No. 1) - F2016L0013 registered on the 19/02/2016 is repealed on the commencement of this determination.
+Determination
+5. This determination is a legislative instrument for the purposes of the Legislation Act 2003.
+6. This determination applies to Compressed Natural Gas (CNG) classified to sub-item 10.19C of the Schedule to the Excise Tariff Act 1921 (the Schedule) that is delivered for home consumption pursuant to section 61C of the Excise Act on or after the date of commencement.
+Object
+6. Under section 65 of the Excise Act, the CEO may determine rules for working out the volume or weight of excisable goods.
+7. These rules govern the methods for calculating the mass of excisable CNG for the purposes of determining the amount of excise duty payable.
+Determining the mass of CNG
+8. To determine the duty applicable to excisable CNG, the dutiable quantity must first be determined. For excisable CNG this is the mass in kilograms. In determining the mass of excisable CNG delivered into home consumption, the following methods are permissible:
+9. Where a person's measuring equipment can differentiate quantities of excisable CNG from other quantities of CNG produced or natural gas used the person must, subject to paragraph 13, calculate the mass of excisable CNG delivered into home consumption using method 1, 2 or 3.
+Method 1 - If your measuring equipment measures goods in kilograms, you must use this figure.
+Method 2 - If your measuring equipment measures goods as energy (joules), you must convert to kilograms by either:
+(a)
+the use of the conversion factor stipulated in Section 24(3) of the Excise Regulation 2015 (Excise Regulation); or
+(b)
+the use of a conversion factor based on the composition of the gas by mole fraction using the method as described in the International Organization for Standardization ISO 6976-1995, Natural gas - Calculation of calorific values, density and Wobbe index from composition.
+Method 3 - If your measuring equipment measures goods in volume (cubic metres), you must calculate the mass of excisable CNG delivered into home consumption by either:
+(a)
+(i)
+converting from cubic metres (m3) to megajoules by using the heating value and any associated correction/pressure factors of the gas, as supplied by your gas distributor in your most recent tax invoice, or by applying an average heating value and an average of any associated correction/pressure factors of the gas, as supplied by your gas distributor, over an accounting period; and then
+(ii)
+converting the megajoule value to kilograms by employing the rate stipulated in Section 24(3) of the Excise Regulation; or
+(b)
+(i)
+correcting the volume of gas measured by you to standard referencing conditions (101.325 kPa and 288.15 K) using Australian Standard / International Organization for Standardization AS ISO 13443-2007, Natural gas - Standard reference conditions; and then
+(ii)
+applying the conversion factor based on the composition of the gas by mole fraction as per the method described in the International Organization for Standardization ISO 6976-1995, Natural gas - Calculation of calorific values, density and Wobbe index from composition.
+10. Where a person's measuring equipment cannot differentiate excisable quantities of CNG from other quantities of CNG produced or natural gas used and aggregated clearances of excisable CNG do not exceed 150,000 kilograms per accounting period, subject to paragraph 13, the following methods to calculate the mass of excisable CNG delivered into home consumption are permissible:
+Method 4 - a measured constructive method of apportionment using an appropriate reliable measure (or combination of reliable measures) may be used as the basis for calculating the quantity of excisable CNG.
+Method 5 - a measured deductive method of apportionment using an appropriate reliable measure (or combination of reliable measures) may be used as the basis for calculating the quantity of excisable CNG.
+11. For methods 4 and 5, appropriate reliable measures that may be used as the basis for calculating quantities of excisable CNG include:
+•
+gas flow meter measuring equipment
+•
+a vehicle's odometer readings of kilometres actually travelled
+•
+route distances if a vehicle operates on fixed routes
+•
+kilowatt hours of electricity generated
+•
+hours of operation of vehicle or equipment, or
+•
+average hourly fuel consumption of vehicle or equipment
+12. For the purposes of paragraph 9, the versions of the incorporated standards Australian Standard AS ISO 13443-2007 and the International Organization for Standardization ISO 6976-1995 that are current at the time of commencement of this determination are to be used.
+13. A person must only use one Method for each excise licensed establishment for the duration of an accounting period unless authorised in writing by the CEO to do otherwise.
+Definitions
+14. The following expressions are defined for the purposes of this determination:
+accounting period means the 12 month period adopted for income tax purposes as provided by section 18 of the Income Tax Assessment Act 1936, or another period approved in writing by the CEO.
+aggregated clearances means the mass of CNG delivered for home consumption by you in the accounting period from excise licensed establishments based on historical data, or the mass of CNG reasonably expected to be delivered for home consumption by you in an accounting period if no historical data is available.
+CEO means the Commissioner of Taxation (see subsection 4(1) of the Excise Act).
+CNG means compressed natural gas.
+Excisable CNG means CNG classified to sub-item 10.19C of the Schedule.
+excise licensed establishment means premises that are specified in an Excise licence issued pursuant to section 39A of the Excise Act.
+

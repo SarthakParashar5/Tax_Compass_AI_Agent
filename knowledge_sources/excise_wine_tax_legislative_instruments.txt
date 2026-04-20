@@ -1,0 +1,118 @@
+# Legislative instruments
+## Excise - Wine Tax
+
+### WETE 2015/1 . AUSTRALIAN GOVERNMENT . A New Tax System (Goods and Services Tax) Act 1999 . I, James O'Halloran, Deputy Commissioner of Taxation, make this Determination under the following provisions: . •     subsection 17-20(1) of the A New Tax System (Goods and Services Tax) Act 1999.
+1. Name of Determination
+This Determination is the Wine Equalisation Tax: Correcting WET Errors Determination 2015.
+2. Commencement
+This Determination commences the day after its registration.
+3. Application
+This Determination applies in working out wine tax or wine tax credits as part of the calculation of a net amount for a tax period for which you give the Commissioner your GST return on or after the commencement date of the Determination.
+However, it does not apply in working out wine tax or wine tax credits as part of the calculation of a net amount for a tax period that started before 1 July 2012.
+4. Determination
+Circumstances where an error may be corrected
+In working out your net amount for a tax period, you may include an amount to correct an error made in working out your net amount for an earlier tax period if:
+(a)
+the error relates to an amount of wine tax or wine tax credit under the A New Tax System (Wine Equalisation Tax) Act 1999; and
+(b)
+if the earlier tax period started on or after 1 July 2012 - you lodge the GST return for the later tax period within the period of review for the assessment of the net amount for the earlier tax period, and
+(c)
+if the earlier tax period started before 1 July 2012 - the error does not relate to an amount that:
+(i)
+ceased to be payable by you because of section 105-50 in Schedule 1 to the Taxation Administration Act 1953, or
+(ii)
+you are not entitled to because of section 105-55 in Schedule 1 to the Taxation Administration Act 1953; and
+(d)
+at the time of lodging your GST return for the tax period, the error:
+(i)
+does not relate to a matter that is subject to a compliance activity, and
+(ii)
+was not made in working out your net amount for an earlier tax period that is subject to a compliance activity; and
+(e)
+you have not taken account of that error, to any extent, in working out your net amount for another tax period; and
+(f)
+if the error is a debit error - the conditions in clause 5 are also satisfied.
+Additional conditions that apply to correcting a debit error
+A debit error made in an earlier tax period may only be corrected in a GST return for a later period if:
+(g)
+the error was not a result of recklessness as to the operation of the wine tax law or intentional disregard of the wine tax law; and
+(h)
+the error is corrected in a return for a tax period that is within the debit error time limit that corresponds with your current GST turnover as set out in the table below.
+Also, if the total of the debit errors included as corrections in the return, less the sum of any credit errors included as corrections in the return, exceeds the debit error value limit that corresponds with your current GST turnover as set out in the table below, then the excess may not be corrected in that return.
+5. Definitions
+In this Determination:
+compliance activity means an examination of your wine tax affairs. It begins on the day the Commissioner tells you that an examination is to be made and ends on the day when the earlier of the following occurs:
+(a)
+the Commissioner gives a notice of assessment or amended assessment in relation to the tax period under examination; or
+(b)
+the Commissioner tells you that the examination is over.
+A compliance activity includes reviews, audits, verification checks and other similar activities, including where any of these relate to record-keeping.
+credit error means a mistake you made in relation to wine tax or wine tax credits in working out your net amount for a tax period that would, if it was the only mistake made for the tax period, have resulted in your net amount or assessed net amount for that tax period being overstated.
+debit error means a mistake you made in relation to wine tax or wine tax credits in working out your net amount for a tax period that would, if it was the only mistake made for the tax period, have resulted in your net amount or assessed net amount for that tax period being understated.
+error means a credit error or a debit error.
+Other expressions in this Determination have the same meaning as in the A New Tax System (Goods and Services Tax) Act 1999, the A New Tax System (Wine Equalisation Tax) Act 1999 and the Taxation Administration Act 1953.
+
+### WET 2016/34 . Australian Government . This legislative instrument replaces and repeals Wine Equalisation Tax New Zealand Producer Rebate Claim Lodgment Determination 2006 - F2006L00925 - registered on 24 March 2006 . A New Tax System (Wine Equalisation Tax) Act 1999 . I, Timothy Dyce, Deputy Commissioner of Taxation, make this determination under subsection 17-10(2B) of the A New Tax System (Wine Equalisation Tax) Act 1999
+Citation
+1. This determination may be cited as the Wine Equalisation Tax New Zealand Producer Rebate Claim Lodgment Determination (No. 34) 2016.
+Commencement
+2. This determination commences on the day after registration.
+Repeal of previous instrument
+3. The following determination is repealed on the commencement of this determination:
+•
+Wine Equalisation Tax New Zealand Producer Rebate Claim Lodgment Determination 2006 (the previous instrument) - F2006L00925, registered on 24/03/2006.
+Application of determination
+3. This determination applies to approved New Zealand participants entitled to claim the wine producer rebate and sets out the time when the claim for the rebate may be made.
+Definitions
+4. Terms in this determination have the same meaning as in the A New Tax System (Wine Equalisation Tax) Act 1999.
+When the claim may be lodged
+5. Where an approved New Zealand participant is entitled to make a producer rebate claim, the claim may be made at any time after the entitlement to the rebate arises and within 4 years after that entitlement arises.
+Note: Entitlement to the producer rebate arises immediately before the end of the Australian financial year in which the relevant taxable dealing takes place.
+
+### WET 2016/57 . Australian Government . This legislative instrument replaces and repeals Wine Equalisation Tax New Zealand Producer Rebate Foreign Exchange Conversion Determination (No.35) 2016 - F2016L00197 - registered on 1 March 2016 . A New Tax System (Wine Equalisation Tax) Act 1999 . I, Timothy Dyce, Deputy Commissioner of Taxation, make this determination under subsection 17-10(2B) of the A New Tax System (Wine Equalisation Tax) Act 1999
+1. Name of instrument
+This determination may be cited as the Wine Equalisation Tax New Zealand Producer Rebate Foreign Exchange Conversion Determination (No. 57) 2016
+2. Commencement
+This instrument is taken to have commenced on the day after it is registered.
+3. Repeal of previous instrument
+The following determination is repealed on the commencement of this determination:
+•
+Wine Equalisation Tax New Zealand Producer Rebate Foreign Exchange Conversion Determination (No.35) 2016 (the previous instrument) -F2016L00197, registered on 1 March 2016
+43 Application
+This instrument applies to approved New Zealand participants that are required to calculate the approved selling price of their wine in Australian currency, when one or more components of the approved selling price are expressed in a currency other than Australian currency.
+Note: For approved New Zealand participants, the amount of a Wine Equalisation Tax producer rebate is calculated using the approved selling price of their wine.
+5. Definitions
+(1) In this determination:
+RBA rate means the foreign exchange rate calculated by the Reserve Bank of Australia (RBA) when the New Zealand participant works out the value of the component used to determine the approved selling price on a conversion day:
+(a)
+that is an RBA business day, then the RBA rate is the unit of foreign currency per $A calculated by the RBA at 4:00pm Australian Eastern time on that RBA business day, and
+(b)
+that is not an RBA business day, then the RBA rate is the unit of foreign currency per $A calculated by the RBA at 4:00pm Australian Eastern time of the previous RBA business day.
+New Zealand participant's agreed rate means a foreign exchange rate agreed to between the New Zealand participant and the recipient of the wine. The agreed rate only applies for sales made under the agreement and for the period of the agreement applying to the Australian financial year in which the producer rebate is being claimed.
+conversion day is the date you use to convert foreign currency into Australian currency for wine equalisation tax purposes, and is the earlier of:
+(a)
+the day on which any of the consideration is received by the New Zealand participant for the supply of the wine (the receipt date); or
+(b)
+the invoice date.
+RBA business day means a day that the head office of the RBA is open for business
+Reserve Bank of Australia means the body corporate continued in existence under the Reserve Bank Act 1959.
+(2) Other terms in this determination have the same meaning as in the A New Tax System (Wine Equalisation Tax) Act 1999.
+6. Manner in which the conversion to Australian currency may be made
+Option 1 - conversion for components expressed in any foreign currency
+In working out the value of the component used to determine the approved selling price, you convert the value of the component expressed in a foreign currency (including New Zealand currency) on a conversion day in accordance with the following formula:
+Value of component expressed in a foreign currency * (1 / the New Zealand participant's particular exchange rate on the conversion day
+where,
+•
+the New Zealand participant's particular exchange rate is the RBA rate or the New Zealand participant's agreed rate, whichever is applicable; and
+•
+the conversion day is the date that the foreign currency is converted into Australian currency for wine equalisation tax purposes.
+Option 2 - additional option for components expressed in New Zealand currency
+Where the value of the component used to determine the approved selling price is expressed in New Zealand currency, then in working out the value of that component you have the option of converting the value on a conversion day in accordance with the following formula:
+Value of component expressed in New Zealand currency ($NZ) * average yearly RBNZ rate
+where,
+•
+average yearly RBNZ rate is as published on the Australian Taxation Office (ATO) website - ato.gov.au; and
+•
+the conversion day is the date that the New Zealand currency is converted into Australian currency for wine equalisation tax purposes.
+You must use your particular exchange rate and conversion option consistently.
+

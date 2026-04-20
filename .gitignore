@@ -1,0 +1,25 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# ── Virtual Environment ──
+venv/
+.venv/
+
+# ── Environment ──
+.env
+
+# ── Runtime data ──
+generated_pdfs/
+chroma_db/
+
+# ── IDE ──
+.vscode/
+.idea/
+
+# ── OS ──
+.DS_Store
+Thumbs.db

@@ -1,0 +1,158 @@
+# Legislative instruments
+## Excise - Fuel tax
+
+### LI 2023/33 . Fuel Tax Act 2006
+Legislative Instrument
+I, Ben Kelly, Deputy Commissioner of Taxation, make the following determination.
+1 Name
+This instrument is the Fuel Tax (Correcting Fuel Tax Errors) Determination 2023.
+2 Commencement
+(1) Each provision of this instrument specified in column 1 of the table commences, or is taken to have commenced, in accordance with column 2 of the table. Any other statement in column 2 has effect according to its terms.
+Commencement information
+Column 1 Column 2 Column 3
+Provisions Commencement Date/Details
+1. The whole of this instrument The day after this instrument is registered.  
+Note: This table relates only to the provisions of this instrument as originally made. It will not be amended to deal with any later amendments of this instrument.
+(2) Any information in column 3 of the table is not part of this instrument. Information may be inserted in this column, or information in it may be edited, in any published version of this instrument.
+3 Authority
+This instrument is made under subsection 60-10(1) of the Act.
+4 Definitions
+Note: A number of expressions used in this instrument are defined in section 110-5 of the Act, including the following:
+(a)
+assessed net fuel amount;
+(b)
+assessment;
+(c)
+fuel tax law;
+(d)
+GST group;
+(e)
+net fuel amount;
+(f)
+period of review;
+(g)
+tax period.
+In this instrument:
+Act means the Fuel Tax Act 2006.
+Commissioner means the Commissioner of Taxation.
+compliance activity means an examination of your fuel tax affairs (other than an activity that the Commissioner notifies you in writing is not a compliance activity for the purposes of this instrument), and begins on the day the Commissioner advises you that an examination is to be made and ends on the day when the Commissioner:
+(a)
+gives a notice of assessment or amended assessment in relation to the tax period under examination; or
+(b)
+advises you that the examination has been finalised.
+Note: A compliance activity can be any examination of your fuel tax affairs, including matters related to reviews, audits, verification checks, record-keeping reviews or audits, and other similar activities.
+credit error means a mistake you made in working out your net fuel amount for an earlier tax period that would, if it was the only mistake made in the tax period, have resulted in your assessed net fuel amount for that earlier tax period being overstated, but does not include:
+(a)
+a fuel tax credit, to the extent to which your entitlement to that fuel tax credit has ceased under Division 47 of the Act; or
+(b)
+an omission of a fuel tax credit in its entirety in working out your net fuel amount for the tax period to which it would have been attributable under subsections 65-5(1), (2) or (3) of the Act.
+credit error amount means the amount by which the assessed net fuel amount for an earlier tax period would be overstated because of a credit error.
+debit error means a mistake you made in working out your net fuel amount for an earlier tax period that would, if it was the only mistake made in the tax period, have resulted in your assessed net fuel amount for that earlier tax period being understated.
+debit error amount means the amount by which the assessed net fuel amount for an earlier tax period would be understated because of a debit error.
+error means a credit error or debit error.
+fuel tax return has the same meaning as in section 995-1 of the Income Tax Assessment Act 1997.
+net sum of the debit errors means the sum of any debit error amounts, less the sum of any credit error amounts, which you include in the net fuel amount for the tax period in which you seek to correct a debit error for an earlier tax period.
+5 Schedules
+Each instrument that is specified in a Schedule to this instrument is amended or repealed as set out in the applicable items in the Schedule concerned, and any other item in a Schedule to this instrument has effect according to its terms.
+6 When an error may be corrected
+In working out your net fuel amount for a tax period, you may correct an error you made in an earlier tax period if:
+(a)
+the error relates to an amount of fuel tax credit or any adjustments under the Act;
+(b)
+the earlier tax period started on or after 1 July 2012;
+(c)
+you lodge the fuel tax return for the tax period within the period of review for the assessment of the net fuel amount of the earlier tax period;
+(d)
+at the time of lodging your fuel tax return for the tax period:
+(i)
+the error does not relate to a matter that you have been notified is subject to a compliance activity, and was not made in working out your net fuel amount for an earlier tax period that is subject to compliance activity; or
+(ii)
+if paragraph (i) does not apply, the Commissioner has notified you in writing that the error can be corrected under this instrument;
+(e)
+you have not corrected that error, to any extent, in working out your net fuel amount for another tax period;
+(f)
+where the error is a debit error, the conditions in section 7 are met; and
+(g)
+you are registered for GST.
+7 Conditions for correcting a debit error
+In working out your net fuel amount for a tax period, a debit error you made in an earlier tax period may be corrected if:
+(a)
+the error was not a result of recklessness as to the operation of a fuel tax law or intentional disregard of a fuel tax law;
+(b)
+the error is corrected in a fuel tax return that is lodged within the debit error time limit that corresponds with your current GST turnover specified in the table below; and
+(c)
+the net sum of the debit errors is less than the debit error value limit that corresponds with your current GST turnover specified in the table below.
+Current GST turnover Debit error time limit Debit error value limit
+Less than $20 million 18 months after the due date of the fuel tax return for the tax period in which the error was made $12,500
+$20 million to less than $100 million 12 months after the due date of the fuel tax return for the tax period in which the error was made $25,000
+$100 million to less than $500 million 12 months after the due date of the fuel tax return for the tax period in which the error was made $50,000
+$500 million to less than $1 billion 12 months after the due date of the fuel tax return for the tax period in which the error was made $100,000
+$1 billion and over 12 months after the due date of the fuel tax return for the tax period in which the error was made $560,000
+Note: For a GST group, the current GST turnover is calculated for the group by including supplies that you and any other GST group members make in accordance with subsection 188-15(2) of the A New Tax System (Goods and Services Tax) Act 1999.
+8 Error cannot be corrected by amending an assessment for a later tax period
+You cannot correct an error made in working out your net fuel amount for an earlier tax period by requesting an amendment of your fuel tax return for a later tax period.
+Schedule 1—Repeals
+Fuel Tax: Correcting Fuel Tax Errors Determination 2013
+1 The whole of the instrument
+Repeal the instrument
+
+### EXC 2016/5 . Australian Government . This legislative instrument replaces and repeals F2006L02798 - registered on 24 August 2006 . Fuel Tax Act 2006 . I, Deborah Jenkins, Acting Deputy Commissioner of Taxation make this determination under section 95-5 of the Fuel Tax Act 2006 ( 'Fuel Tax Act' ).
+Name of determination
+1. This determination may be cited as the Fuel Tax (Fuel Blends) Determination 2016 (No. 1).
+Commencement
+2. This determination commences on the day after registration.
+Repeal of previous determination
+3. Fuel Tax (Fuel blends) Determination 2006 (No. 3) (the previous determination) - F2006L02798, registered on 24 August 2006 is repealed on the commencement of this determination.
+Determination
+4. This determination is a legislative instrument for the purposes of the Legislation Act 2003 ('Legislation Act').
+5. This determination applies to blends that are produced after commencement.
+Object
+6. Under section 95-5 of the Fuel Tax Act, the Commissioner of Taxation may determine that a blend of a fuel and another product does not constitute a fuel for the purposes of the Fuel Tax Act.
+Where a blend is not a fuel
+7. A blend of biodiesel classified to subitem 10.21 of the Schedule to the Excise Tariff Act 1921 containing a minimum concentration of:
+(a)
+5.0% by volume of surfactant; or
+(b)
+2.0% by volume oleic acid;
+whether or not the blend contains other substances) is not a fuel for the purposes of the fuel tax law where the blend is not marketed or sold for use as fuel in an internal combustion engine.
+8. A blend of a taxable fuel and another product or other products is not a fuel for the purposes of the fuel tax law where:
+(a)
+the blend is not marketed or sold for use as fuel in an internal combustion engine and
+(b)
+it can be demonstrated that the blend contains either:
+(i)
+a product listed in the Schedule at a concentration equal to or greater than the specified minimum; or
+(ii)
+more than one product listed in the Schedule and the total concentration of those products is equal to or exceeds 10% by volume;
+whether or not the blend contains other substances.
+Example
+An entity produces the following blends and does not market or sell them for use as fuel in an internal combustion engine:
+(1)
+90% toluene with 10% v/v methyl ethyl ketone
+(1)
+90% toluene with 8% v/v methyl ethyl ketone and 2% v/v butanol (Other alcohol)
+(1)
+92% toluene with 4% v/v methyl ethyl ketone and 4% v/v butanol (Other alcohol)
+Under this determination, blends (1) and (2) do not constitute fuel for the purposes of the fuel tax law; blend (3) is a fuel for those purposes.
+Definitions
+9. The following expressions are defined for the purposes of this determination:
+biodiesel has the meaning given by subsection 3(1) of the Excise Tariff Act 1921;
+CAS registry number refers to the unique number allocated to the chemical substance in the registry of the Chemical Abstracts Service, a division of the American Chemical Society as they exist at the time of commencement of this determination;
+taxable fuel means taxable fuel as defined in section 110-5 of the Fuel Tax Act but only if they are classified to subitem 10.25, 10.26, 10.27 or 10.28 of the Schedule to the Excise Tariff Act 1921;
+v/v means volume to volume.
+Schedule
+Item Product CAS Registry
+Number Minimum concentration
+% v/v
+1 Tertiary butyl alcohol 75-65-0 0.5
+2 Other alcohols (other than methanol, ethanol and isopropyl alcohol) - 10.0
+3 Ketones - 10.0
+4 Methyl tertiary butyl ether 1634-04-4 1.0
+5 Di-isopropyl ether 108-20-3 1.0
+6 Other ethers - 10.0
+7 Esters - 10.0
+8 Surfactants 1.0
+9 Silicone Oils 2.0
+10 Oleic Acid 112-80-1 2.0
+11 Water - 5.0
+

@@ -1,0 +1,851 @@
+# Legislative instruments
+## Superannuation
+
+### LI 2024/2 . Taxation Administration Act 1953
+Legislative Instrument
+I, Stephen Jones, Assistant Treasurer and Minister for Financial Services, make the following instrument.
+Part 1—Preliminary
+1 Name
+This instrument is the Taxation Administration (Meaning of End Benefit) Instrument 2024.
+2 Commencement
+(1) Each provision of this instrument specified in column 1 of the table commences, or is taken to have commenced, in accordance with column 2 of the table. Any other statement in column 2 has effect according to its terms.
+Commencement information
+Column 1 Column 2 Column 3
+Provisions Commencement Date/Details
+1. The whole of this instrument The day after this instrument is registered.  
+Note: This table relates only to the provisions of this instrument as originally made. It will not be amended to deal with any later amendments of this instrument.
+(2) Any information in column 3 of the table is not part of this instrument. Information may be inserted in this column, or information in it may be edited, in any published version of this instrument.
+3 Authority
+This instrument is made under the Taxation Administration Act 1953.
+4 Schedules
+Each instrument that is specified in a Schedule to this instrument is amended or repealed as set out in the applicable items in the Schedule concerned, and any other item in a Schedule to this instrument has effect according to its terms.
+5 Definitions
+Note: Expressions have the same meaning in this instrument as in the Taxation Administration Act 1953 as in force from time to time—see paragraph 13(1)(b) of the Legislation Act 2003.
+In this instrument:
+end benefit has the meaning given by the Income Tax Assessment Act 1997.
+family law superannuation payment has the meaning given by the Income Tax Assessment Act 1997.
+superannuation benefit has the meaning given by the Income Tax Assessment Act 1997.
+the Act means the Taxation Administration Act 1953.
+Part 2—Meaning of end benefit
+6 Specified superannuation benefits that are not end benefits
+Under subsection 133-130(2) in Schedule 1 to the Act, all of the following superannuation benefits are specified for the purposes of paragraph 133-130(1)(d) in Schedule 1 to the Act:
+(a)
+family law superannuation payment.
+Note: A superannuation benefit specified for the purposes of paragraph 133-130(1)(d) in Schedule 1 to the Act is excluded from being an end benefit.
+Schedule 1—Repeals
+Taxation Administration Act 1953 (Meaning of End Benefit) Instrument 2013
+The whole of the instrument
+Repeal the instrument
+
+### LI 2023/30 . Superannuation Industry (Supervision) Act 1993
+I, Clare Gibney, delegate of APRA, exempt the class of persons specified in the Schedule from compliance with the modifiable provisions specified in the Schedule.
+Schedule
+1. Name of legislative instrument
+This is Superannuation Industry (Supervision) Act exemption No. 1 of 2023.
+2. Commencement
+This instrument commences on the day after it is registered on the Federal Register of Legislation.
+Note: The register may be accessed at www.legislation.gov.au.
+3. Authority
+This instrument is made under subsection 328(1) of the Act.
+4. Definitions
+In this instrument:
+Act means the Superannuation Industry (Supervision) Act 1993.
+APRA means the Australian Prudential Regulation Authority.
+associate has the meaning given by clause 4 of Schedule 1 of the FSS Act.
+constituent document has the meaning given by clause 2 of Schedule 1 of the FSS Act.
+controlling stake has the meaning given in subsection 10(1) of the Act.
+direct control interest has the meaning given by clause 11 of Schedule 1 of the FSS Act.
+financial benefit means a benefit arising directly from the acquisition or holding of a share, but does not include a payment made to the person in respect of performance of their duties as a director of the RSE licensee.
+FSS Act means the Financial Sector (Shareholdings) Act 1998 (Cth).
+modifiable provision has the meaning given under section 327 of the Act.
+RSE licensee has the meaning given by subsection 10(1) of the Act.
+stake has the meaning given by clause 10 of Schedule 1 of the FSS Act.
+5. Application
+This instrument applies to the following class of persons:
+(a)
+a person nominated for appointment as a director of an RSE licensee in accordance with the RSE licensee's constituent document and subsequently appointed as a director of the RSE licensee; and
+(b)
+a director of an RSE licensee; and
+(c)
+a former director of the RSE licensee.
+6. Modifiable provisions
+The persons identified in section 5 of this instrument are exempt from compliance with sections 29HA and 29JCB of the Act.
+7. Conditions of exemption
+The exemption from compliance with the modifiable provisions identified in section 6 of this instrument is subject to the following conditions specified under subsection 330(2) of the Act:
+(a)
+the person holds a direct control interest in the RSE licensee at a particular time of 15% or less; and
+(b)
+the person holds a stake in the RSE licensee at a particular time of more than 15% only as a result of the aggregation of:
+(i)
+the direct control interest in the RSE licensee that the person holds at that time; and
+(ii)
+the direct control interests in the RSE licensee held at that time by associates of the person; and
+(c)
+the associates of the person referred to in paragraph (b)(ii) are associates only by operation of clause 4(1)(e) of Schedule 1 of the FSS Act and are a director of the RSE licensee; and
+(d)
+the person acquires the controlling stake in the RSE licensee on or after the date of commencement of this instrument; and
+(e)
+the person is not entitled to any financial benefit directly arising from the person's shareholding in the RSE licensee; and
+(f)
+the person must as soon as practicable after ceasing to be a director of the RSE licensee transfer or forfeit the person's shareholding in the RSE licensee subject to the terms of the RSE licensee's constituent document.
+
+### SPR 2016/2 . COMMONWEALTH OF AUSTRALIA . Retirement Savings Accounts Act 1997 . I, James O'Halloran, Deputy Commissioner of Taxation, make this Standard under subsection 45B(3) of the Retirement Savings Accounts Act 1997.
+1. Name of Standard
+This Standard is the RSA Data and Payment Standards (Payments and Information from the Commissioner of Taxation) Amendment 2016.
+2. Commencement
+This Standard commences on the day after its registration on the Federal Register of Legislative Instruments.
+3. Application
+This Standard applies to RSA providers that are required to comply with the RSA Data and Payment Standards (F2014C00902).
+4. What this Standard does
+This Standard amends clause 5 of the RSA Data and Payment Standards 2013.
+5. Amendment
+The following amendment is made to clause 5 of the RSA Data and Payment Standards 2013:
+(a) Clause 5
+Omit; substitute:
+5 When the Standard applies
+Subject to clause 6, this Standard applies to conduct by an entity as follows:
+(a)
+an RSA provider, in relation to rollovers and transfers as the transferring fund or receiving fund, on and after 1 July 2013;
+(b)
+an RSA provider, in relation to receiving contributions from employers on and after 1 July 2014;
+(c)
+an RSA provider, in relation to receiving payments from, and returning amounts required to be repaid to, the Commissioner of Taxation on and after 14 November 2016;
+(d)
+a medium to large employer, in relation to contributions for an employee, on and after 1 July 2014; and
+(e)
+a small employer, in relation to contributions for an employee, on and after 1 July 2015.
+
+### SPR 2014/3 . COMMONWEALTH OF AUSTRALIA . Retirement Savings Accounts Act 1997 . I, Alison Lendon, Deputy Commissioner, Superannuation make this Standard under subsection 45B(3) of the Retirement Savings Accounts Act 1997.
+1 Name of Standard
+This Standard is the RSA Data and Payment Standards (Contribution Transitional Arrangements) Amendment 2014.
+2 Commencement
+This Standard commences on the day after its registration on the Federal Register of Legislative Instruments.
+3 Application
+This Standard applies to employers and RSA providers that are required to comply with the RSA Data and Payment Standards 2013.
+4 What this Standard does
+This Standard amends the contribution transitional arrangements contained in Schedule 1 to the RSA Data and Payment Standards 2013.
+5 Amendment to Schedule 1 to the RSA Data and Payment Standards 2013
+The following amendment is made to Schedule 1 to the RSA Data and Payment Standards 2013: (a) Clause 4
+Omit; substitute:
+4. CONTRIBUTION TRANSITIONAL ARRANGEMENTS
+4.1 Contribution transition-in period
+(a) For the purposes of this Schedule, the contribution transition-in period means the period between 1 July 2014 and 30 June 2017.
+(b) Alternate electronic file formats described in paragraphs 4.2(b) and 4.2(c) must not be used by an employer or an RSA provider after 30 June 2017.
+4.2 Contribution transition-in arrangements - circumstances where electronic file formats that do not conform to the Standard can be used
+Medium to large employer
+(a) For the period 1 July 2014 until 2 November 2014, a medium to large employer may send the information required by regulation 5.07 in the Retirement Savings Accounts Regulations 1997 to an RSA provider in an electronic file format that does not conform with the Standard provided that:
+(i)
+the information is sent in a format the RSA provider has advised the employer it can accept, and
+(ii)
+any payment associated with that information is made using an electronic payment method that the RSA provider has advised the employer it can accept.
+(b) On and after 3 November 2014 and until 30 June 2017, contributions transaction messages dealt with by the document referred to in Schedule 4(a) may be sent by a medium to large employer to an RSA provider in an electronic file format that does not conform with the Standard, provided that they agree in writing that the following conditions are satisfied:
+(i)
+the terms and definitions used in the alternate file format align with the relevant terms and definitions specified in the document referred to in Schedule 2;
+(ii)
+any payment associated with the contributions message conform with a method specified in the document referred to in Schedule 3; and
+(iii)
+alternative data elements and business rules (if any) are documented to show how the business rules and data requirements used in the alternate format align with the business rules and data requirements specified in the document referred to in Schedule 4(a).
+Small employer
+(c) On and after 1 July 2015 and until 30 June 2017, contributions transaction messages dealt with by the document referred to in Schedule 4(a) may be sent by a small employer to an RSA provider in an electronic file format that does not conform with the Standard, provided that they agree in writing that the following conditions are satisfied:
+(i)
+the terms and definitions used in the alternate file format align with the relevant terms and definitions specified in the document referred to in Schedule 2;
+(ii)
+any payment associated with the contributions message conforms with a method specified in the document referred to in Schedule 3; and
+(iii)
+alternative data elements and business rules (if any) are documented to show how the business rules and data requirements used in the alternate format align with the business rules and data requirements specified in the document referred to in Schedule 4(a).
+(d) For the purposes of paragraphs 4.2(b) and 4.2(c), in writing includes any form of electronic communication.
+4.3 Requirement to receive compliant contributions transaction messages
+(a) Subject to clause 4.4, on and after 3 November 2014 or a particular date (the alternative date) as specified under subparagraph 4.3(b)(ii), an RSA provider must maintain a capability to receive from employers, contributions transaction messages that comply with the relevant specifications and requirements contained in the documents referred to in Schedule 4(a), Schedule 5 and Schedule 6 as they exist from time to time.
+(b) An RSA provider has an alternative date if:
+(i)
+the RSA provider has provided an implementation plan to the Commissioner of Taxation on or before 30 September 2014; and
+(ii)
+the implementation plan contains a statement that the RSA provider is able to meet the requirements of paragraph 4.3(a) on and after a particular date which is not later than 1 July 2015.
+(c) If an RSA provider has an alternative date, an employer that is sending contributions transaction messages to that RSA provider can use a transitional arrangement in accordance with paragraph 4.2(a) until that alternative date.
+4.4 Error and outcome response messages
+For the period 1 July 2014 until 1 February 2015, an RSA provider, or a medium to large employer is not required to send or receive a member registration outcome response or a contribution transaction error response message as specified in the documents referred to in Schedule 4(a) and Schedule 6 as they exist from time to time.
+4.5 Contribution induction process
+(a) An employer, or an RSA provider together with an employer, may nominate to the Commissioner to participate in a contribution induction process during a contribution induction period if:
+(i)
+third party certification of an information technology (IT) solution to be applied during a group induction period has been completed before the group induction period commences, and
+(ii)
+there is agreement to complete cross-certification of the IT solution used during the group induction period no later than four weeks after the end of the group induction period.
+(b) The Commissioner will advise an entity if its nomination to participate in the contribution induction process has been accepted.
+(c) If an entity's nomination is accepted, the Commissioner will advise the entity of the group (induction group) the entity will participate in and the group induction period for that induction group.
+(d) If an entity takes part in a contribution induction process, that entity may send or receive contributions transaction messages, and payments associated with those contributions transaction messages, in the manner advised by the Commissioner until the end of their group induction period.
+(e) If an entity takes part in a contribution induction process the entity must comply with the specifications and requirements in the document referred to in Schedule 4(a) after the induction completion date for their group induction period unless clause 4.2 of Schedule 1 applies to the entity after that date.
+(f) For the purposes of this clause:
+contribution induction period means:
+(a)
+for medium to large employers, the period between 1 July 2014 and 30 June 2015, and
+(b)
+for small employers, the period between 1 July 2015 and 30 June 2016.
+contribution induction process means a process identified as such and established by the Commissioner of Taxation.
+group induction period means a period determined by the Commissioner as starting on a particular day (the induction commencement date) and ending on a particular day (the induction completion date), or that period as subsequently varied by the Commissioner for a particular induction group.
+
+### SPR 2013/1 (As Amended) . COMMONWEALTH OF AUSTRALIA . This compilation was prepared on 25 November taking into account amendments up to RSA Data and Payment Standards (Payments and Information from the Commissioner of Taxation) Amendment 2016 (F2016L01738). . Retirement Savings Accounts Act 1997 . made under subsection 45B(3) of the Retirement Savings Accounts Act 1997.
+1 Name of Standard
+This Standard is the RSA Data and Payment Standards 2013.
+2 Commencement
+This Standard commences on the day after its registration on the Federal Register of Legislative Instruments.
+3 Application
+This Standard determines the standards[1] relating to data and payment matters relating to RSAs[2].
+4 Who is covered by this Standard
+This Standard is applicable to:
+(a)
+RSA providers; and
+(b)
+employers in their dealings with RSA providers.[3]
+5 When the Standard applies
+Subject to clause 6, this Standard applies to conduct by an entity as follows:
+(a)
+an RSA provider, in relation to rollovers and transfers as the transferring entity or receiving entity, on and after 1 July 2013;
+(b)
+an RSA provider, in relation to receiving contributions from employers, on and after 1 July 2014;
+(c)
+an RSA provider, in relation to receiving payments from, and returning amounts required to be repaid to, the Commissioner of Taxation on and after 14 November 2016;
+(d)
+a medium to large employer, in relation to contributions for an employee on and after 1 July 2014; and
+(e)
+a small employer, in relation to contributions for an employee on and after 1 July 2015.
+6 The Standard does not apply to certain transactions
+This Standard does not apply to an RSA provider in relation to a closed product .
+Closed product for the purposes of clause 6 means a product that does not receive any contributions or rollovers, whether from an existing RSA holder or any other person, but that may rollover or transfer an RSA holder's withdrawal benefit to another RSA provider or a superannuation entity.
+7 This Standard incorporates by reference documents or content on a website as existing from time to time
+(a) A reference to a document in a Schedule to this Standard is a reference to that document by that name published from time to time by the Commissioner of Taxation and available at www.ato.gov.au.
+(b) A reference to a document or content on a website in a document referred to in paragraph 7(a) of this Standard, is a reference to that document or that content at that website address as it exists from time to time.
+(c) This Standard incorporates by reference the documents referred to in paragraph 7(a) and the documents and content on websites referred to in paragraph 7(b) of this Standard.
+8 Complying with the data and payment standards relating to RSAs
+(a) An RSA provider deals with payments and information relating to a holder of an RSA, or a person for whose benefit a contribution to the RSA is to be made, in a manner that complies with the data and payment standards relating to RSAs if the specifications and requirements as set out in the document, or documents, relevant to the transaction, and as existing from time to time, are met.[4]
+(b) An employer deals with payments and information relating to an employee, for whose benefit a contribution to an RSA is to be made, in a manner that complies with the data and payment standards relating to RSAs if the specifications and requirements as set out in the document, or documents, relevant to the transaction, and as existing from time to time, are met.[5]
+(c) The documents referred to in paragraphs 8(a) and 8(b) are those referred to in clause 7 of this Standard.
+(d) An entity complies with the data and payment standards relating to RSAs during a transition-in period if the entity complies to the extent it is required to comply under the relevant transitional arrangements as set out in Schedule 1 to this Standard.
+9 Terms used in this Standard
+Unless otherwise defined in this clause, terms and phrases used in this Standard have the same meaning as the Retirement Savings Accounts Act 1997 or the Retirement Savings Accounts Regulations 1997, as applicable.
+(a) medium to large employer , has the meaning given by subitem 20(4), and determined at the time under subitem 20(2), of Part 4 of Schedule 1 to the Superannuation Legislation Amendment (Stronger Super) Act 2012.
+(b) small employer , has the meaning given by subitem 20(4), and determined at the time under subitem 20(3), of Part 4 of Schedule 1 to the Superannuation Legislation Amendment (Stronger Super) Act 2012.
+(c) transition-in period , means a period that is relevant to an entity as determined under section 2.2 or paragraph 4.1(a) of Schedule 1 to this Standard.
+SCHEDULE 1 - TRANSITIONAL ARRANGEMENTS
+1. PURPOSE
+This Schedule explains the requirements that must be met during the transitional periods (the rollover transition-in period and the contribution transition-in period) to comply with the data and payment standards relating to RSAs.
+2. ROLLOVER TRANSITIONAL ARRANGEMENTS
+2.1 Rollover transition-in period
+For the purposes of this Schedule, the rollover transition-in period means the period between 1 July 2013 and 31 December 2013.
+2.2 Transition-in completion date
+2.2.1 General transition-in completion date for an entity
+The transition-in completion date for an RSA provider is 20 December 2013, unless the RSA provider has an alternative transition-in completion date.
+Note: the transition-in-period for an RSA provider is the period between 1 July 2013 and 20 December 2013 unless section 2.2.2 applies.
+2.2.2 Alternative transition-in completion date
+(a) APRA may, by notice in writing to an RSA provider, adjust the date in clause 2.2.1 to an alternative date (alternative transition-in completion date) that applies in place of the transition-in completion date.
+(b) An alternative transition-in completion date determined by APRA under paragraph 2.2.2(a) may apply to part or all of the operation of an RSA provider.
+Note: in this case the transition-in-period for an RSA provider (or part of an RSA provider's operation) is the period between 1 July 2013 and the alternative transition - in completion date.
+2.3 Rollover transition-in arrangements
+2.3.1 Temporary entry level profile rollover transaction messages
+For the period between 1 July 2013 and the transition-in completion date or alternative transition-in completion date (as applicable), an RSA provider must as a minimum:
+(a)
+operate the temporary entry level profile (see clause 3.1 of this Schedule) to receive rollover transaction messages; and
+(b)
+maintain operation of the temporary entry level profile to receive rollover transaction messages between the hours of 9am and 5pm, Monday to Friday, excepting public holidays in the receiving entity's state or territory (normal business hours).
+2.3.2 Requirement to receive compliant rollover transaction messages
+On and after 1 July 2013 an RSA provider must maintain a capability to receive rollover transaction messages and associated electronic payments that comply with the relevant specifications and requirements contained in the documents referred to in Schedules 3, 4(b), 5 and 6 to the Standard.
+2.3.3 Requirement to send compliant rollover transaction messages
+On and after the day immediately after the transition-in completion date or alternative transition-in completion date (as applicable), an RSA provider must send rollover transaction messages and associated electronic payments that comply with the relevant specifications and requirements contained in the documents referred to in Schedules 3, 4(b), 5 and 6 to the Standard.
+2.3.4 Temporary entry level profile rollover initiation messages
+(a) For the period between 5 October 2013 and the transition-in completion date or alternative transition-in completion date (as applicable), an RSA provider must as a minimum:
+(i)
+operate the temporary entry level profile (see clause 3.1 of this Schedule) to receive rollover initiation messages; and
+(ii)
+maintain operation of the temporary entry level profile to receive rollover initiation messages during normal business hours.
+2.3.5 Requirement to receive compliant rollover initiation messages
+On and after 5 October 2013 or, if an RSA provider has an alternative transition-in completion date on and after the day immediately after that date, an RSA provider must maintain a capability to receive rollover initiation messages that comply with the relevant specifications and requirements contained in the documents referred to in Schedules 4(b), 5 and 6 to the Standard.
+2.3.6 Requirement to send compliant rollover initiation messages
+On and after the day immediately after the transition-in completion date or alternative transition-in completion date (if applicable), an RSA provider must send rollover initiation messages that comply with the relevant specifications and requirements contained in the documents referred to in Schedules 4(b), 5 and 6 to the Standard.
+2.4 Other arrangements during the rollover transition-in period
+Subject to the requirements specified in clause 2.3 of this Schedule, during the rollover transition-in period, or up to and including an RSA provider's alternative transition-in completion date if this is later than 31 December 2013, RSA providers may continue to:
+(a)
+send rollover transaction messages and make rollover payments in a format that does not conform with the Standard provided all mandatory data elements set out in the documents referred to in Schedules 3 and 4(b) to the Standard are included; and
+(b)
+send rollover initiation messages in a format that does not conform with the Standard provided all mandatory data elements set out in the document referred to in Schedule 4(b) to the Standard are included.
+3. TEMPORARY ENTRY LEVEL PROFILE
+3.1 Temporary entry level profile defined
+The temporary entry level profile is the profile as defined in section 2 of the document Data and Payment Standards - Temporary Entry Level Profile and Default Agreement as it exists from time to time and published by the Commissioner of Taxation and available at www.ato.gov.au.
+3.2 Use of the temporary entry level profile
+The temporary entry level profile must not be used by an RSA provider after 31 December 2013, or if applicable, the alternative transition in completion date as notified to the RSA provider under paragraph 2.2.2(a).
+4. CONTRIBUTION TRANSITIONAL ARRANGEMENTS
+4.1 Contribution transition-in period
+(a) For the purposes of this Schedule, the contribution transition-in period means the period between 1 July 2014 and 30 June 2017.
+(b) Alternate electronic file formats described in paragraphs 4.2(b) and 4.2(c) must not be used by an employer or an RSA provider after 30 June 2017.
+4.2 Contribution transition-in arrangements - circumstances where electronic file formats that do not conform to the Standard can be used
+Medium to large employer
+(a) For the period 1 July 2014 until 2 November 2014, a medium to large employer may send the information required by regulation 5.07 in the Retirement Savings Accounts Regulations 1997 to an RSA provider in an electronic file format that does not conform with the Standard provided that:
+(i)
+the information is sent in a format the RSA provider has advised the employer it can accept, and
+(ii)
+any payment associated with that information is made using an electronic payment method that the RSA provider has advised the employer it can accept.
+(b) On and after 3 November 2014 and until 30 June 2017, contributions transaction messages dealt with by the document referred to in Schedule 4(a) may be sent by a medium to large employer to an RSA provider in an electronic file format that does not conform with the Standard, provided that they agree in writing that the following conditions are satisfied:
+(i)
+the terms and definitions used in the alternate file format align with the relevant terms and definitions specified in the document referred to in Schedule 2;
+(ii)
+any payment associated with the contributions message conform with a method specified in the document referred to in Schedule 3; and
+(iii)
+alternative data elements and business rules (if any) are documented to show how the business rules and data requirements used in the alternate format align with the business rules and data requirements specified in the document referred to in Schedule 4(a).
+Small employer
+(c) On and after 1 July 2015 and until 30 June 2017, contributions transaction messages dealt with by the document referred to in Schedule 4(a) may be sent by a small employer to an RSA provider in an electronic file format that does not conform with the Standard, provided that they agree in writing that the following conditions are satisfied:
+(i)
+the terms and definitions used in the alternate file format align with the relevant terms and definitions specified in the document referred to in Schedule 2;
+(ii)
+any payment associated with the contributions message conforms with a method specified in the document referred to in Schedule 3; and
+(iii)
+alternative data elements and business rules (if any) are documented to show how the business rules and data requirements used in the alternate format align with the business rules and data requirements specified in the document referred to in Schedule 4(a).
+(d) For the purposes of paragraphs 4.2(b) and 4.2(c), in writing includes any form of electronic communication.
+4.3 Requirement to receive compliant contributions transaction messages
+(a) Subject to clause 4.4, on and after 3 November 2014 or a particular date (the alternative date) as specified under subparagraph 4.3(b)(ii), an RSA provider must maintain a capability to receive from employers, contributions transaction messages that comply with the relevant specifications and requirements contained in the documents referred to in Schedule 4(a), Schedule 5 and Schedule 6 as they exist from time to time.
+(b) An RSA provider has an alternative date if:
+(i)
+the RSA provider has provided an implementation plan to the Commissioner of Taxation on or before 30 September 2014; and
+(ii)
+the implementation plan contains a statement that the RSA provider is able to meet the requirements of paragraph 4.3(a) on and after a particular date which is not later than 1 July 2015.
+(c) If an RSA provider has an alternative date, an employer that is sending contributions transaction messages to that RSA provider can use a transitional arrangement in accordance with paragraph 4.2(a) until that alternative date.
+4.4 Error and outcome response messages
+For the period 1 July 2014 until 1 February 2015, an RSA provider, or a medium to large employer is not required to send or receive a member registration outcome response or a contribution transaction error response message as specified in the documents referred to in Schedule 4(a) and Schedule 6 as they exist from time to time.
+4.5 Contribution induction process
+(a) An employer, or an RSA provider together with an employer, may nominate to the Commissioner to participate in a contribution induction process during a contribution induction period if:
+(i)
+third party certification of an information technology (IT) solution to be applied during a group induction period has been completed before the group induction period commences, and
+(ii)
+there is agreement to complete cross-certification of the IT solution used during the group induction period no later than four weeks after the end of the group induction period.
+(b) The Commissioner will advise an entity if its nomination to participate in the contribution induction process has been accepted.
+(c) If an entity's nomination is accepted, the Commissioner will advise the entity of the group (induction group) the entity will participate in and the group induction period for that induction group.
+(d) If an entity takes part in a contribution induction process, that entity may send or receive contributions transaction messages, and payments associated with those contributions transaction messages, in the manner advised by the Commissioner until the end of their group induction period.
+(e) If an entity takes part in a contribution induction process the entity must comply with the specifications and requirements in the document referred to in Schedule 4(a) after the induction completion date for their group induction period unless clause 4.2 of Schedule 1 applies to the entity after that date.
+(f) For the purposes of this clause:
+contribution induction period means:
+(a)
+for medium to large employers, the period between 1 July 2014 and 30 June 2015, and
+(b)
+for small employers, the period between 1 July 2015 and 30 June 2016.
+contribution induction process means a process identified as such and established by the Commissioner of Taxation.
+group induction period means a period determined by the Commissioner as starting on a particular day (the induction commencement date) and ending on a particular day (the induction completion date), or that period as subsequently varied by the Commissioner for a particular induction group.
+SCHEDULE 2 - TERMS AND DEFINITIONS
+The terms and definitions that apply for the purpose of the documents referred to in Schedules 3, 4(a), 4(b), 5 and 6 are those terms and definitions as set out in the document Data and Payment Standards - Superannuation Terms and Definitions as it exists from time to time and published by the Commissioner of Taxation and available at www.ato.gov.au.
+SCHEDULE 3 - PAYMENT METHODS
+The payment methods to be used are those payment methods as set out in the document Data and Payment Standards - Payment Methods as it exists from time to time and published by the Commissioner of Taxation and available at www.ato.gov.au.
+SCHEDULE 4(a) - CONTRIBUTIONS MESSAGE IMPLEMENTATION GUIDE
+The contribution and registration message specifications are those set out in the document Data and Payment Standards - Contributions Message Implementation Guide as it exists from time to time and published by the Commissioner of Taxation and available at www.ato.gov.au.
+SCHEDULE 4(b) - ROLLOVER MESSAGE IMPLEMENTATION GUIDE
+The rollover message specifications are those set out in the document Data and Payment Standards - Rollover Message Implementation Guide as it exists from time to time and published by the Commissioner of Taxation and available at www.ato.gov.au.
+SCHEDULE 5 - MESSAGE ORCHESTRATION AND PROFILES
+The message orchestration and profiles are those set out in the document Data and Payment Standards - Message Orchestration and Profiles as it exists from time to time and published by the Commissioner of Taxation and available at www.ato.gov.au.
+SCHEDULE 6 - ERROR CODE MANAGEMENT
+The error code management to be used is set out in the document Data and Payment Standards - Error Code Management as it exists from time to time and published by the Commissioner of Taxation and available at www.ato.gov.au.
+End Note 1 - Table of Instruments
+The RSA Data and Payment Standards 2013 (in force under subsection 45B(3) of the Retirement Savings Accounts Act 1997) as shown in this compilation is amended as indicated in the Tables below.
+Title Date of FRLI registration Date of commencement Application, saving and transitional provisions
+RSA Data and Payment Standards 2013 31 May 2013
+(see F2013L00881) 1 June 2013 Clause 3
+RSA Data and Payment Standards (Contribution Transitional Arrangements) Amendment 2014 30 June 2014
+(see F2014L00889) 1 July 2014 Clause 3
+RSA Data and Payment Standards (Payments and Information from the Commissioner of Taxation) Amendment 2016 11 November 2016
+(see F2016L01738) 12 November 2016 Clause 5
+End Note 2 - Table of Amendments
+This endnote sets out the amendment history of the RSA Data and Payment Standards 2013.
+Provision affected How affected
+Clause 5 am. F2016L01738
+Schedule 1
+Section 4 rs. F2014L00889
+ad. = added or inserted     am. = amended     rep. = repealed     rs. = repealed and substituted
+
+### RSA Modification Declaration 2007/1 . COMMONWEALTH OF AUSTRALIA . Retirement Savings Account Acts 1997 . I, Wayne Byres, a delegate of APRA, under section 177 of the Retirement Savings Account Act 1997 (the Act), DECLARE that Regulation 5.03 of the Regulations has effect in relation to the class of persons described in the attached Schedule as if it were modified in the manner specified in the attached Schedule.
+Retirement Savings Account Act modification declaration No. 1 of 2007
+The declaration comes into force upon registration on the Federal Register of Legislative Instruments.
+Interpretation
+In this Instrument
+APRA means the Australian Prudential Regulation Authority.
+Federal Register of Legislative Instruments means the register established under section 20 of the Legislative Instruments Act 2003.
+Regulations means the Retirement Savings Account Regulations 1997.
+Schedule - the class of persons to whom this declaration applies
+RSA providers
+Schedule - the manner in which the specified modifiable provision is modified
+Subregulation 5.03(4) of the Regulations is modified by:
+1.
+replacing the word "and" at the end of subparagraph (a)(ii) with the word "or"
+2.
+inserting after subparagraph (a)(ii):
+"(iii)
+the amount was a government co-contribution payment in respect of a member contribution, where the member contribution was made prior to 1 July 2007; and"
+
+### RSA Modification Declaration 2007/2 . COMMONWEALTH OF AUSTRALIA . Retirement Savings Accounts Act 1997 . I, Wayne Byres, a delegate of APRA, under section 177 of the Retirement Savings Account Act 1997 (the Act) and subsection 33(3) of the Acts Interpretation Act 1901, VARY Retirement Savings Account modification declaration No. 1 of 2007 dated 19 November 2007 in the manner set out in the Schedule.
+Retirement Savings Account Act modification declaration No. 2 of 2007
+The declaration comes into force upon registration on the Federal Register of Legislative Instruments.
+Interpretation
+In this Instrument
+APRA means the Australian Prudential Regulation Authority.
+Federal Register of Legislative Instruments means the register established under section 20 of the Legislative Instruments Act 2003.
+Regulations means the Retirement Savings Account Regulations 1997.
+Schedule - the class of persons to whom this declaration applies
+RSA providers
+Schedule
+Retirement Savings Account modification declaration No.1 of 2007 is varied:
+(i)
+in the Schedule - the class of persons to whom this declaration applies, by omitting the words "RSA providers" and replacing them with the words "RSA institutions"; and
+(ii)
+in the Schedule - the manner in which the specified modifiable provision is modified, by omitting the words "a member" and replacing them with the words "an RSA holder" and by omitting the words "the member" and replacing them with the words "the RSA holder".
+
+### LI 2022/3 . Superannuation Industry (Supervision) Act 1993 . I, Ben Kelly, Deputy Commissioner of Taxation, make this determination under paragraph 71(1)(f) of the Superannuation Industry (Supervision) Act 1993 (SISA).
+Legislative Instrument
+1. Name of instrument
+This determination is the Superannuation Industry (Supervision) Self-Managed Superannuation Funds (COVID 19 Rental Income Deferrals - In-House Asset Exclusion) Determination 2022.
+2. Commencement
+This instrument commences on the day after it is registered on the Federal Register of Legislation.
+3. Application
+This instrument applies to the trustee(s) of a self-managed superannuation fund (fund) where the fund acquires or holds an asset that would be an in-house asset as a result of the rent payable under a lease as described in paragraphs 4(a) and (b) being deferred during the 2021-22 income year.
+4. Determination
+For the purposes of paragraph 71(1)(f) of the SISA, where during the 2021-22 income year the fund:
+(a)
+acquires an asset held by the fund by allowing a related party to defer the payment of rent under a lease agreement (on arm's length terms) because of the financial impact of the coronavirus known as COVID-19, or
+(b)
+holds an asset that is an interest in a company or unit trust which is not an in-house asset under paragraph 71(1)(j) of the SISA and regulation 13.22B or regulation 13.22C of the Superannuation Industry (Supervision) Regulations 1994 (SISR), and that company or unit trust allows a tenant to defer the payment of rent under a lease (on arm's length terms) because of the financial impact of the coronavirus known as COVID-19
+the asset is not an in-house asset of the fund in the 2021-22 income year when the rent was deferred, nor any future income years.
+5. Definitions
+Expressions used in this determination have the same meaning as in the SISA and the SISR.
+
+### SPR 2020/2 . Superannuation Industry (Supervision) Act 1993 . I, Louise Clarke , Deputy Commissioner of Taxation, make this determination under paragraph 71(1)(f) of the Superannuation Industry (Supervision) Act 1993.
+Legislative Instrument
+1. Name of instrument
+This determination is the Self Managed Superannuation Funds (COVID-19 Rental income deferrals - In-house Asset Exclusion) Determination 2020.
+2. Commencement
+This instrument commences the day after it is registered on the Federal Register of Legislation.
+3. Application
+This instrument applies to the trustee(s) of a self-managed superannuation fund (fund) where the fund acquires or holds an asset that would be an in-house asset as a result of the rent payable under a lease as described in paragraphs 4(a) and (b) being deferred during one or both of the 2019-20 or 2020-21 income years.
+4. Determination
+For the purposes of paragraph 71(1)(f) of the Superannuation Industry (Supervision) Act 1993, where during one or both of the 2019-20 or 2020-21 income years the fund:
+(a)
+allows a related party to defer the payment of rent under a lease agreement (on arm's length terms) because of the financial impact of the coronavirus known as COVID 19 which creates an asset held by the fund, or
+(b)
+holds an asset that is an interest in a company or unit trust which is not an in house asset under regulation 13.22B or regulation 13.22C of the Superannuation Industry (Supervision) Regulations 1994, and that company or unit trust allows a tenant to defer the payment of rent under a lease (on arm's length terms) because of the financial impact of the coronavirus known as COVID 19
+the asset is not an in house asset of the fund in the 2019-20 or 2020-21 years when the rent was deferred nor any future income years.
+5. Definitions
+Expressions used in this determination have the same meaning as in the Superannuation Industry (Supervision) Act 1993 and the Superannuation Industry (Supervision) Regulations 1994.
+
+### LI 2023/29 . Superannuation Industry (Supervision) Regulations 1994 . I, Carmen Beverley-Smith, delegate of APRA, under subregulations 9AB.12(4A) and 9AB.14(9A) of the Superannuation Industry (Supervision) Regulations 1994 (the Regulations), DETERMINE Superannuation Technical Determination No. 1 of 2023 – Actual and benchmark return formulae modifications in the form set out in the Schedule, which applies to RSE licensees of superannuation entities that offer a Part 6A product that is both a MySuper product and a lifecycle Part 6A product.
+Interpretation
+In this Determination:
+Act means the Superannuation Industry (Supervision) Act 1993.
+APRA means the Australian Prudential Regulation Authority. RSE licensee has the meaning given in section 10(1) of the Act.
+Part 6A product has the meaning given in section 60B of the Act.
+MySuper product has the meaning given in subsection 10(1) of the Act.
+lifecycle Part 6A product has the meaning given in regulation 9AB.3 of the Regulations.
+Schedule
+Superannuation Technical Determination No. 1 of 2023 – Actual and benchmark return formulae modifications
+Part 1 – Authority, commencement and interpretation
+1. Name of legislative instrument
+This instrument is Superannuation Technical Determination No. 1 of 2023 – Actual and benchmark return formulae modifications.
+2. Commencement
+This instrument commences on the day after it is registered on the Federal Register of Legislation.
+Note: The register may be accessed at www.legislation.gov.au.
+3. Authority
+This instrument is made under subregulations 9AB.12(4A) and 9AB.14(9A) of the Superannuation Industry (Supervision) Regulations 1994.
+4. Definitions
+In this instrument:
+Act means Superannuation Industry (Supervision) Act 1993.
+actual return formula means the formula specified in subregulation 9AB.12(2) of the Regulations.
+benchmark return formula means the formula specified in subregulation 9AB.14(2) of the Regulations.
+change of lifestage, in relation to a lifecycle Part 6A product, means if the following circumstances exist:
+(a)
+the product has particular lifestages at the end of a quarter in a lookback period for the product in respect of a financial year; and
+(b)
+the product has different lifestages at the end of a later quarter in the lookback period.
+Note 1: A later quarter mentioned in paragraph (b) must immediately follow the quarter mentioned in paragraph (a).
+Note 2: For the lookback period, a lifecycle Part 6A product may undergo one or more changes of lifestage.
+change event means the date of a change of lifestage in relation to a lifecycle Part 6A product other than due to:
+(a)
+the deletion of a lifestage catering to an older membership cohort due to insufficient members; or
+(b)
+the creation of a lifestage to cater for a younger membership cohort.
+day X means the day prior to the change event.
+lifecycle Part 6A product has the meaning given in regulation 9AB.3 of the Regulations.
+lookback period has the meaning given in regulation 9AB.6 of the Regulations.
+MySuper product has the meaning given in subsection 10(1) of the Act.
+Part 6A product has the meaning given in section 60B of the Act.
+Regulations means the Superannuation Industry (Supervision) Regulations 1994.
+5. Application
+This instrument applies to an RSE licensee of a superannuation entity that offers a Part 6A product that is both a MySuper product and a lifecycle Part 6A product.
+Part 2 – Determination of modifications to the actual return formula and benchmark return formula
+6. Circumstances where modifications to the formulae applies
+The modifications to the actual return formula and benchmark return formula specified in sections 7 and 8 apply to a lifecycle Part 6A product if there has been a change of lifestage.
+7. Modifications to the actual return formula
+(1) The actual return for a lifecycle Part 6A product is the amount calculated using the actual return formula, as modified in the way specified in subsection (2).
+(2) In relation to a quarter during which a change event occurs, modify the actual return formula by substituting the definition of "lifestage weight" in subregulation 9AB.4(1) with:
+"(1) The lifestage weight of a Part 6A product for the period from:
+(a)
+the beginning of the quarter to Day X is:
+(i)
+the market value at the end of the previous quarter of all investments supporting the Part 6A product that are referable to the lifestage;
+divided by;
+(ii)
+the market value at the end of the previous quarter of all investments supporting the Part 6A product that are referable to a lifestage of the Part 6A product;
+(b)
+the change event to the end of the quarter is:
+(i)
+the market value at the end of the current quarter of all investments supporting the Part 6A product that are referable to the lifestage;
+divided by;
+(ii)
+the market value at the end of the current quarter of all investments supporting the Part 6A product that are referable to a lifestage of the Part 6A product."
+8. Modifications to the benchmark return formula b
+(1) The benchmark return for a lifecycle Part 6A product is the amount calculated using the benchmark return formula, as modified in the way specified in subsections (2) to (5).
+(2) In relation to a quarter during which a change event occurs, modify the benchmark return formula by substituting the definition of "lifestage weight" in subregulation 9AB.4(1) of the Regulations with:
+"(1) The lifestage weight of a Part 6A product for the period from:
+(a)
+the beginning of the quarter to Day X is:
+(i)
+the market value at the end of the previous quarter of all investments supporting the Part 6A product that are referable to the lifestage;
+divided by;
+(ii)
+the market value at the end of the previous quarter of all investments supporting the Part 6A product that are referable to a lifestage of the Part 6A product;
+(b)
+the change event to the end of the quarter is:
+(i)
+the market value at the end of the current quarter of all investments supporting the Part 6A product that are referable to the lifestage;
+divided by;
+(ii)
+the market value at the end of the current quarter of all investments supporting the Part 6A product that are referable to a lifestage of the Part 6A product."
+(3) In relation to a quarter during which a change event occurs, for the part of a quarter from change event to end of the quarter, modify the benchmark return formula by substituting "SAAa,j,t-1" with "SAAa,j,t".
+(4) Subsection (5) applies if a change event occurs at a time other than the end of a quarter.
+(5) For the purposes of the definition of index in regulation 9AB.5A of the Regulations, if the value of the assumed index for a covered asset class with 'unlisted' in its description in the table in subregulation 9AB.17(7) of the Regulations is not available on Day X, for the periods from:
+(a)
+the start of the quarter to Day X; and
+(b)
+the change event to the end of the quarter,
+derive an index value at Day X through linear interpolation using the index values available immediately before and after Day X.
+Note: The derived index value will then be used in the formula specified in the definition of index in regulation 9AB.5A of the Regulations to calculate an index amount. The index amount will in turn be used in the benchmark return formula.
+
+### SPR 2021/3 . Superannuation Industry (Supervision) Act 1993 . I, Louise Clarke, Deputy Commissioner of Taxation, make this determination under subsection 34K(3) of the Superannuation Industry (Supervision) Act 1993.
+Legislative Instrument
+1 Name of Standard
+This Standard is the Superannuation Data and Payment Standards (Release Authorities, and SMSF Rollovers) Amendment 2021.
+2. Commencement
+This Standard commences on the day after its registration on the Federal Register of Legislation.
+3. Application
+This Standard applies to trustees of regulated superannuation funds and approved deposit funds that are required to comply with the Superannuation Data and Payment Standards 2012 (F2016C01040) registered on 9 December 2016.
+4. What this Standard does
+This Standard amends clause 2, clause 4, clause 5, clause 6, clause 8 and clause 9 of the Superannuation Data and Payment Standards 2012.
+This Standard requires trustees of self-managed superannuation funds (SMSFs) to comply with the Superannuation Data and Payment Standards 2012 in relation to rollovers and transfers that are requested on or after 31 March 2021.
+This Standard also requires trustees of both SMSFs and APRA-regulated superannuation entities, in relation to release authorities issued on or after 31 March 2021 by the Commissioner of Taxation under Division 131 of Schedule 1 to the Taxation Administration Act 1953, to comply with the Superannuation Data and Payment Standards 2012. However, this Standard does not apply to a release authority issued by the Commissioner on or after 31 March 2021 where the release authority is issued outside of requirements of the Superannuation Data and Payment Standards 2012.
+This Standard repeals Schedule 1 to the Superannuation Data and Payment Standards 2012.
+5. Amendment
+The following amendments are made to clause 2, clause 4, clause 5, clause 6, clause 8 and clause 9 of the Superannuation Data and Payment Standards 2012 and repeals Schedule 1 to the Superannuation Data and Payment Standards 2012:
+Clause 2
+Omit the words: Federal Register of Legislative Instruments
+Substitute the words: Federal Register of Legislation
+Clause 4
+Omit subclause 4(a)
+Insert: trustees of APRA-regulated superannuation entities;
+Subclause 4(b), omit all
+Substitute:
+(b) trustees of self-managed superannuation funds (SMSFs) except in relation to:
+(i)
+receiving contributions from employers that are related parties of the SMSF; and
+(ii)
+information or payments required under the Superannuation (Unclaimed Money and Lost Members) Act 1999.
+Clause 5
+After subclause 5(d) insert:
+(da) a trustee of an SMSF, in relation to rollovers and transfers as the transferring fund or receiving fund, requested on and after 31 March 2021;
+(db) a trustee of an APRA-regulated superannuation entity or an SMSF, in relation to a release authority issued by the Commissioner of Taxation under Division 131 of Schedule 1 to the Taxation Administration Act 1953, on and after 31 March 2021;
+Clause 6
+Omit:
+This Standard does not apply to an APRA-regulated superannuation entity in relation to a closed product .
+Closed product for the purposes of clause 6, means a product that does not receive any contributions or rollovers, whether from an existing member or any other person, but that may rollover or transfer a member's withdrawal benefit to another superannuation entity.
+After:
+6 The Standard does not apply to certain transactions
+Insert:
+This Standard does not apply to:
+(a)
+an APRA-regulated superannuation entity in relation to a closed product .
+(b)
+a rollover or transfer from a regulated superannuation fund or approved deposit fund if, when the transaction occurs, the superannuation entity is non-complying.
+(c)
+a trustee of a regulated superannuation fund or approved deposit fund that has received a release authority issued on or after 31 March 2021 by the Commissioner of Taxation under Division 131 of Schedule 1 to the Taxation Administration Act 1953 outside of this Standard.
+Clause 8
+Omit subclause 8(d)
+Clause 9 Terms used in this Standard
+Omit subclause 9(c):
+Before:
+(a)
+medium to large employer , has the meaning given by subitem 20(4), and determined at the time under subitem 20(2), of Part 4 of Schedule 1 to the Superannuation Legislation Amendment (Stronger Super) Act 2012.
+Insert:
+(a)
+APRA-regulated superannuation entity means an approved deposit fund or a regulated superannuation fund, but not a self-managed superannuation fund.
+(b)
+Closed product for the purposes of clause 6, means a product that does not receive any contributions or rollovers, whether from an existing member or any other person, but that may rollover or transfer a member's withdrawal benefit to another superannuation entity.
+Amend:
+Existing (a) and (b) to (c) and (d) below:
+(c)
+medium to large employer , has the meaning given by subitem 20(4), and determined at the time under subitem 20(2), of Part 4 of Schedule 1 to the Superannuation Legislation Amendment (Stronger Super) Act 2012.
+(d)
+small employer has the meaning given by subitem 20(4), and determined at the time under subitem 20(3), of Part 4 of Schedule 1 to the Superannuation Legislation Amendment (Stronger Super) Act 2012.
+SCHEDULE 1 - TRANSITIONAL ARRANGEMENTS
+Omit this Schedule
+
+### SPR 2016/1 . COMMONWEALTH OF AUSTRALIA . Superannuation Industry (Supervision) Act 1993 . I, James O'Halloran, Deputy Commissioner of Taxation, make this Standard under subsection 34K(3) of the Superannuation Industry (Supervision) Act 1993.
+1 Name of Standard
+This Standard is the Superannuation Data and Payment Standards (Payments and Information from the Commissioner of Taxation) Amendment 2016.
+2. Commencement
+This Standard commences on the day after its registration on the Federal Register of Legislative Instruments.
+3. Application
+This Standard applies to employers and trustees of superannuation entities that are required to comply with the Superannuation Data and Payment Standards (F2014C00783).
+4. What this Standard does
+This Standard amends clause 5 of the Superannuation Data and Payment Standards 2012.
+5. Amendment
+The following amendment is made to clause 5 of the Superannuation Data and Payment Standards 2012:
+(a) Clause 5
+Omit; substitute:
+5 When the Standard applies
+Subject to clause 6, this Standard applies to conduct by an entity as follows:
+(a)
+a trustee of an APRA-regulated superannuation entity, in relation to rollovers and transfers as the transferring fund or receiving fund, on and after 1 July 2013;
+(b)
+a trustee of an APRA-regulated superannuation entity, in relation to receiving contributions from employers on and after 1 July 2014;
+(c)
+a trustee of an APRA-regulated superannuation entity, in relation to receiving payments from, and returning amounts required to be repaid to, the Commissioner of Taxation on and after 14 November 2016;
+(d)
+a trustee of an SMSF, in relation to receiving contributions from employers that are not related parties of the SMSF on and after 1 July 2014;
+(e)
+a medium to large employer, in relation to contributions for an employee, other than contributions to an SMSF that is a related party of the employer, on and after 1 July 2014; and
+(f)
+a small employer, in relation to contributions for an employee, other than contributions to an SMSF that is a related party of the employer, on and after 1 July 2015.
+
+### SPR 2014/1 . COMMONWEALTH OF AUSTRALIA . Superannuation Industry (Supervision) Act 1993 . I, Alison Lendon, Deputy Commissioner of Taxation, make this determination under paragraph 71(1)(f) of the Superannuation Industry (Supervision) Act 1993.
+1. Name of Determination
+This determination is the Self Managed Superannuation Funds (Limited Recourse Borrowing Arrangements - In-house Asset Exclusion) Determination 2014.
+2. Commencement
+This determination is taken to have commenced on 24 September 2007.
+3. Determination
+3.1. An asset (the investment asset) of a self managed superannuation fund (the fund) that is an investment in a related trust of the fund, is not an in-house asset of the fund at a time (the test time) where:
+(a)
+the application of subsection 71(8) of the Superannuation Industry (Supervision) Act 1993 (SIS Act) would result in the investment asset not being an in-house asset of the fund at the test time but for the fact that:
+(i)
+if a borrowing referred to in paragraph 71(8)(b) of the SIS Act has not yet begun - such a borrowing has not yet begun; and
+(ii)
+the related trust does not yet hold the asset referred to in paragraph 71(8)(c) of the SIS Act; and
+(b)
+it is reasonable to conclude at the test time that:
+(i)
+if a borrowing referred to in paragraph 71(8)(b) of the SIS Act has not yet begun - such a borrowing will occur; and
+(ii)
+the related trust will hold the asset referred to in paragraph 71(8)(c) of the SIS Act; and
+(iii)
+the application of subsection 71(8) of the SIS Act would result in the investment asset not being an in-house asset of the fund from the time the related trust begins to hold the asset referred to in paragraph 71(8)(c) of the SIS Act.
+3.2. An asset (the investment asset) of a self managed superannuation fund (the fund) that is an investment in a related trust of the fund, is not an in-house asset of the fund at a time (the test time) where:
+(a)
+the application of subsection 71(8) of the Superannuation Industry (Supervision) Act 1993 (SIS Act) resulted in the investment asset not being an in-house asset of the fund at all times from when the related trust began to hold the asset referred to in paragraph 71(8)(c) of the SIS Act until a borrowing referred to in paragraph 71(8)(b) of the SIS Act was repaid; and
+(b)
+the application of subsection 71(8) of the SIS Act would result in the investment asset not being an in-house asset of the fund at the test time but for the fact that that borrowing has been repaid.
+4. Definitions
+Expressions used in this determination have the same meaning as in the SIS Act.
+
+### SPR 2012/1 . Superannuation Industry (Supervision) Act 1993 . made under subsection 34K(3) of the Superannuation Industry (Supervision) Act 1993.
+Compilation date: 30 March 2021
+Includes amendments up to: F2021L00361
+Registered: 27 April 2021
+1. Name of Standard
+This Standard is the Superannuation Data and Payment Standards 2012.
+3 Application
+This Standard determines the standards (superannuation data and payment standards[1]) relating to superannuation data and payment matters[2] for the purposes of the Superannuation Industry (Supervision) Act 1993.
+4 Who is covered by this Standard
+The superannuation data and payment standards are applicable to[3]:
+(a)
+trustees of APRA-regulated superannuation entities;
+(b)
+trustees of self-managed superannuation funds (SMSFs) except in relation to:
+(i)
+receiving contributions from employers that are related parties of the SMSF; and
+(ii)
+information or payments required under the Superannuation (Unclaimed Money and Lost Members) Act 1999.
+(c)
+employers in their dealings with superannuation entities except for contributions made by an employer for an employee to an SMSF where the employer is a related party of the SMSF.
+5 When the Standard applies
+Subject to clause 6, this Standard applies to conduct by an entity as follows:
+(a)
+a trustee of an APRA-regulated superannuation entity, in relation to rollovers and transfers as the transferring fund or receiving fund, on and after 1 July 2013;
+(b)
+a trustee of an APRA-regulated superannuation entity, in relation to receiving contributions from employers, on and after 1 July 2014;
+(c)
+a trustee of an APRA-regulated superannuation entity, in relation to receiving payments from, and returning amounts required to be repaid to, the Commissioner of Taxation on and after 14 November 2016;
+(d)
+a trustee of an SMSF, in relation to receiving contributions from employers that are not related parties of the SMSF on and after 1 July 2014;
+(da)
+a trustee of an SMSF, in relation to rollovers and transfers as the transferring fund or receiving fund, requested on and after 31 March 2021;
+(db)
+a trustee of an APRA-regulated superannuation entity or an SMSF, in relation to a release authority issued by the Commissioner of Taxation under Division 131 of Schedule 1 to the Taxation Administration Act 1953, on and after 31 March 2021;
+(e)
+a medium to large employer, in relation to contributions for an employee, other than contributions to an SMSF that is a related party of the employer, on and after 1 July 2014; and
+(f)
+a small employer, in relation to contributions for an employee, other than contributions to an SMSF that is a related party of the employer, on and after 1 July 2015.
+6 The Standard does not apply to certain transactions
+This Standard does not apply to:
+(a)
+an APRA-regulated superannuation entity in relation to a closed product.
+(b)
+a rollover or transfer from a regulated superannuation fund or approved deposit fund if, when the transaction occurs, the superannuation entity is non-complying.
+(c)
+a trustee of a regulated superannuation fund or approved deposit fund that has received a release authority issued on or after 31 March 2021 by the Commissioner of Taxation under Division 131 of Schedule 1 to the Taxation Administration Act 1953 outside of this Standard.
+7 This Standard incorporates by reference documents or content on a website as existing from time to time
+(a)
+A reference to a document in a Schedule to this Standard is a reference to that document by that name published from time to time by the Commissioner of Taxation and available at www.ato.gov.au.
+(b)
+A reference to document or content on a website in a document referred to in paragraph 7(a) of this Standard, is a reference to that document or that content at that website address as it exists from time to time.
+(c)
+This Standard incorporates by reference the documents referred to in paragraph 7(a) and the documents and content on websites referred to in paragraph 7(b) of this Standard.
+8 Complying with the superannuation data and payment standards
+(a)
+A trustee of a superannuation entity deals with payments and information relating to a member of a superannuation entity, or a person for whose benefit a contribution to the superannuation entity is to be made, in a manner that complies with the superannuation data and payment standards if the specifications and requirements as set out in the document, or documents, relevant to the transaction, and as existing from time to time, are met.[4]
+(b)
+An employer deals with payments and information relating to an employee, for whose benefit a contribution to a superannuation entity is to be made, in a manner that complies with the superannuation data and payment standards if the specifications and requirements as set out in the document, or documents, relevant to the transaction, and as existing from time to time, are met.[5]
+(c)
+The documents referred to in paragraphs 8(a) and 8(b) are those referred to in clause 7 of this Standard.
+9 Terms used in this Standard
+Unless otherwise defined in this clause, terms and phrases used in this Standard have the same meaning as the Superannuation Industry (Supervision) Act 1993 or Superannuation Industry (Supervision) Regulations 1994, as applicable.
+(a)
+APRA-regulated superannuation entity means an approved deposit fund or a regulated superannuation fund, but not a self-managed superannuation fund.
+(b)
+Closed product for the purposes of clause 6, means a product that does not receive any contributions or rollovers, whether from an existing member or any other person, but that may rollover or transfer a member's withdrawal benefit to another superannuation entity.
+(c)
+medium to large employer, has the meaning given by subitem 20(4), and determined at the time under subitem 20(2), of Part 4 of Schedule 1 to the Superannuation Legislation Amendment (Stronger Super) Act 2012.
+(d)
+small employer has the meaning given by subitem 20(4), and determined at the time under subitem 20(3), of Part 4 of Schedule 1 to the Superannuation Legislation Amendment (Stronger Super) Act 2012.
+SCHEDULE 2 - TERMS AND DEFINITIONS
+The terms and definitions that apply for the purpose of the documents referred to in Schedules 3, 4(a), 4(b), 5 and 6 are those terms and definitions as set out in the document Data and Payment Standards - Superannuation Terms and Definitions as it exists from time to time and published by the Commissioner of Taxation and available at www.ato.gov.au.
+SCHEDULE 3 - PAYMENT METHODS
+The payment methods to be used are those payment methods as set out in the document Data and Payment Standards - Payment Methods as it exists from time to time and published by the Commissioner of Taxation and available at www.ato.gov.au.
+SCHEDULE 4(a) - CONTRIBUTIONS MESSAGE IMPLEMENTATION GUIDE
+The contribution and registration message specifications are those set out in the document Data and Payment Standards - Contributions Message Implementation Guide as it exists from time to time and published by the Commissioner of Taxation and available at www.ato.gov.au.
+SCHEDULE 4(b) - ROLLOVER MESSAGE IMPLEMENTATION GUIDE
+The rollover message specifications are those set out in the document Data and Payment Standards - Rollover Message Implementation Guide as it exists from time to time and published by the Commissioner of Taxation and available at www.ato.gov.au.
+SCHEDULE 5 - MESSAGE ORCHESTRATION AND PROFILES
+The message orchestration and profiles are those set out in the document Data and Payment Standards - Message Orchestration and Profiles as it exists from time to time and published by the Commissioner of Taxation and available at www.ato.gov.au.
+SCHEDULE 6 - ERROR CODE MANAGEMENT
+The error code management to be used is set out in the document Data and Payment Standards - Error Code Management as it exists from time to time and published by the Commissioner of Taxation and available at www.ato.gov.au.
+End Note 1 - Table of Instruments
+The Superannuation Data and Payment Standards 2012 (in force under subsection 34K(3) of the Superannuation Industry (Supervision) Act 1993)) as shown in this compilation is amended as indicated in the Tables below.
+Title Date of FRLI registration Date of commencement Application, saving and transitional provisions
+Superannuation Data and Payment Standards 2012 11 January 2013
+(see F2013L00041) 12 January 2013 Clause 3
+Superannuation Data and Payment Standards (Minor Amendments) 2013 31 May 2013
+(see F2013L00879) 1 June 2013 Clause 3
+Superannuation Data and Payment Standards (Contribution Transitional Arrangements) Amendment 2014 27 May 2014
+(see F2014L00608) 28 May 2014 Clause 3
+Superannuation Data and Payment Standards (Payments and Information from the Commissioner of Taxation) Amendment 2016 11 November 2016
+(see F2016L01737) 12 November 2016 Clause 5
+Superannuation Data and Payment Standards (Release Authorities, and SMSF Rollovers) Amendment 2021 29 March 2021
+(F2021L00361) 30 March 2021 Clause 3
+End Note 2 - Table of Amendments
+This endnote sets out the amendment history of the Superannuation Data and Payment Standards 2012.
+Provision affected How affected
+Clause 2 rep. LA s 48D
+am. F2021L00361 (amdt never applied (s 5))
+Clause 4 am. F2014L00608; F2021L00361
+ed. C4
+Clause 5 am. F2013L00879; F2016L01737; F2021L00361
+Clause 6 am. F2021L00361
+ed. C4
+Clause 7 am. F2013L00879
+Clause 8 am. F2021L00361
+Clause 9 am. F2013L00879; F2021L00361
+Schedule 1 am. F2013L00879
+rep. F2021L00361
+Schedule 4(a)
+Schedule 4(A) heading rep. F2013L00879
+Schedule 4(a) heading ad. F2013L00879
+Schedule 4(b)
+Schedule 4(B) heading rep. F2013L00879
+Schedule 4(b) heading ad. F2013L00879
+ad. = added or inserted     am. = amended     amdt = amendment     C[x] = Compilation No. x     ed. = editorial change     LA = Legislation Act 2003     rep. = repealed     rs. = repealed and substituted
+End Note 3 - Editorial changes
+The Legislation Act 2003 authorises First Parliamentary Counsel to make editorial and presentational changes to a compiled law in preparing a compilation of the law for registration. The changes must not change the effect of the law. Editorial changes take effect from the compilation registration date.
+If the compilation includes editorial changes, the notes will include a brief outline of the changes in general terms. Full details of any changes can be obtained from the Office of Parliamentary Counsel.
+The editorial change amendments can be given effect as intended and incorporated into the compiled law and the abbreviation "ed" will be added to the details of the amendment in the Table of Amendments.
+In preparing this compilation for registration, the following kinds of editorial change(s) were made under the Legislation Act 2003.
+Paragraph 4(a)
+Kind of editorial change
+Show the effect of an amendment of the instrument
+Details of editorial change
+Section 5 of the Superannuation Data and Payment Standards (Release Authorities, and SMSF Rollovers) Amendment 2021 provides, in part, as follows:
+Clause 4
+Omit subclause 4(a)
+Insert: trustees of APRA-regulated superannuation entities;
+The substituted paragraph does not contain a reference to the paragraph lettering.
+This compilation was editorially changed to show the effect of an amendment of the instrument by inserting "(a)" at the beginning of the paragraph.
+Clause 6
+Kind of editorial change
+Give effect to the misdescribed amendment as intended
+Details of editorial change
+Section 5 of the Superannuation Data and Payment Standards (Release Authorities, and SMSF Rollovers) Amendment 2021 provides, in part, as follows:
+Clause 6
+Omit:
+This Standard does not apply to an APRA-regulated superannuation entity in relation to a closed product.
+Closed product for the purposes of clause 6, means a product that does not receive any contributions or rollovers, whether from an existing member or any other person, but that may rollover or transfer a member's withdrawal benefit to another superannuation entity.
+However, there is no comma following "clause 6" in the definition of closed product in clause 6.
+This compilation was editorially changed to omit the text in clause 6 to give effect to the misdescribed amendment as intended.
+
+### SPR 2007/2 . COMMONWEALTH OF AUSTRALIA . Superannuation Industry (Supervision) Act 1993 and Acts Interpretation Act 1901 . I, Raelene Vivian, Deputy Commissioner of Taxation, make this determination under subparagraph 62(1)(b)(v) of the Superannuation Industry (Supervision) Act 1993 and under subsection 33(3) of the Acts Interpretation Act 1901
+1. Name of Determination
+This determination is the Superannuation Industry (Supervision) Act approval of provision of benefits (No.1) 2007.
+2. Commencement
+This instrument comes into force from the day after registration on the Federal Register of Legislative Instruments.
+3. What this Instrument does
+1. The provision of benefits for or in respect of each member of the fund which Part 6 of the Superannuation Industry (Supervision) Regulations 1994.
+(a)
+permits to be paid (by being cashed, rolled over or transferred); or
+(b)
+requires to be paid;
+when, to the extent that, and to the persons to whom, the fund is permitted or required under Part 6 to pay them.
+2. The provision of benefits referred to in paragraph 1 includes:
+(a)
+provision pursuant to Part 6 of the Superannuation Industry (Supervision) Regulations 1994 as modified by the Australian Taxation Office under section 332 of the Superannuation Industry (Supervision) Act 1993; and
+(b)
+provision pursuant to Part 6 of the Superannuation Industry (Supervision) Regulations 1994 where the provision of the benefit is facilitated by an exemption made by the Australian Taxation Office under section 328 of the Superannuation Industry (Supervision) Act 1993.
+
+### SIS Modification Declaration 2006/1 . COMMONWEALTH OF AUSTRALIA . Superannuation Industry (Supervision) Act 1993 . I, Thomas Karp, a delegate of APRA, under section 332 of the Superannuation Industry Supervision (Act) 1993 (the Act), DECLARE that Division 6.7 of the Regulations has effect as if it were modified in the manner specified in the attached Schedule.
+Superannuation Industry (Supervision) modification declaration No. 1 of 2006
+This declaration comes into force upon registration of this instrument on the Federal Register of Legislative Instruments.
+Interpretation
+In this instrument
+APRA means the Australian Prudential Regulation Authority.
+Federal Register of Legislative Instruments means the register established under section 20 of the Legislative Instruments Act 2003.
+Regulations means the Superannuation Industry (Supervision) Regulations 1994.
+Schedule - the manner in which the specified modifiable provisions are modified
+1. Division 6.7 is modified by including, after subregulation 6.42(2):
+6.42A Transitional arrangements for splittable contributions
+1.
+Subject to subregulation (2), if a regulated superannuation fund (the receiving fund) receives before 1 July 2006 an amount rolled over or transferred by another regulated superannuation fund (the transferring fund), and that amount includes an amount that was a splittable contribution in the transferring fund, the amount that was a splittable contribution is taken to be a splittable contribution in the receiving fund.
+2.
+Subregulation (1) does not apply where:
+(a)
+the transferring fund is a self managed superannuation fund; or
+(b)
+the amount is rolled over or transferred pursuant to regulation 6.45; or
+(c)
+the trustee of a transferring fund has given effect to an application under subregulation 6.44(1) from the member in respect of whom the rollover or transfer was received.
+
+### SIS Modification Declaration 2006/3 . COMMONWEALTH OF AUSTRALIA . Superannuation Industry (Supervision) Act 1993 . I, Thomas Karp, a delegate of APRA, under section 332 of the Superannuation Industry Supervision (Act) 1993 (the Act), DECLARE that Regulation 6.21 of the Regulations has effect in relation to the class of persons described in the attached Schedule, as if it were modified in the manner specified in the attached Schedule.
+Superannuation Industry (Supervision) modification declaration No. 3 of 2006
+The declaration comes into force upon registration on the Federal Register of Legislative Instruments.
+Interpretation
+In this Instrument
+APRA means the Australian Prudential Regulation Authority.
+Federal Register of Legislative Instruments means the register established under section 20 of the Legislative Instruments Act 2003.
+Regulations means the Superannuation Industry (Supervision) Regulations 1994.
+Schedule - the class of persons to whom this declaration applies
+Trustees of regulated superannuation funds
+Schedule - the manner in which the specified modifiable provisions are modified
+Regulation 6.21 is to have effect in relation to trustees and members of superannuation entities as if it was modified, by inserting after subregulation 6.21(1C)
+(as inserted by Modification Declaration No 24):
+"6.21(1D)
+During the period 10 May 2006 to 30 June 2007:
+(i)
+a member's benefits in a regulated superannuation fund (other than the member's post-65 employer-financed benefits) are not required to be cashed in accordance with paragraphs 6.21(1)(a), 6.21(1)(b) or 6.21(1) (c); and
+(ii)
+a member's post-65 employer-financed benefits are not required to be cashed in accordance with paragraphs 6.21(1A)(a) or 6.21(1A)(b).
+6.21(1E)
+The cashing of a member's benefits (including the member's post-65 employer-financed benefits) by a trustee during the period 10 May 2006 to the date of registration of this modification declaration is not a breach of regulation 6.21 as modified.
+

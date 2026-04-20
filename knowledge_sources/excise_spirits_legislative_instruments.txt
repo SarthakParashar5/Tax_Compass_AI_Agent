@@ -1,0 +1,205 @@
+# Legislative instruments
+## Excise - Spirits
+
+### LI 2024/26 . Excise Act 1901
+Legislative Instrument
+I, Ben Kelly, Deputy Commissioner of Taxation, make the following determination.
+1 Name
+This instrument is the Excise (Concessional Spirits – Class of Persons) Determination 2024.
+2 Commencement
+(1) Each provision of this instrument specified in column 1 of the table commences, or is taken to have commenced, in accordance with column 2 of the table. Any other statement in column 2 has effect according to its terms.
+Commencement information
+Column 1 Column 2 Column 3
+Provisions Commencement Date/Details
+The whole of this instrument 1 January 2025. 1 January 2025
+Note: This table relates only to the provisions of this instrument as originally made. It will not be amended to deal with any later amendments of this instrument.
+(2) Any information in column 3 of the table is not part of this instrument. Information may be inserted in this column, or information in it may be edited, in any published version of this instrument.
+3 Authority
+This instrument is made under section 77FE of the Act.
+4 Definitions
+In this instrument:
+Act means the Excise Act 1901.
+education institution has the meaning given by section 195-1 of the GST Act.
+government related entity has the meaning given by section 195-1 of the GST Act.
+GST Act means the A New Tax System (Goods and Services Tax) Act 1999.
+health care practitioner means a person who:
+(a)
+is a health practitioner as defined in section 3 of the Therapeutic Goods Act 1989; or
+(b)
+belongs to a class of persons specified in column 2 of item 4 in Schedule 8 to the Therapeutic Goods Regulations 1990.
+health facility means a health, aged care or other facility that employs at least one health care practitioner in their capacity as a health care practitioner.
+hospital has the meaning given by subsection 121-5(5) of the Private Health Insurance Act 2007.
+institute of medical research means an entity whose principal activity is medical research as defined in section 4 of the National Health and Medical Research Council Act 1992, and which is:
+(a)
+established by or under a law of the Commonwealth, or a State or Territory;
+(b)
+accredited by the National Health and Medical Research Council (NHMRC); or
+(c)
+affiliated with an Australian university or hospital.
+medical institution means:
+(a)
+a hospital;
+(b)
+a health facility; or
+(c)
+an institute of medical research.
+Tariff Act means the Excise Tariff Act 1921.
+veterinary practitioner means a person registered under relevant Commonwealth, State or Territory laws to practice veterinary sciences or veterinary surgery.
+5 Schedules
+Each instrument that is specified in a Schedule to this instrument is amended or repealed as set out in the applicable items in the Schedule concerned, and any other item in a Schedule to this instrument has effect according to its terms.
+6 Classes of persons
+The classes of persons determined for the purposes of subitem 3.6 of the Schedule to the Tariff Act are:
+(a)
+health care practitioners;
+(b)
+veterinary practitioners;
+(c)
+medical institutions;
+(d)
+government related entities; and
+(e)
+education institutions.
+7 Maximum quantity of spirit
+For the purposes of subitem 3.6 of the Schedule to the Tariff Act, a person included in the class of persons specified in column 1 of an item in the following table must not use more than the quantity of spirit specified in column 2 of that item in a calendar year for an industrial, manufacturing, scientific, medical, veterinary or educational purpose.
+Item Column 1 – class of persons Column 2 – maximum quantity of spirit
+1 Health care practitioners 200 litres
+2 Veterinary practitioners 200 litres
+3 Medical institutions 1,000 litres
+4 Government related entities 1,000 litres
+5 Education institutions 1,000 litres
+Note : See section 77FH of the Act, which is about the payment of duty equivalent if spirit is delivered to a person included in a class determined under this instrument and the person does not use the spirit for an industrial, manufacturing, scientific, medical, veterinary or educational purpose.
+Schedule 1—Repeals
+Excise (Concessional spirits – class of persons) Determination 2014 (No.1)
+1 The whole of the instrument
+Repeal the instrument
+
+### EXC 2020/1 . Australian Government . This legislative instrument replaces and repeals F2010L00823, registered on 12 April 2010. . Excise Act 1901 . I, Louise Clarke, Deputy Commissioner of Taxation, Policy, Analysis and Legislation, make this determination under subsection 77FM(3) of the Excise Act 1901 (Excise Act).
+1. Name of instrument
+This legislative instrument is the Excise (Spirit blending exemptions) Determination 2020 (No. 1).
+2. Commencement
+This instrument commences on the day after it is registered on the Federal Register of Legislation.
+3. Application
+This instrument applies to circumstances that occur on or after the date of commencement.
+4. Determination
+Under subsection 77FM(3) of the Excise Act, the CEO may determine specific circumstances where the blending of spirit to produce spirit is not taken to constitute the manufacture of that spirit under the Excise Act.
+By setting out in this determination the circumstances in which spirit blending to produce spirit is not considered the manufacture of that spirit for excise purposes, this ensures such spirit blending will not fall into the excise system and its regulatory requirements.
+Blending circumstances
+Spirit blending to produce spirit is taken not to constitute the manufacture of a spirit described by item 3 of the Schedule in the following circumstances:
+(a)
+the incidental blending that occurs where spirit, whether previously entered for home consumption or not, is placed in a vessel or container with remnants of a spirit or another substance.
+(b)
+the blending of spirit that has been previously entered for home consumption under subitems 3.5, 3.6 and 3.7 of the Schedule with like spirit also previously entered for home consumption under the same tariff subitem, or another substance, by a person who has approval under the Excise Act to use that spirit and the blending occurs as an incident of employing the spirit in a manner commensurate with the tariff subitem.
+(c)
+the blending of denatured spirit that has been previously entered for home consumption under subitem 3.8 of the Schedule with denatured spirit also previously entered for home consumption under the same tariff subitem or another substance (other than goods classified to items 1, 2 or 3 of the Schedule) except in order to produce a beverage.
+(d)
+the blending of spirit that has been previously entered for home consumption with like spirit also previously entered for home consumption where these spirits attract the same rate of excise duty.
+5. Definitions
+In this determination:
+CEO means the Commissioner of Taxation (see subsection 4(1) of the Excise Act).
+Spirit means goods described in item 3 of the Schedule to the Excise Tariff Act 1921 (Tariff Act).
+Schedule means the Schedule to the Excise Tariff Act 1921.
+6. Repeals
+This instrument repeals the Excise (Spirit blending exemptions) Determination 2010 (No.1) (F2010L00823) registered on 12 April 2010.
+
+### EXC 2016/6 . Australian Government . This legislative instrument repeals EXC 2006/6 - F2006L02183 . Excise Act 1901 . I, Deborah Jenkins, Acting Deputy Commissioner of Taxation, make this determination under the following provision: subsection 77FF(5) of the Excise Act 1901 (Excise Act).
+1. Name of instrument
+This determination is the Excise Concessional spirit approvals guidelines 2016 (No. 2).
+2. Legislative Instrument
+This determination is a legislative instrument for the purposes of the Legislation Act 2003 (Legislation Act).
+3. Commencement
+This determination commences on the day after it is registered. On commencement it replaces and repeals Excise concessional spirit approvals guidelines 2006 (No. 1) (which expires on 1 October 2016).
+4. Application
+This determination applies to applications for approval to use spirit free of duty that is delivered under subitem 3.7 of the Schedule to the Excise Tariff Act 1921.
+It applies to applications received on or after the date of commencement.
+5. Revoking of previous instrument
+Excise concessional spirit approvals guidelines 2006 (No. 1) is revoked on commencement of this determination.
+The new instrument is a restatement of the previous determination which is scheduled to be repealed on 1 October 2016 under the sunsetting provisions as prescribed in Part 4 of Chapter 3 of the Legislation Act.
+6. Determination
+For the purposes of subsection 77FF(5) of the Excise Act, the following are guidelines the CEO will follow when considering whether to grant a person an approval[1] to use spirit for a specified industrial, manufacturing, scientific, medical, veterinary or educational purpose.
+Approval may be given to persons to use spirit for appropriate and specific industrial, manufacturing, scientific, medical, veterinary or educational purposes.
+Appropriate purposes do not include using spirit in any of the following ways:
+•
+as a beverage or in the production of a beverage (other than as an incidental input);
+•
+in any product (including products that are not beverages) that may be consumed for an intoxicating effect.
+•
+as a fuel (or a component of fuel)
+•
+on-supply to another person (unless expressly permitted by the CEO in an approval granted under subsection 77FF(1) of the Excise Act.
+An approval may be given to use a once-off specified amount of spirit, or to use a specified amount of spirit in a calendar month or a calendar year.
+An approval may specify an end date after which approval to use the spirit expires, or may be given as an ongoing approval (valid until revoked).
+The CEO must be satisfied that the spirit will be used for the specified purpose, and that it is unlikely that the spirit will be used for another purpose, having regard to;
+•
+The quantity of spirit specified in the approval
+•
+The conditions (if any) to which the approval may be subject
+•
+Other matters the CEO considers to be relevant in order to reduce risk to the revenue or ensure compliance with the Excise legislation.
+When making a decision the CEO may take into account any matters relevant to determine any risks to revenue or the likelihood of compliance with the Excise legislation. For example, this may include:
+•
+whether an applicant is fit and proper for being entrusted with the spirit (an entity's prior tax compliance history and financial resources may be relevant)
+•
+whether the spirit will be used in the course or furtherance of an enterprise that the applicant carries on[2]
+•
+arrangements for the storage and handling of the spirit
+•
+the applicant's ability to keep appropriate records, and provide access to those records when required
+•
+the likelihood of the spirit being used for a purpose other than the approved purpose.
+Applications for approval should be made in writing and should provide information necessary to enable the CEO to make a decision. This includes the applicant's identifying details, particulars about the quantity, type and strength of spirit to be used and any other information the CEO considers relevant in making a decision.
+A person who receives spirit free of duty under an approval may be required to account for its use. If the person fails to account to the satisfaction of the CEO, they may become liable to pay an amount equal to the duty that would have been payable on the spirit if there had been no approval[3].
+A decision to refuse an application for approval, or to impose conditions on an approval, is a reviewable decision (see subsection 162C(1) of the Excise Act).
+
+### EXC 2016/10 . Australian Government . This legislative instrument replaces and repeals F2006L02799 - registered on 24 August 2006 . Excise Act 1901 . I Deborah Jenkins, Acting Deputy Commissioner of Taxation, make this determination under the following provision: subsection 77FG(1) of the Excise Act 1901 (Excise Act).
+1. Name of instrument
+This determination may be cited as the Excise (Denatured spirits) Determination 2016 (No. 3).
+2. Legislative Instrument
+This determination is a legislative instrument for the purposes of the Legislation Act 2003 (Legislation Act).
+3. Commencement
+This determination commences on the day after it is registered. On commencement it replaces and repeals Excise (Denatured spirits) Determination 2006 (No. 2) (which expires on 1 October 2016).
+4. Application
+This determination applies to spirit delivered for home consumption on or after the date of commencement.
+It applies to applications received on or after the date of commencement.
+5. Revoking of previous instrument
+Excise (Denatured spirits) Determination 2006 (No. 2) is revoked on commencement of this determination.
+The new instrument is a restatement of the previous determination which is scheduled to be repealed on 1 October 2016 under the sunsetting provisions as prescribed in Part 4 of Chapter 3 of the Legislation Act.
+6. Determination
+Section 77FG of the Excise Act allows the CEO to determine a formula for denaturing spirit for the purposes of subitem 3.8 of the Excise Tariff.
+Spirit denatured to the formula may be delivered into home consumption under subitem 3.8 at a free rate of duty and pass out of the CEO's control.
+7. The Formula
+The formula for denaturing spirit is:
+Spirit plus at least one denaturant listed in the Schedule at or above the minimum concentration specified.
+The minimum concentration specified in the Schedule is the minimum concentration for adding to 100% pure ethanol. If the spirit is less than 100% ethanol, the minimum concentration is to be adjusted accordingly.
+Example: spirit consisting of 80% ethanol may be denatured according to the formula by the addition of 0.80% v/v n-propanol.
+This determination allows licensed entities to supply ethyl alcohol that is denatured to this formula at a free rate of duty.
+8. Definitions
+In this determination:
+CAS registry number refers to the unique number allocated to the chemical substance in the registry of the Chemical Abstracts Service, a division of the American Chemical Society.
+CEO means the Commissioner of Taxation (see subsection 4(1) of the Excise Act).
+Excise tariff means the Schedule to the Excise Tariff Act 1921.
+ppm means parts per million.
+v/v means volume to volume.
+w/w means weight to weight.
+SCHEDULE
+Item Denaturant CAS registry number Minimum concentration for 100% ethanol
+1 acetaldehyde 75-07-0 1.0% v/v
+2 n-propanol 71-23-8 1.0% v/v
+3 n-propyl acetate 109-60-4 1.0% v/v
+4 acetone 67-64-1 2.0% v/v
+5 denatonium benzoate 3734-33-6 5 ppm
+6 ethyl acetate 141-78-6 1.0% v/v
+7 propylene glycol mono-methyl ether 107-98-2 1.0% v/v
+8 sodium nitrite 7632-00-0 0.25% v/v
+9 methyl ethyl ketone 78-93-3 0.5% v/v
+10 methoxy propyl acetate 108-65-6 0.5% v/v
+11 methanol 67-56-1 5.0% v/v
+12 isopropanol 67-63-0 5.0% v/v
+13 tertiary butyl alcohol 75-65-0 0.25% v/v
+14 methyl isobutyl ketone 108-10-1 0.25% v/v
+15 n-hexane 110-54-3 1.0% v/v
+16 ethyl ether 60-29-7 1.0% v/v
+17 propylene glycol 57-55-6 20.0% v/v
+18 sodium hydroxide 1310-73-2 0.25% w/w
+19 sodium molybdate 7631-95-0 0.25% w/w
+20 sodium tolytriazole 64665-57-2 0.25% w/w
+

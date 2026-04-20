@@ -1,0 +1,60 @@
+"""
+Compass AI — Agent State Schema
+
+Defines the TypedDict that flows through every node
+in the LangGraph. Equivalent to Copilot Studio's
+conversation variables + session context.
+
+The state carries:
+- messages      → full conversation history
+- intent        → detected topic (1 of 6 Copilot Studio topics)
+- user_info     → context from NestJS auth layer
+- document_result → PDF generation result
+- retrieved_context → RAG-retrieved authoritative knowledge
+"""
+
+from __future__ import annotations
+
+from typing import Annotated, Any, Dict, List, Literal, Optional
+from langchain_core.messages import BaseMessage
+from langgraph.graph.message import add_messages
+
+
+# Supported intents (matching 6 Copilot Studio topics + fallback)
+IntentType = Literal[
+    "personal_tax",
+    "business_tax",
+    "tax_planning",
+    "trust_documents_order",
+    "cgt_research",
+    "platform_support",
+    "general_chat",
+]
+
+
+class AgentState(dict):
+    """
+    Shared state that every LangGraph node reads and writes.
+
+    Fields
+    ------
+    messages : list[BaseMessage]
+        Full conversation history (auto-appended via ``add_messages``).
+    intent : str
+        Detected user topic. One of:
+        personal_tax, business_tax, tax_planning,
+        trust_documents_order, cgt_research, platform_support,
+        general_chat.
+    user_info : dict
+        Contextual user data passed by NestJS (userId, name, role, etc.).
+    document_result : dict | None
+        PDF generation result (documentId, status, price, downloadUrl).
+    retrieved_context : str
+        RAG-retrieved authoritative knowledge text from ChromaDB.
+    """
+
+    messages: Annotated[List[BaseMessage], add_messages]
+    intent: str
+    user_info: Dict[str, Any]
+    document_result: Optional[Dict[str, Any]]
+    retrieved_context: str
