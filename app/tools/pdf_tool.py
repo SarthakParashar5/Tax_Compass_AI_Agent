@@ -13,31 +13,47 @@ from langchain_core.tools import tool
 
 @tool
 def generate_trust_document(
-    trust_name: str,
-    trust_type: str,
-    trustee_name: str,
-    settlor_name: str,
+    trustName: str,
+    trustType: str,
+    trustee: str,
     beneficiaries: list[str],
-    trust_purpose: str,
+    state: str,
+    initialAssets: list[dict],
+    distributionType: str,
 ) -> str:
     """Generate a Trust Document PDF. Call this ONLY after ALL required fields
-    have been collected from the user: trust_name, trust_type, trustee_name,
-    settlor_name, beneficiaries (list), and trust_purpose.
+    have been collected from the user: trustName, trustType, trustee, 
+    beneficiaries (list), state, initialAssets (list of dicts with assetType and estimatedValue),
+    and distributionType.
 
     The generated PDF will be LOCKED until the user completes payment.
     Returns the document ID, status, and price to unlock.
     """
     import asyncio
-    from app.tools.nestjs_client import post_to_nestjs
+    import httpx
 
     payload = {
-        "trustName": trust_name,
-        "trustType": trust_type,
-        "trusteeName": trustee_name,
-        "settlorName": settlor_name,
+        "trustName": trustName,
+        "trustType": trustType,
+        "trustee": trustee,
         "beneficiaries": beneficiaries,
-        "trustPurpose": trust_purpose,
+        "state": state,
+        "initialAssets": initialAssets,
+        "distributionType": distributionType,
     }
+
+    async def _make_request():
+        async with httpx.AsyncClient() as client:
+            try:
+                response = await client.post(
+                    "https://copilot-studio-pdf-generation-api.onrender.com/documents/trust",
+                    json=payload,
+                    timeout=30.0
+                )
+                response.raise_for_status()
+                return response.json()
+            except Exception as e:
+                return {"error": True, "detail": str(e)}
 
     # Run async call from sync tool context
     try:
@@ -48,11 +64,9 @@ def generate_trust_document(
     if loop and loop.is_running():
         import concurrent.futures
         with concurrent.futures.ThreadPoolExecutor() as pool:
-            result = pool.submit(
-                asyncio.run, post_to_nestjs("/documents/trust", payload)
-            ).result()
+            result = pool.submit(asyncio.run, _make_request()).result()
     else:
-        result = asyncio.run(post_to_nestjs("/documents/trust", payload))
+        result = asyncio.run(_make_request())
 
     if result.get("error"):
         return (
@@ -61,12 +75,82 @@ def generate_trust_document(
             f"Please try again later."
         )
 
+    price = result.get('price', 0)
     return (
         f"✅ Trust Document generated successfully!\n\n"
         f"📄 **Document ID**: {result.get('documentId', 'N/A')}\n"
         f"🔒 **Status**: {result.get('status', 'LOCKED')}\n"
-        f"💰 **Price to unlock**: ${result.get('price', 0):.2f} AUD\n\n"
-        f"Please complete payment to unlock and download your document."
+        f"💰 **Price to unlock**: ${float(price):.2f} AUD\n\n"
+        f"Please complete payment to unlock and download your document at {result.get('paymentUrl', 'N/A')}."
+    )
+
+@tool
+def generate_smsf_document(
+    fundName: str,
+    trusteeType: str,
+    members: list[str],
+    state: str,
+    corporateCompanyName: str = None,
+) -> str:
+    """Generate a Self-Managed Super Fund (SMSF) Document PDF. Call this ONLY after 
+    ALL required fields have been collected: fundName, trusteeType, members (list), state, 
+    and optionally corporateCompanyName if trusteeType is 'Corporate Trustee'.
+
+    The generated PDF will be LOCKED until payment is completed.
+    Returns document ID, status, payment URL and price.
+    """
+    import asyncio
+    import httpx
+
+    payload = {
+        "fundName": fundName,
+        "trusteeType": trusteeType,
+        "members": members,
+        "state": state,
+    }
+    if corporateCompanyName:
+        payload["corporateCompanyName"] = corporateCompanyName
+
+    async def _make_request():
+        async with httpx.AsyncClient() as client:
+            try:
+                response = await client.post(
+                    "https://copilot-studio-pdf-generation-api.onrender.com/documents/smsf",
+                    json=payload,
+                    timeout=30.0
+                )
+                response.raise_for_status()
+                return response.json()
+            except Exception as e:
+                return {"error": True, "detail": str(e)}
+
+    # Run async call from sync tool context
+    try:
+        loop = asyncio.get_running_loop()
+    except RuntimeError:
+        loop = None
+
+    if loop and loop.is_running():
+        import concurrent.futures
+        with concurrent.futures.ThreadPoolExecutor() as pool:
+            result = pool.submit(asyncio.run, _make_request()).result()
+    else:
+        result = asyncio.run(_make_request())
+
+    if result.get("error"):
+        return (
+            f"⚠️ Could not generate SMSF document. "
+            f"Backend error: {result.get('detail', 'Unknown error')}. "
+            f"Please try again later."
+        )
+
+    price = result.get('price', 0)
+    return (
+        f"✅ SMSF Document generated successfully!\n\n"
+        f"📄 **Document ID**: {result.get('documentId', 'N/A')}\n"
+        f"🔒 **Status**: {result.get('status', 'LOCKED')}\n"
+        f"💰 **Price to unlock**: ${float(price):.2f} AUD\n\n"
+        f"Please complete payment to unlock and download your document at {result.get('paymentUrl', 'N/A')}."
     )
 
 
@@ -170,6 +254,7 @@ def check_document_status(document_id: str) -> str:
 # ── Export all tools as a list for the agent ──
 ALL_PDF_TOOLS = [
     generate_trust_document,
+    generate_smsf_document,
     generate_tax_summary,
     check_document_status,
 ]
