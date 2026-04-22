@@ -2,14 +2,15 @@
 Compass AI — Intent Router
 
 Detects the user's intent and routes to the correct
-response mode.  Mirrors the 6 Copilot Studio topics:
+response mode.  Mirrors the 7 Copilot Studio topics:
 
 1. Personal Tax
 2. Business Tax
 3. Tax Planning
 4. Trust Documents Order
-5. Capital Gains Tax Research Session
-6. Platform Support
+5. SMSF Documents Order
+6. Capital Gains Tax Research Session
+7. Platform Support
 
 The MANDATORY FIRST STEP from Copilot Studio instructions:
 "Before answering any query, detect selected topic."
@@ -66,9 +67,18 @@ _TRUST_DOCUMENTS_KEYWORDS = [
     "generate trust", "prepare trust",
 ]
 
+_SMSF_DOCUMENTS_KEYWORDS = [
+    "smsf document", "smsf deed", "smsf order",
+    "create smsf", "establish smsf", "new smsf",
+    "self managed super", "self-managed super",
+    "super fund document", "superannuation fund deed",
+    "smsf setup", "corporate trustee", "individual trustee",
+    "generate smsf", "prepare smsf", "smsf documents order",
+]
+
 _CGT_RESEARCH_KEYWORDS = [
     "capital gain", "capital gains", "cgt", "capital loss",
-    "cost base", "cost-base", "cgt discount", "50% discount",
+    "cost base", "cost-base", "cgt discount", "50 percent discount",
     "cgt event", "disposal", "s102-5", "s104-10",
     "s110-25", "s115-25", "contract date", "settlement date",
     "cgt concession", "main residence exemption",
@@ -93,11 +103,12 @@ def intent_detection_node(state: dict) -> dict:
     """
     Detect user intent from the latest message.
 
-    Maps to one of the 6 Copilot Studio topics:
+    Maps to one of the 7 Copilot Studio topics:
     - personal_tax
     - business_tax
     - tax_planning
     - trust_documents_order
+    - smsf_documents_order
     - cgt_research
     - platform_support
 
@@ -125,6 +136,11 @@ def intent_detection_node(state: dict) -> dict:
     if any(kw in user_msg for kw in _TRUST_DOCUMENTS_KEYWORDS):
         logger.info("🎯 Topic detected: Trust Documents Order")
         return {"intent": "trust_documents_order"}
+
+    # SMSF Documents Order
+    if any(kw in user_msg for kw in _SMSF_DOCUMENTS_KEYWORDS):
+        logger.info("🎯 Topic detected: SMSF Documents Order")
+        return {"intent": "smsf_documents_order"}
 
     # CGT Research Session
     if any(kw in user_msg for kw in _CGT_RESEARCH_KEYWORDS):
@@ -161,7 +177,7 @@ def route_by_intent(state: dict) -> str:
     Conditional edge function — returns the node name
     to route to based on detected intent.
 
-    Maps each of the 6 Copilot Studio topics to a
+    Maps each of the 7 Copilot Studio topics to a
     dedicated graph node.
     """
     intent = state.get("intent", "general_chat")
@@ -171,6 +187,7 @@ def route_by_intent(state: dict) -> str:
         "business_tax": "business_tax_node",
         "tax_planning": "tax_planning_node",
         "trust_documents_order": "trust_documents_node",
+        "smsf_documents_order": "smsf_documents_node",
         "cgt_research": "cgt_research_node",
         "platform_support": "platform_support_node",
         "general_chat": "general_retrieval_node",

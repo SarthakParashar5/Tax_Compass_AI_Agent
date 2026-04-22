@@ -7,7 +7,7 @@ conversation variables + session context.
 
 The state carries:
 - messages      → full conversation history
-- intent        → detected topic (1 of 6 Copilot Studio topics)
+- intent        → detected topic (1 of 7 Copilot Studio topics)
 - user_info     → context from NestJS auth layer
 - document_result → PDF generation result
 - retrieved_context → RAG-retrieved authoritative knowledge
@@ -16,23 +16,25 @@ The state carries:
 from __future__ import annotations
 
 from typing import Annotated, Any, Dict, List, Literal, Optional
+from typing_extensions import TypedDict
 from langchain_core.messages import BaseMessage
 from langgraph.graph.message import add_messages
 
 
-# Supported intents (matching 6 Copilot Studio topics + fallback)
+# Supported intents (matching 7 Copilot Studio topics + fallback)
 IntentType = Literal[
     "personal_tax",
     "business_tax",
     "tax_planning",
     "trust_documents_order",
+    "smsf_documents_order",
     "cgt_research",
     "platform_support",
     "general_chat",
 ]
 
 
-class AgentState(dict):
+class AgentState(TypedDict):
     """
     Shared state that every LangGraph node reads and writes.
 
@@ -43,7 +45,7 @@ class AgentState(dict):
     intent : str
         Detected user topic. One of:
         personal_tax, business_tax, tax_planning,
-        trust_documents_order, cgt_research, platform_support,
+        trust_documents_order, smsf_documents_order, cgt_research, platform_support,
         general_chat.
     user_info : dict
         Contextual user data passed by NestJS (userId, name, role, etc.).

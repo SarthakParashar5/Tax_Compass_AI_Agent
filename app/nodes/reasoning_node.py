@@ -19,6 +19,7 @@ from app.agent.prompts import (
     COMPASS_SYSTEM_PROMPT,
     RAG_CONTEXT_TEMPLATE,
     TRUST_INTAKE_SYSTEM_PROMPT,
+    SMSF_INTAKE_SYSTEM_PROMPT,
     CGT_RESEARCH_SYSTEM_PROMPT,
     PLATFORM_SUPPORT_SYSTEM_PROMPT,
 )
@@ -56,6 +57,8 @@ def _get_mode_prompt(intent: str) -> str:
     """Return the mode-specific sub-prompt based on detected topic."""
     if intent == "trust_documents_order":
         return TRUST_INTAKE_SYSTEM_PROMPT
+    elif intent == "smsf_documents_order":
+        return SMSF_INTAKE_SYSTEM_PROMPT
     elif intent == "cgt_research":
         return CGT_RESEARCH_SYSTEM_PROMPT
     elif intent == "platform_support":

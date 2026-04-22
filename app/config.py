@@ -18,7 +18,7 @@ load_dotenv(dotenv_path=_env_path)
 # Anthropic (Claude Sonnet)
 # ──────────────────────────────────────────────
 ANTHROPIC_API_KEY: str = os.getenv("ANTHROPIC_API_KEY", "")
-CLAUDE_MODEL: str = "claude-sonnet-4-20250514"
+CLAUDE_MODEL: str = "claude-sonnet-4-6"
 
 # ──────────────────────────────────────────────
 # NestJS Backend
@@ -35,7 +35,7 @@ COMPASS_AI_PORT: int = int(os.getenv("COMPASS_AI_PORT", "8000"))
 # Vector Store (ChromaDB)
 # ──────────────────────────────────────────────
 CHROMA_PERSIST_DIR: str = os.getenv("CHROMA_PERSIST_DIR", "./chroma_db")
-EMBEDDING_MODEL: str = os.getenv("EMBEDDING_MODEL", "all-MiniLM-L6-v2")
+EMBEDDING_MODEL: str = os.getenv("EMBEDDING_MODEL", "nomic-embed-text")
 
 # ──────────────────────────────────────────────
 # PDF Storage

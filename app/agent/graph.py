@@ -5,7 +5,7 @@ The main graph — equivalent to the Copilot Studio agent engine.
 Replaces the entire Copilot Studio "Overview" page.
 
 Wires together:
-- Intent Router       → 6 Copilot Studio Topics
+- Intent Router       → 7 Copilot Studio Topics
 - Topic-specific Nodes → Knowledge retrieval per mode
 - Reasoning Node      → Claude Sonnet + Instructions + Tools
 - Tool Executor       → PDF generation, payment verification
@@ -20,6 +20,7 @@ Architecture
       │                               business_tax_node
       │                               tax_planning_node
       │                               trust_documents_node
+      │                               smsf_documents_node
       │                               cgt_research_node
       │                               platform_support_node
       │                               general_retrieval_node
@@ -38,6 +39,7 @@ from langgraph.prebuilt import ToolNode
 from langchain_core.messages import AIMessage
 from loguru import logger
 
+from app.agent.state import AgentState
 from app.agent.router import intent_detection_node, route_by_intent
 from app.nodes.reasoning_node import reasoning_node, ALL_TOOLS
 from app.nodes.retrieval_node import (
@@ -47,6 +49,7 @@ from app.nodes.retrieval_node import (
     tax_planning_node,
 )
 from app.nodes.trust_doc_node import trust_documents_node
+from app.nodes.smsf_doc_node import smsf_documents_node
 from app.nodes.gst_node import cgt_research_node
 from app.nodes.deduction_node import platform_support_node
 from app.nodes.payment_node import payment_node
@@ -78,14 +81,15 @@ def build_compass_graph():
     """
     Build and compile the full Compass AI agent graph.
 
-    Maps the 6 Copilot Studio topics + general fallback:
+    Maps the 7 Copilot Studio topics + general fallback:
     1. Personal Tax        → personal_tax_node
     2. Business Tax        → business_tax_node
     3. Tax Planning        → tax_planning_node
     4. Trust Documents Order → trust_documents_node
-    5. CGT Research Session → cgt_research_node
-    6. Platform Support    → platform_support_node
-    7. General (fallback)  → general_retrieval_node
+    5. SMSF Documents Order → smsf_documents_node
+    6. CGT Research Session → cgt_research_node
+    7. Platform Support    → platform_support_node
+    8. General (fallback)  → general_retrieval_node
 
     Returns
     -------
@@ -94,17 +98,18 @@ def build_compass_graph():
     """
     logger.info("🏗️  Building Compass AI agent graph…")
 
-    builder = StateGraph(dict)
+    builder = StateGraph(AgentState)
 
     # ── Add all nodes ──
     # Router
     builder.add_node("intent_router", intent_detection_node)
 
-    # 6 Topic nodes + general fallback
+    # 7 Topic nodes + general fallback
     builder.add_node("personal_tax_node", personal_tax_node)
     builder.add_node("business_tax_node", business_tax_node)
     builder.add_node("tax_planning_node", tax_planning_node)
     builder.add_node("trust_documents_node", trust_documents_node)
+    builder.add_node("smsf_documents_node", smsf_documents_node)
     builder.add_node("cgt_research_node", cgt_research_node)
     builder.add_node("platform_support_node", platform_support_node)
     builder.add_node("general_retrieval_node", general_retrieval_node)
@@ -125,6 +130,7 @@ def build_compass_graph():
             "business_tax_node": "business_tax_node",
             "tax_planning_node": "tax_planning_node",
             "trust_documents_node": "trust_documents_node",
+            "smsf_documents_node": "smsf_documents_node",
             "cgt_research_node": "cgt_research_node",
             "platform_support_node": "platform_support_node",
             "general_retrieval_node": "general_retrieval_node",
@@ -136,6 +142,7 @@ def build_compass_graph():
     builder.add_edge("business_tax_node", "reasoning_node")
     builder.add_edge("tax_planning_node", "reasoning_node")
     builder.add_edge("trust_documents_node", "reasoning_node")
+    builder.add_edge("smsf_documents_node", "reasoning_node")
     builder.add_edge("cgt_research_node", "reasoning_node")
     builder.add_edge("platform_support_node", "reasoning_node")
     builder.add_edge("general_retrieval_node", "reasoning_node")

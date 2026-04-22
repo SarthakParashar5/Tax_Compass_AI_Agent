@@ -24,7 +24,7 @@ def get_embedding_model() -> HuggingFaceEmbeddings:
     if _embeddings is None:
         logger.info(f"🔄 Loading embedding model: {EMBEDDING_MODEL}")
         _embeddings = HuggingFaceEmbeddings(
-            model_name="sentence-transformers/all-MiniLM-L6-v2",
+            model_name=f"sentence-transformers/{EMBEDDING_MODEL}",
             model_kwargs={"device": "cpu"},
             encode_kwargs={"normalize_embeddings": True},
         )

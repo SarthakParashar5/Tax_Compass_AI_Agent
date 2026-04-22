@@ -83,151 +83,167 @@ _SEED_DOCUMENTS = [
     {
         "id": "tax_free_threshold",
         "text": (
-            "The tax-free threshold in Australia is $18,200. "
-            "If you earn less than $18,200 in a financial year, you generally "
-            "do not need to pay income tax. This applies to Australian residents "
-            "for tax purposes. Non-residents do not have a tax-free threshold. "
-            "Reference: Income Tax Assessment Act 1997 (Cth) s 16-10."
+            """
+            The tax-free threshold in Australia is $18,200.
+            If you earn less than $18,200 in a financial year, you generally
+            do not need to pay income tax. This applies to Australian residents
+            for tax purposes. Non-residents do not have a tax-free threshold.
+            Reference: Income Tax Assessment Act 1997 (Cth) s 16-10.
+            """
         ),
         "metadata": {"source": "ATO", "topic": "personal_tax", "type": "authoritative"},
     },
     {
         "id": "gst_threshold",
         "text": (
-            "You must register for GST if your business has a GST turnover "
-            "(gross income minus GST) of $75,000 or more ($150,000 for "
-            "non-profit organisations). You must also register if you provide "
-            "taxi or ride-sourcing services, regardless of turnover. "
-            "Reference: A New Tax System (Goods and Services Tax) Act 1999 (Cth) s 23-5."
+            """
+            You must register for GST if your business has a GST turnover
+            (gross income minus GST) of $75,000 or more ($150,000 for
+            non-profit organisations). You must also register if you provide
+            taxi or ride-sourcing services, regardless of turnover.
+            Reference: A New Tax System (Goods and Services Tax) Act 1999 (Cth) s 23-5.
+            """
         ),
         "metadata": {"source": "ATO", "topic": "business_tax", "type": "authoritative"},
     },
     {
         "id": "wfh_deductions",
         "text": (
-            "If you work from home, you can claim deductions using the "
-            "revised fixed rate method at 67 cents per hour from 1 July 2022. "
-            "This covers electricity, phone, internet, stationery, and computer "
-            "consumables. You need a record of actual hours worked from home. "
-            "Additional expenses like office furniture depreciation can be claimed "
-            "separately with receipts. "
-            "Reference: Income Tax Assessment Act 1997 (Cth) s 8-1, Practical Compliance Guideline PCG 2023/1."
+            """
+            If you work from home, you can claim deductions using the
+            revised fixed rate method at 67 cents per hour from 1 July 2022.
+            This covers electricity, phone, internet, stationery, and computer
+            consumables. You need a record of actual hours worked from home.
+            Additional expenses like office furniture depreciation can be claimed
+            separately with receipts.
+            Reference: Income Tax Assessment Act 1997 (Cth) s 8-1, Practical Compliance Guideline PCG 2023/1."""
         ),
         "metadata": {"source": "ATO", "topic": "personal_tax", "type": "authoritative"},
     },
     {
         "id": "trust_overview",
         "text": (
-            "A trust is an obligation imposed on a person (trustee) to hold "
-            "property or income for the benefit of others (beneficiaries). "
-            "Common trust types in Australia include discretionary (family) trusts, "
-            "unit trusts, hybrid trusts, and fixed trusts. Trusts are governed "
-            "by a trust deed. The trustee is responsible for lodging the trust "
-            "tax return and distributing income to beneficiaries. "
-            "Trusts are taxed under Division 6 of the Income Tax Assessment Act 1936 (Cth)."
+            """
+            A trust is an obligation imposed on a person (trustee) to hold
+            property or income for the benefit of others (beneficiaries).
+            Common trust types in Australia include discretionary (family) trusts, unit trusts, hybrid trusts, and fixed trusts. Trusts are governed by a trust deed. The trustee is responsible for lodging the trust tax return and distributing income to beneficiaries.
+            Trusts are taxed under Division 6 of the Income Tax Assessment Act 1936 (Cth).
+            """
         ),
         "metadata": {"source": "ATO", "topic": "trust", "type": "authoritative"},
     },
     {
         "id": "superannuation_basics",
         "text": (
-            "Employers must pay a minimum of 11.5% (2024-25) of an employee's "
-            "ordinary time earnings as superannuation guarantee (SG). The SG rate "
-            "is scheduled to increase to 12% from 1 July 2025. Contributions are "
-            "governed by the Superannuation Industry (Supervision) Act 1993 (Cth) "
-            "(SIS Act) and Superannuation Guarantee (Administration) Act 1992 (Cth)."
+            """
+            Employers must pay a minimum of 11.5% (2024-25) of an employee's ordinary time earnings as superannuation guarantee (SG). The SG rate is scheduled to increase to "12%" from 1 July 2025. Contributions are governed by the Superannuation Industry (Supervision) Act 1993 (Cth) (SIS Act) and Superannuation Guarantee (Administration) Act 1992 (Cth).
+            """
         ),
         "metadata": {"source": "ATO", "topic": "personal_tax", "type": "authoritative"},
     },
     {
         "id": "bas_lodgement",
         "text": (
-            "If registered for GST, you must lodge a Business Activity Statement "
-            "(BAS). BAS is usually lodged quarterly (by the 28th of the month "
-            "after the quarter ends). It reports GST collected, GST paid, "
-            "PAYG withholding, and PAYG instalments. Small businesses with "
-            "turnover under $10 million can report GST on a cash basis. "
-            "Reference: A New Tax System (Goods and Services Tax) Act 1999 (Cth)."
+            """
+            If registered for GST, you must lodge a Business Activity Statement 
+            (BAS). BAS is usually lodged quarterly (by the 28th of the month 
+            after the quarter ends). It reports GST collected, GST paid, 
+            PAYG withholding, and PAYG instalments. Small businesses with 
+            turnover under $10 million can report GST on a cash basis. 
+            Reference: A New Tax System (Goods and Services Tax) Act 1999 (Cth).
+            """
         ),
         "metadata": {"source": "ATO", "topic": "business_tax", "type": "authoritative"},
     },
     {
         "id": "cgt_basics",
         "text": (
-            "Capital Gains Tax (CGT) applies when you dispose of a CGT asset "
-            "such as shares, property (not your main residence), or a business. "
-            "A CGT event happens at the time of disposal under s104-10 of the "
-            "Income Tax Assessment Act 1997 (Cth). The capital gain is the "
-            "difference between cost base (s110-25) and disposal proceeds. "
-            "Individuals and trusts may be eligible for a 50% CGT discount "
-            "(s115-25) if the asset was held for more than 12 months. "
-            "Small business CGT concessions are available under Division 152."
+            """
+            Capital Gains Tax (CGT) applies when you dispose of a CGT asset 
+            such as shares, property (not your main residence), or a business. 
+            A CGT event happens at the time of disposal under s104-10 of the 
+            Income Tax Assessment Act 1997 (Cth). The capital gain is the 
+            difference between cost base (s110-25) and disposal proceeds. 
+            Individuals and trusts may be eligible for a 50% CGT discount 
+            (s115-25) if the asset was held for more than 12 months.
+            Small business CGT concessions are available under Division 152.
+            """
         ),
         "metadata": {"source": "ATO", "topic": "cgt", "type": "authoritative"},
     },
     {
         "id": "division_7a",
         "text": (
-            "Division 7A of the Income Tax Assessment Act 1936 (Cth) treats "
-            "certain payments, loans, and debt forgiveness by private companies "
-            "to shareholders or their associates as unfranked dividends. "
-            "A complying Division 7A loan agreement requires minimum annual "
-            "repayments with benchmark interest rate, and maximum term of "
-            "7 years (unsecured) or 25 years (secured by real property). "
-            "Non-compliance results in the loan amount being deemed a dividend "
-            "in the year the payment or loan was made."
+            """
+            Division 7A of the Income Tax Assessment Act 1936 (Cth) treats
+            certain payments, loans, and debt forgiveness by private companies
+            to shareholders or their associates as unfranked dividends.
+            A complying Division 7A loan agreement requires minimum annual
+            repayments with benchmark interest rate, and maximum term of
+            7 years (unsecured) or 25 years (secured by real property).
+            Non-compliance results in the loan amount being deemed a dividend
+            in the year the payment or loan was made.
+            """
         ),
         "metadata": {"source": "ATO", "topic": "business_tax", "type": "authoritative"},
     },
     {
         "id": "part_iva",
         "text": (
-            "Part IVA of the Income Tax Assessment Act 1936 (Cth) is the "
-            "general anti-avoidance provision. It applies where a taxpayer "
-            "obtains a tax benefit in connection with a scheme, and a person "
-            "entered into the scheme for the dominant purpose of obtaining "
-            "that tax benefit. The Commissioner may make a determination to "
-            "cancel the tax benefit. Penalties of up to 50% (or 75% for "
-            "intentional disregard) may apply. The 'dominant purpose' test "
-            "was considered in FCT v Spotless Services Ltd (1996) 186 CLR 404."
+            """
+            Part IVA of the Income Tax Assessment Act 1936 (Cth) is the
+            general anti-avoidance provision. It applies where a taxpayer
+            obtains a tax benefit in connection with a scheme, and a person
+            entered into the scheme for the dominant purpose of obtaining
+            that tax benefit. The Commissioner may make a determination to
+            cancel the tax benefit. Penalties of up to 50% (or "75%" for
+            intentional disregard) may apply. The 'dominant purpose' test
+            was considered in FCT v Spotless Services Ltd (1996) 186 CLR 404.
+            """
         ),
         "metadata": {"source": "ATO", "topic": "tax_planning", "type": "authoritative"},
     },
     {
         "id": "fbt_basics",
         "text": (
-            "Fringe Benefits Tax (FBT) is paid by employers on certain benefits "
-            "provided to employees or their associates. The FBT year runs from "
-            "1 April to 31 March. Common fringe benefits include car benefits, "
-            "expense payment fringe benefits, and entertainment. The FBT rate "
-            "is 47% (2024-25). Some benefits are exempt, such as portable "
-            "electronic devices primarily for work use. "
-            "Reference: Fringe Benefits Tax Assessment Act 1986 (Cth)."
+            """
+            Fringe Benefits Tax (FBT) is paid by employers on certain benefits
+            provided to employees or their associates. The FBT year runs from
+            1 April to 31 March. Common fringe benefits include car benefits,
+            expense payment fringe benefits, and entertainment. The FBT rate
+            is 47% (2024-25). Some benefits are exempt, such as portable
+            electronic devices primarily for work use.
+            Reference: Fringe Benefits Tax Assessment Act 1986 (Cth).
+            """
         ),
         "metadata": {"source": "ATO", "topic": "business_tax", "type": "authoritative"},
     },
     {
         "id": "psi_rules",
         "text": (
-            "Personal Services Income (PSI) rules apply where income is mainly "
-            "a reward for the personal efforts or skills of an individual. "
-            "If PSI rules apply, deductions are limited to those available to "
-            "employees. The PSI rules are in Division 85 and Part 2-42 of the "
-            "Income Tax Assessment Act 1997 (Cth). Key tests include the "
-            "results test, unrelated clients test, and employment test."
+            """
+            Personal Services Income (PSI) rules apply where income is mainly
+            a reward for the personal efforts or skills of an individual.
+            If PSI rules apply, deductions are limited to those available to
+            employees. The PSI rules are in Division 85 and Part 2-42 of the
+            Income Tax Assessment Act 1997 (Cth). Key tests include the
+            results test, unrelated clients test, and employment test.
+            """
         ),
         "metadata": {"source": "ATO", "topic": "business_tax", "type": "authoritative"},
     },
     {
         "id": "residency_test",
         "text": (
+            """
             "Australian tax residency is determined by several tests: "
-            "the resides test (ordinary concepts), the domicile test, "
-            "the 183-day test, and the Commonwealth superannuation test. "
-            "Residents are taxed on worldwide income. Non-residents are "
-            "only taxed on Australian-sourced income and do not receive "
-            "the tax-free threshold. "
-            "Reference: Income Tax Assessment Act 1936 (Cth) s 6(1)."
+            the resides test (ordinary concepts), the domicile test,
+            the 183-day test, and the Commonwealth superannuation test.
+            Residents are taxed on worldwide income. Non-residents are
+            only taxed on Australian-sourced income and do not receive
+            the tax-free threshold.
+            Reference: Income Tax Assessment Act 1936 (Cth) s 6(1).
+            """
         ),
         "metadata": {"source": "ATO", "topic": "personal_tax", "type": "authoritative"},
     },

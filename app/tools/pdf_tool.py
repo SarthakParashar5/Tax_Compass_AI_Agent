@@ -80,7 +80,7 @@ def generate_trust_document(
         f"✅ Trust Document generated successfully!\n\n"
         f"📄 **Document ID**: {result.get('documentId', 'N/A')}\n"
         f"🔒 **Status**: {result.get('status', 'LOCKED')}\n"
-        f"💰 **Price to unlock**: ${float(price):.2f} AUD\n\n"
+        f"💰 **Price to unlock**: ${float(price):.2f} USD\n\n"
         f"Please complete payment to unlock and download your document at {result.get('paymentUrl', 'N/A')}."
     )
 
@@ -207,9 +207,8 @@ def generate_tax_summary(
         f"✅ Tax Summary Report generated successfully!\n\n"
         f"📄 **Document ID**: {result.get('documentId', 'N/A')}\n"
         f"🔒 **Status**: {result.get('status', 'LOCKED')}\n"
-        f"💰 **Price to unlock**: ${result.get('price', 0):.2f} AUD\n\n"
-        f"Please complete payment to unlock and download your document."
-    )
+        f"💰 **Price to unlock**: ${result.get('price', 0):.2f} USD\n\n"
+        f"Please complete payment to unlock and download your document at {result.get('paymentUrl', 'N/A')}.")
 
 
 @tool
