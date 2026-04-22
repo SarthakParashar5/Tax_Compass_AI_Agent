@@ -6,17 +6,17 @@ This directory is the equivalent of **Copilot Studio → Knowledge → Uploaded 
 
 1. Copy your `.txt` files from Copilot Studio into this folder:
 
-```
-knowledge_sources/
-├── principal_legislation_taxation.txt
-├── superannuation_legislative_instruments.txt
-├── goods_and_services_tax.txt
-├── trust_law_reference.txt
-├── capital_gains_tax_guide.txt
-└── ... (any .txt file)
-```
+   ```text
+   knowledge_sources/
+   ├── principal_legislation_taxation.txt
+   ├── superannuation_legislative_instruments.txt
+   ├── goods_and_services_tax.txt
+   ├── trust_law_reference.txt
+   ├── capital_gains_tax_guide.txt
+   └── ... (any .txt file)
+   ```
 
-2. **Restart the agent server** (`python -m app.main`)
+2. Restart the agent server (`python -m app.main`)
 
 3. The system will automatically:
    - Read each `.txt` file
@@ -34,7 +34,7 @@ knowledge_sources/
 Name your files descriptively — the system auto-detects topic from filename:
 
 | Filename contains | Detected topic |
-|---|---|
+| --- | --- |
 | `gst` or `goods_and_services` | Business Tax |
 | `superannuation` or `super` | Personal Tax |
 | `trust` | Trust |
