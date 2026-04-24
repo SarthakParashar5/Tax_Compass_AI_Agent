@@ -80,8 +80,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         FRONTEND_ORIGIN,
-        "http://localhost:3000",   # NestJS
-        "http://localhost:3001",   # Next.js
+        "http://localhost:3000",   # NestJS backend
+        "https://tax.compass.deepmindz.co",  # Production frontend
     ],
     allow_credentials=True,
     allow_methods=["*"],
