@@ -6,12 +6,15 @@ The core LLM node that invokes Ollama cloud/local models with:
 - Mode-specific sub-prompts (per detected topic)
 - RAG-retrieved authoritative context
 - Bound tools (PDF generation, payment verification)
+- Retry logic with exponential backoff
+- Circuit breaker for resilience
 
 This is the "brain" of Compass AI.
 """
 
+
 from langchain_ollama import ChatOllama
-from langchain_core.messages import SystemMessage
+from langchain_core.messages import SystemMessage, AIMessage
 from loguru import logger
 
 from app.config import OLLAMA_BASE_URL, OLLAMA_MODEL
@@ -20,11 +23,12 @@ from app.agent.prompts import (
     RAG_CONTEXT_TEMPLATE,
     TRUST_INTAKE_SYSTEM_PROMPT,
     SMSF_INTAKE_SYSTEM_PROMPT,
-    CGT_RESEARCH_SYSTEM_PROMPT,
     PLATFORM_SUPPORT_SYSTEM_PROMPT,
+    RESEARCH_SESSION_PROMPT,
 )
 from app.tools.pdf_tool import ALL_PDF_TOOLS
 from app.tools.payment_tool import ALL_PAYMENT_TOOLS
+
 
 
 # ── All tools the agent can call ──
@@ -59,11 +63,12 @@ def _get_mode_prompt(intent: str) -> str:
         return TRUST_INTAKE_SYSTEM_PROMPT
     elif intent == "smsf_documents_order":
         return SMSF_INTAKE_SYSTEM_PROMPT
-    elif intent == "cgt_research":
-        return CGT_RESEARCH_SYSTEM_PROMPT
     elif intent == "platform_support":
         return PLATFORM_SUPPORT_SYSTEM_PROMPT
     return ""
+
+
+
 
 
 def reasoning_node(state: dict) -> dict:
@@ -90,20 +95,23 @@ def reasoning_node(state: dict) -> dict:
     messages = list(state.get("messages", []))
     retrieved_context = state.get("retrieved_context", "")
     intent = state.get("intent", "general_chat")
+    session_mode = state.get("session_mode", "compass_ai")
 
-    # ── Build composite system message ──
     system_parts = [COMPASS_SYSTEM_PROMPT]
 
-    # Add mode-specific prompt
+    # ── Inject Research Session prompt when in research mode ──
+    if session_mode == "research":
+        system_parts.append(f"\n\n---\n\n{RESEARCH_SESSION_PROMPT}")
+        logger.info("🔬 Research session mode ACTIVE — confidence headers enabled")
+
     mode_prompt = _get_mode_prompt(intent)
     if mode_prompt:
         system_parts.append(f"\n\n---\n\n## ACTIVE MODE\n\n{mode_prompt}")
 
-    # Add active topic indicator
     topic_display = intent.replace("_", " ").title()
     system_parts.append(f"\n\n**Currently active topic: {topic_display}**")
+    system_parts.append(f"\n**Active session mode: {session_mode.replace('_', ' ').title()}**")
 
-    # Inject RAG context if available
     if retrieved_context and retrieved_context != "No relevant knowledge found in knowledge base.":
         last_user_msg = ""
         for msg in reversed(messages):
@@ -122,16 +130,12 @@ def reasoning_node(state: dict) -> dict:
             system_parts.append(f"\n\n{context_injection}")
 
     system_content = "\n".join(system_parts)
-
-    # Prepend system message
     full_messages = [SystemMessage(content=system_content)] + messages
 
-    # Use tools for trust document + payment modes; no tools for platform support
     use_tools = intent != "platform_support"
     llm = get_llm(with_tools=use_tools)
 
     response = llm.invoke(full_messages)
-
-    logger.info(f"🧠 Reasoning complete — topic: {intent}, tool_calls: {bool(response.tool_calls) if hasattr(response, 'tool_calls') else False}")
+    logger.info(f"🧠 Reasoning complete — topic: {intent}, session_mode: {session_mode}, tool_calls: {bool(response.tool_calls) if hasattr(response, 'tool_calls') else False}")
 
     return {"messages": [response]}

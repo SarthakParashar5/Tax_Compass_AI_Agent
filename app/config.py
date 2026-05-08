@@ -12,13 +12,13 @@ from loguru import logger
 
 # ── Load .env from project root ──
 _env_path = Path(__file__).resolve().parent.parent / ".env"
-load_dotenv(dotenv_path=_env_path)
+load_dotenv(dotenv_path=_env_path, override=True)
 
 # ──────────────────────────────────────────────
 # Ollama (Local / Cloud Models)
 # ──────────────────────────────────────────────
 OLLAMA_BASE_URL: str = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
-OLLAMA_MODEL: str = os.getenv("OLLAMA_MODEL", "qwen3.5:397b-cloud")
+OLLAMA_MODEL: str = os.getenv("OLLAMA_MODEL", "minimax-m2.5:cloud")
 
 # ──────────────────────────────────────────────
 # NestJS Backend
@@ -62,3 +62,5 @@ def validate_config() -> None:
     logger.info(f"📁 PDF storage     → {PDF_STORAGE_DIR}")
     logger.info(f"🗄️  ChromaDB dir    → {CHROMA_PERSIST_DIR}")
     logger.info(f"🌐 CORS origin     → {FRONTEND_ORIGIN}")
+
+

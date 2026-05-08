@@ -28,9 +28,15 @@ IntentType = Literal[
     "tax_planning",
     "trust_documents_order",
     "smsf_documents_order",
-    "cgt_research",
     "platform_support",
     "general_chat",
+]
+
+# Session modes — controls confidence header visibility
+SessionMode = Literal[
+    "compass_ai",
+    "research",
+    "order_document",
 ]
 
 
@@ -45,8 +51,12 @@ class AgentState(TypedDict):
     intent : str
         Detected user topic. One of:
         personal_tax, business_tax, tax_planning,
-        trust_documents_order, smsf_documents_order, cgt_research, platform_support,
+        trust_documents_order, smsf_documents_order, platform_support,
         general_chat.
+    session_mode : str
+        The active UI session mode. One of:
+        compass_ai, research, order_document.
+        Confidence headers are ONLY displayed in ``research`` mode.
     user_info : dict
         Contextual user data passed by NestJS (userId, name, role, etc.).
     document_result : dict | None
@@ -57,6 +67,7 @@ class AgentState(TypedDict):
 
     messages: Annotated[List[BaseMessage], add_messages]
     intent: str
+    session_mode: str
     user_info: Dict[str, Any]
     document_result: Optional[Dict[str, Any]]
     retrieved_context: str

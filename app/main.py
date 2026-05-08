@@ -41,7 +41,6 @@ from app.schemas.response_models import (
     HealthResponse,
 )
 
-
 # ──────────────────────────────────────────────
 # Application lifespan (startup / shutdown)
 # ──────────────────────────────────────────────
@@ -55,7 +54,6 @@ async def lifespan(app: FastAPI):
 
     yield
 
-    # Shutdown
     logger.info("🛑 Compass AI Agent shutting down…")
     await close_client()
     logger.info("👋 Goodbye!")
@@ -79,9 +77,9 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        FRONTEND_ORIGIN,
-        "http://localhost:3000",   # NestJS backend
         "https://tax.compass.deepmindz.co",  # Production frontend
+        "http://localhost:3000",   # NestJS backend
+        
     ],
     allow_credentials=True,
     allow_methods=["*"],
@@ -143,7 +141,6 @@ async def chat(request: ChatRequest):
     config = {"configurable": {"thread_id": request.thread_id}}
 
     try:
-        # Build initial state
         input_state = {
             "messages": [("user", request.message)],
             "intent": "",
@@ -152,7 +149,6 @@ async def chat(request: ChatRequest):
             "retrieved_context": "",
         }
 
-        # Invoke the agent graph
         result = await compass_agent.ainvoke(input_state, config)
 
         # Extract the final AI response

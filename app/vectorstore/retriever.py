@@ -446,6 +446,8 @@ def retrieve_relevant_context(query: str, top_k: int = 4) -> str:
     """
     Retrieve the most relevant knowledge passages for a user query.
 
+    Includes graceful degradation - returns fallback message if ChromaDB fails.
+
     Parameters
     ----------
     query : str
@@ -459,38 +461,43 @@ def retrieve_relevant_context(query: str, top_k: int = 4) -> str:
         Concatenated relevant passages with source citations
         and authority labels.
     """
-    collection = _get_collection()
-    embedding_model = get_embedding_model()
+    try:
+        collection = _get_collection()
+        embedding_model = get_embedding_model()
 
-    query_embedding = embedding_model.embed_query(query)
+        query_embedding = embedding_model.embed_query(query)
 
-    results = collection.query(
-        query_embeddings=[query_embedding],
-        n_results=top_k,
-        include=["documents", "metadatas", "distances"],
-    )
-
-    if not results["documents"] or not results["documents"][0]:
-        return "No relevant knowledge found in knowledge base."
-
-    passages: List[str] = []
-    for doc, meta, distance in zip(
-        results["documents"][0],
-        results["metadatas"][0],
-        results["distances"][0],
-    ):
-        source = meta.get("source", "Unknown")
-        topic = meta.get("topic", "general")
-        auth_type = meta.get("type", "general")
-        relevance = f"{(1 - distance) * 100:.0f}%"
-
-        authority_badge = ""
-        if auth_type == "authoritative":
-            authority_badge = " [Authoritative]"
-
-        passages.append(
-            f"[Source: {source} | Topic: {topic} | "
-            f"Relevance: {relevance}{authority_badge}]\n{doc}"
+        results = collection.query(
+            query_embeddings=[query_embedding],
+            n_results=top_k,
+            include=["documents", "metadatas", "distances"],
         )
 
-    return "\n\n---\n\n".join(passages)
+        if not results["documents"] or not results["documents"][0]:
+            return "No relevant knowledge found in knowledge base."
+
+        passages: List[str] = []
+        for doc, meta, distance in zip(
+            results["documents"][0],
+            results["metadatas"][0],
+            results["distances"][0],
+        ):
+            source = meta.get("source", "Unknown")
+            topic = meta.get("topic", "general")
+            auth_type = meta.get("type", "general")
+            relevance = f"{(1 - distance) * 100:.0f}%"
+
+            authority_badge = ""
+            if auth_type == "authoritative":
+                authority_badge = " [Authoritative]"
+
+            passages.append(
+                f"[Source: {source} | Topic: {topic} | "
+                f"Relevance: {relevance}{authority_badge}]\n{doc}"
+            )
+
+        return "\n\n---\n\n".join(passages)
+
+    except Exception as e:
+        logger.error(f"Error during retrieval: {e}")
+        return "I apologise, but I am currently unable to access the tax knowledge database. Please try again later."

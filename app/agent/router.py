@@ -9,8 +9,7 @@ response mode.  Mirrors the 7 Copilot Studio topics:
 3. Tax Planning
 4. Trust Documents Order
 5. SMSF Documents Order
-6. Capital Gains Tax Research Session
-7. Platform Support
+6. Platform Support
 
 The MANDATORY FIRST STEP from Copilot Studio instructions:
 "Before answering any query, detect selected topic."
@@ -76,17 +75,6 @@ _SMSF_DOCUMENTS_KEYWORDS = [
     "generate smsf", "prepare smsf", "smsf documents order",
 ]
 
-_CGT_RESEARCH_KEYWORDS = [
-    "capital gain", "capital gains", "cgt", "capital loss",
-    "cost base", "cost-base", "cgt discount", "50 percent discount",
-    "cgt event", "disposal", "s102-5", "s104-10",
-    "s110-25", "s115-25", "contract date", "settlement date",
-    "cgt concession", "main residence exemption",
-    "six year rule", "6 year rule",
-    "capital gains tax research", "cgt research",
-    "rollover", "small business cgt",
-]
-
 _PLATFORM_SUPPORT_KEYWORDS = [
     "upload", "subscription", "cancel subscription",
     "payment", "billing", "export", "profile",
@@ -109,7 +97,6 @@ def intent_detection_node(state: dict) -> dict:
     - tax_planning
     - trust_documents_order
     - smsf_documents_order
-    - cgt_research
     - platform_support
 
     If no clear topic is detected, defaults to ``personal_tax``
@@ -141,11 +128,6 @@ def intent_detection_node(state: dict) -> dict:
     if any(kw in user_msg for kw in _SMSF_DOCUMENTS_KEYWORDS):
         logger.info("🎯 Topic detected: SMSF Documents Order")
         return {"intent": "smsf_documents_order"}
-
-    # CGT Research Session
-    if any(kw in user_msg for kw in _CGT_RESEARCH_KEYWORDS):
-        logger.info("🎯 Topic detected: Capital Gains Tax Research Session")
-        return {"intent": "cgt_research"}
 
     # Platform Support
     if any(kw in user_msg for kw in _PLATFORM_SUPPORT_KEYWORDS):
@@ -188,7 +170,6 @@ def route_by_intent(state: dict) -> str:
         "tax_planning": "tax_planning_node",
         "trust_documents_order": "trust_documents_node",
         "smsf_documents_order": "smsf_documents_node",
-        "cgt_research": "cgt_research_node",
         "platform_support": "platform_support_node",
         "general_chat": "general_retrieval_node",
     }

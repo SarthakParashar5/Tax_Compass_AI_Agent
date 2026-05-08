@@ -50,7 +50,7 @@ from app.nodes.retrieval_node import (
 )
 from app.nodes.trust_doc_node import trust_documents_node
 from app.nodes.smsf_doc_node import smsf_documents_node
-from app.nodes.gst_node import cgt_research_node
+
 from app.nodes.deduction_node import platform_support_node
 from app.nodes.payment_node import payment_node
 
@@ -87,9 +87,8 @@ def build_compass_graph():
     3. Tax Planning        → tax_planning_node
     4. Trust Documents Order → trust_documents_node
     5. SMSF Documents Order → smsf_documents_node
-    6. CGT Research Session → cgt_research_node
-    7. Platform Support    → platform_support_node
-    8. General (fallback)  → general_retrieval_node
+    6. Platform Support    → platform_support_node
+    7. General (fallback)  → general_retrieval_node
 
     Returns
     -------
@@ -110,7 +109,6 @@ def build_compass_graph():
     builder.add_node("tax_planning_node", tax_planning_node)
     builder.add_node("trust_documents_node", trust_documents_node)
     builder.add_node("smsf_documents_node", smsf_documents_node)
-    builder.add_node("cgt_research_node", cgt_research_node)
     builder.add_node("platform_support_node", platform_support_node)
     builder.add_node("general_retrieval_node", general_retrieval_node)
 
@@ -131,7 +129,6 @@ def build_compass_graph():
             "tax_planning_node": "tax_planning_node",
             "trust_documents_node": "trust_documents_node",
             "smsf_documents_node": "smsf_documents_node",
-            "cgt_research_node": "cgt_research_node",
             "platform_support_node": "platform_support_node",
             "general_retrieval_node": "general_retrieval_node",
         },
@@ -143,7 +140,6 @@ def build_compass_graph():
     builder.add_edge("tax_planning_node", "reasoning_node")
     builder.add_edge("trust_documents_node", "reasoning_node")
     builder.add_edge("smsf_documents_node", "reasoning_node")
-    builder.add_edge("cgt_research_node", "reasoning_node")
     builder.add_edge("platform_support_node", "reasoning_node")
     builder.add_edge("general_retrieval_node", "reasoning_node")
 

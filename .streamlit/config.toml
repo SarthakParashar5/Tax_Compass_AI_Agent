@@ -1,0 +1,7 @@
+[server]
+# Suppress noisy torchvision warnings from transformers' lazy imports
+fileWatcherType = "poll"
+
+[logger]
+# Reduce log noise from third-party module scanning
+level = "error"
