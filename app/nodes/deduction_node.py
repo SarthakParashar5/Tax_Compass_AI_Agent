@@ -1,5 +1,5 @@
 """
-Compass AI — Platform Support Node
+Tax Compass — Platform Support Node
 
 PLATFORM SUPPORT MODE — No RAG retrieval needed.
 The reasoning node handles platform questions using
@@ -22,4 +22,4 @@ def platform_support_node(state: dict) -> dict:
     """
     logger.info("🛠️  Platform Support mode — no retrieval needed (using response library)")
 
-    return {"retrieved_context": ""}
+    return {"retrieved_context": "", "sources": []}

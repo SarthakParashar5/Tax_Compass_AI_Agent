@@ -1,5 +1,5 @@
 """
-Compass AI — Reasoning Node (Core LLM)
+Tax Compass — Reasoning Node (Core LLM)
 
 The core LLM node that invokes Ollama cloud/local models with:
 - The master system prompt (Copilot Studio Instructions)
@@ -47,7 +47,7 @@ def get_llm(with_tools: bool = True) -> ChatOllama:
     llm = ChatOllama(
         model=OLLAMA_MODEL,
         base_url=OLLAMA_BASE_URL,
-        temperature=0.1,
+        temperature=1.0,          # Gemma4 recommended: 1.0
         num_predict=4096,
     )
 

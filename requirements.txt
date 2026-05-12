@@ -1,5 +1,5 @@
 # ──────────────────────────────────────────────
-# Compass AI — LangGraph Tax Assistant
+# Tax Compass — LangGraph Tax Assistant
 # Production Dependencies
 # ──────────────────────────────────────────────
 

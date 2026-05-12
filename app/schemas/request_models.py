@@ -1,5 +1,5 @@
 """
-Compass AI — Request Models (Pydantic)
+Tax Compass — Request Models (Pydantic)
 
 Defines the shape of incoming HTTP requests from the
 Next.js frontend (via NestJS gateway).
@@ -13,7 +13,10 @@ from typing import Dict, Any, Optional
 
 MESSAGE_MIN_LENGTH = 1
 MESSAGE_MAX_LENGTH = 4000
-THREAD_ID_PATTERN = r"^thread_[a-zA-Z0-9]{8,32}$"
+THREAD_ID_PATTERN = r"^[a-zA-Z0-9_\-]{3,64}$"
+
+
+VALID_SESSION_MODES = ("compass_ai", "research", "order_document")
 
 
 class ChatRequest(BaseModel):
@@ -36,6 +39,15 @@ class ChatRequest(BaseModel):
         default=None,
         description="Optional user context from NestJS (userId, name, role, etc.)",
     )
+    session_mode: Optional[str] = Field(
+        default="compass_ai",
+        description=(
+            "Active session mode: 'compass_ai' (default chat), "
+            "'research' (deep research with confidence scores), "
+            "or 'order_document' (trust/SMSF intake workflow)"
+        ),
+        examples=["compass_ai"],
+    )
 
     @field_validator("message")
     @classmethod
@@ -45,6 +57,15 @@ class ChatRequest(BaseModel):
             raise ValueError("Message cannot be empty or whitespace only")
         return v
 
+    @field_validator("session_mode")
+    @classmethod
+    def validate_session_mode(cls, v: str) -> str:
+        if v and v not in VALID_SESSION_MODES:
+            raise ValueError(
+                f"session_mode must be one of {VALID_SESSION_MODES}, got '{v}'"
+            )
+        return v or "compass_ai"
+
 
 class ConversationStartRequest(BaseModel):
     """Request to start a new conversation session."""
@@ -53,6 +74,24 @@ class ConversationStartRequest(BaseModel):
         default=None,
         description="User context from NestJS auth layer",
     )
+    session_mode: Optional[str] = Field(
+        default="compass_ai",
+        description=(
+            "Session type to start: 'compass_ai' (default chat), "
+            "'research' (deep research with confidence scores), "
+            "or 'order_document' (trust/SMSF intake workflow)"
+        ),
+        examples=["research"],
+    )
+
+    @field_validator("session_mode")
+    @classmethod
+    def validate_session_mode(cls, v: str) -> str:
+        if v and v not in VALID_SESSION_MODES:
+            raise ValueError(
+                f"session_mode must be one of {VALID_SESSION_MODES}, got '{v}'"
+            )
+        return v or "compass_ai"
 
 
 class DocumentUnlockRequest(BaseModel):

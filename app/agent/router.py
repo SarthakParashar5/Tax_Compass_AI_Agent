@@ -1,5 +1,5 @@
 """
-Compass AI — Intent Router
+Tax Compass — Intent Router
 
 Detects the user's intent and routes to the correct
 response mode.  Mirrors the 7 Copilot Studio topics:

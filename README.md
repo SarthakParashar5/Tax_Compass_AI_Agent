@@ -1,6 +1,6 @@
-# 🧭 Compass AI — LangGraph Tax Assistant Agent
+# 🧭 Tax Compass — LangGraph Tax Assistant Agent
 
-> Production-grade Australian Tax AI Agent built with **LangGraph + Claude Sonnet + FastAPI**  
+> Production-grade Australian Tax AI Agent built with **LangGraph + Claude Sonnet + FastAPI**
 > Replaces Microsoft Copilot Studio for the Tax Compass platform.
 
 ## 🏗️ Architecture
@@ -130,23 +130,23 @@ curl -X POST http://localhost:8000/compass/chat \
 
 ## 🔗 API Endpoints
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| `GET` | `/compass/health` | Health check |
+| Method   | Endpoint                  | Description                                |
+| -------- | ------------------------- | ------------------------------------------ |
+| `GET`  | `/compass/health`       | Health check                               |
 | `POST` | `/compass/conversation` | Start new session → returns `thread_id` |
-| `POST` | `/compass/chat` | Send message → returns AI response |
+| `POST` | `/compass/chat`         | Send message → returns AI response        |
 
 ## 🧩 Copilot Studio → LangGraph Mapping
 
-| Copilot Studio | LangGraph Equivalent |
-|----------------|---------------------|
-| Instructions | `app/agent/prompts.py` |
-| Knowledge | `app/vectorstore/retriever.py` + ChromaDB |
-| Topics | `app/agent/router.py` |
-| Tools (REST API) | `app/tools/pdf_tool.py` |
-| Flows | Graph edges in `app/agent/graph.py` |
-| Channels | FastAPI endpoints in `app/main.py` |
-| Memory | `MemorySaver` checkpointer |
+| Copilot Studio   | LangGraph Equivalent                        |
+| ---------------- | ------------------------------------------- |
+| Instructions     | `app/agent/prompts.py`                    |
+| Knowledge        | `app/vectorstore/retriever.py` + ChromaDB |
+| Topics           | `app/agent/router.py`                     |
+| Tools (REST API) | `app/tools/pdf_tool.py`                   |
+| Flows            | Graph edges in `app/agent/graph.py`       |
+| Channels         | FastAPI endpoints in `app/main.py`        |
+| Memory           | `MemorySaver` checkpointer                |
 
 ## 🐳 Docker
 

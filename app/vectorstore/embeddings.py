@@ -1,5 +1,5 @@
 """
-Compass AI — Embedding Service
+Tax Compass — Embedding Service
 
 Initialises the embedding model used for converting
 tax legislation text into vectors for ChromaDB storage.

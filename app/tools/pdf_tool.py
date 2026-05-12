@@ -1,5 +1,5 @@
 """
-Compass AI — PDF Generation Tools
+Tax Compass — PDF Generation Tools
 
 LangChain tool functions that the agent can call to
 generate PDF documents via the NestJS backend.

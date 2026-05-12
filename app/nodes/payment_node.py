@@ -1,5 +1,5 @@
 """
-Compass AI — Payment Node
+Tax Compass — Payment Node
 
 Handles payment-related queries (document unlock,
 payment verification, payment status).

@@ -1,5 +1,5 @@
 """
-Compass AI — Agent State Schema
+Tax Compass — Agent State Schema
 
 Defines the TypedDict that flows through every node
 in the LangGraph. Equivalent to Copilot Studio's
@@ -63,6 +63,10 @@ class AgentState(TypedDict):
         PDF generation result (documentId, status, price, downloadUrl).
     retrieved_context : str
         RAG-retrieved authoritative knowledge text from ChromaDB.
+    sources : list[dict]
+        Structured source metadata from retrieval (source name, topic,
+        relevance_score, type, snippet). Passed to the API response so
+        the backend developer can show which knowledge sources were used.
     """
 
     messages: Annotated[List[BaseMessage], add_messages]
@@ -71,3 +75,4 @@ class AgentState(TypedDict):
     user_info: Dict[str, Any]
     document_result: Optional[Dict[str, Any]]
     retrieved_context: str
+    sources: Optional[List[Dict[str, Any]]]

@@ -1,5 +1,5 @@
 """
-Compass AI — NestJS Backend HTTP Client
+Tax Compass — NestJS Backend HTTP Client
 
 Centralised async HTTP client for communicating with
 the NestJS backend.  All tool nodes use this client

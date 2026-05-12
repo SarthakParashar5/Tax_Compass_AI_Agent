@@ -1,5 +1,5 @@
 """
-Compass AI — SMSF Document Node
+Tax Compass — SMSF Document Node
 
 Dedicated node for SMSF document queries.
 Retrieves SMSF-specific context before reasoning.
@@ -30,6 +30,6 @@ def smsf_documents_node(state: dict) -> dict:
     logger.info(f"📜 SMSF doc node — retrieving SMSF-specific context")
 
     enriched_query = f"SMSF self managed super fund trustee member Australia: {user_query}"
-    context = retrieve_relevant_context(query=enriched_query, top_k=3)
+    context, sources = retrieve_relevant_context(query=enriched_query, top_k=3)
 
-    return {"retrieved_context": context}
+    return {"retrieved_context": context, "sources": sources}

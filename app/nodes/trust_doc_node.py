@@ -1,5 +1,5 @@
 """
-Compass AI — Trust Documents Order Node
+Tax Compass — Trust Documents Order Node
 
 TRUST DOCUMENTS ORDER MODE — Switches to structured
 intake workflow.  Retrieves trust-specific knowledge then
@@ -45,6 +45,6 @@ def trust_documents_node(state: dict) -> dict:
         f"discretionary family unit hybrid trust vesting perpetuity "
         f"stamp duty jurisdiction: {user_query}"
     )
-    context = retrieve_relevant_context(query=enriched_query, top_k=4)
+    context, sources = retrieve_relevant_context(query=enriched_query, top_k=4)
 
-    return {"retrieved_context": context}
+    return {"retrieved_context": context, "sources": sources}

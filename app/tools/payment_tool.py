@@ -1,5 +1,5 @@
 """
-Compass AI — Payment Verification Tool
+Tax Compass — Payment Verification Tool
 
 LangChain tool that checks payment status with the
 NestJS backend.  Used after a user says they have paid.

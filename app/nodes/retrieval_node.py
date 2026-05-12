@@ -1,5 +1,5 @@
 """
-Compass AI — Retrieval Node (General RAG)
+Tax Compass — Retrieval Node (General RAG)
 
 General-purpose knowledge retrieval for queries that
 don't match a specific topic.  Searches the full
@@ -28,14 +28,14 @@ def general_retrieval_node(state: dict) -> dict:
 
     if not user_query:
         logger.warning("⚠️  Retrieval node: no user message found")
-        return {"retrieved_context": ""}
+        return {"retrieved_context": "", "sources": []}
 
     logger.info(f"🔍 General retrieval for: {user_query[:80]}…")
 
-    context = retrieve_relevant_context(query=user_query, top_k=4)
-    logger.info(f"📚 Retrieved {len(context)} chars of context")
+    context, sources = retrieve_relevant_context(query=user_query, top_k=4)
+    logger.info(f"📚 Retrieved {len(context)} chars of context ({len(sources)} sources)")
 
-    return {"retrieved_context": context}
+    return {"retrieved_context": context, "sources": sources}
 
 
 def personal_tax_node(state: dict) -> dict:
@@ -61,9 +61,9 @@ def personal_tax_node(state: dict) -> dict:
         f"Australian individual personal tax deductions offsets "
         f"Medicare levy residency ITAA 1997: {user_query}"
     )
-    context = retrieve_relevant_context(query=enriched_query, top_k=4)
+    context, sources = retrieve_relevant_context(query=enriched_query, top_k=4)
 
-    return {"retrieved_context": context}
+    return {"retrieved_context": context, "sources": sources}
 
 
 def business_tax_node(state: dict) -> dict:
@@ -89,9 +89,9 @@ def business_tax_node(state: dict) -> dict:
         f"Australian business tax GST Division 7A PSI FBT "
         f"small business concessions entity obligations: {user_query}"
     )
-    context = retrieve_relevant_context(query=enriched_query, top_k=4)
+    context, sources = retrieve_relevant_context(query=enriched_query, top_k=4)
 
-    return {"retrieved_context": context}
+    return {"retrieved_context": context, "sources": sources}
 
 
 def tax_planning_node(state: dict) -> dict:
@@ -117,6 +117,7 @@ def tax_planning_node(state: dict) -> dict:
         f"Australian tax planning entity structure distribution "
         f"Part IVA anti-avoidance CGT concession loss carry forward: {user_query}"
     )
-    context = retrieve_relevant_context(query=enriched_query, top_k=4)
+    context, sources = retrieve_relevant_context(query=enriched_query, top_k=4)
 
-    return {"retrieved_context": context}
+    return {"retrieved_context": context, "sources": sources}
+

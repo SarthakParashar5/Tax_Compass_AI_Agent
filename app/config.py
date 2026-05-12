@@ -1,5 +1,5 @@
 """
-Compass AI — Central Configuration Module
+Tax Compass — Central Configuration Module
 
 Loads all environment variables and provides a single
 source of truth for settings across the entire agent.
@@ -18,7 +18,7 @@ load_dotenv(dotenv_path=_env_path, override=True)
 # Ollama (Local / Cloud Models)
 # ──────────────────────────────────────────────
 OLLAMA_BASE_URL: str = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
-OLLAMA_MODEL: str = os.getenv("OLLAMA_MODEL", "minimax-m2.5:cloud")
+OLLAMA_MODEL: str = os.getenv("OLLAMA_MODEL", "gemma4:31b-cloud")
 
 # ──────────────────────────────────────────────
 # NestJS Backend
@@ -28,8 +28,8 @@ NESTJS_BACKEND_URL: str = os.getenv("NESTJS_BACKEND_URL", "http://localhost:3000
 # ──────────────────────────────────────────────
 # FastAPI Server
 # ──────────────────────────────────────────────
-COMPASS_AI_HOST: str = os.getenv("COMPASS_AI_HOST", "0.0.0.0")
-COMPASS_AI_PORT: int = int(os.getenv("COMPASS_AI_PORT", "8000"))
+TAX_COMPASS_HOST: str = os.getenv("TAX_COMPASS_HOST", "0.0.0.0")
+TAX_COMPASS_PORT: int = int(os.getenv("TAX_COMPASS_PORT", "8000"))
 
 # ──────────────────────────────────────────────
 # Vector Store (ChromaDB)

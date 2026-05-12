@@ -1,5 +1,5 @@
 """
-Compass AI — Vector Store Retriever & Knowledge Ingestion
+Tax Compass — Vector Store Retriever & Knowledge Ingestion
 
 Manages the ChromaDB vector store for Australian tax
 legislation knowledge.  Equivalent to Copilot Studio's
@@ -442,7 +442,9 @@ def initialise_vectorstore() -> None:
 # ──────────────────────────────────────────────────────────────
 # Retrieval function
 # ──────────────────────────────────────────────────────────────
-def retrieve_relevant_context(query: str, top_k: int = 4) -> str:
+def retrieve_relevant_context(
+    query: str, top_k: int = 4
+) -> tuple:
     """
     Retrieve the most relevant knowledge passages for a user query.
 
@@ -457,9 +459,12 @@ def retrieve_relevant_context(query: str, top_k: int = 4) -> str:
 
     Returns
     -------
-    str
-        Concatenated relevant passages with source citations
-        and authority labels.
+    tuple[str, list[dict]]
+        A tuple of:
+        - Concatenated relevant passages with source citations
+          and authority labels (str).
+        - Structured source metadata list for the API response (list[dict]).
+          Each dict has: source, topic, relevance_score, type, snippet.
     """
     try:
         collection = _get_collection()
@@ -474,9 +479,11 @@ def retrieve_relevant_context(query: str, top_k: int = 4) -> str:
         )
 
         if not results["documents"] or not results["documents"][0]:
-            return "No relevant knowledge found in knowledge base."
+            return "No relevant knowledge found in knowledge base.", []
 
         passages: List[str] = []
+        sources: List[dict] = []
+
         for doc, meta, distance in zip(
             results["documents"][0],
             results["metadatas"][0],
@@ -485,7 +492,8 @@ def retrieve_relevant_context(query: str, top_k: int = 4) -> str:
             source = meta.get("source", "Unknown")
             topic = meta.get("topic", "general")
             auth_type = meta.get("type", "general")
-            relevance = f"{(1 - distance) * 100:.0f}%"
+            relevance_pct = round((1 - distance) * 100, 1)
+            relevance = f"{relevance_pct:.0f}%"
 
             authority_badge = ""
             if auth_type == "authoritative":
@@ -496,8 +504,22 @@ def retrieve_relevant_context(query: str, top_k: int = 4) -> str:
                 f"Relevance: {relevance}{authority_badge}]\n{doc}"
             )
 
-        return "\n\n---\n\n".join(passages)
+            # Structured source for API response
+            snippet = doc.strip()[:200] + ("…" if len(doc.strip()) > 200 else "")
+            sources.append({
+                "source": source,
+                "topic": topic,
+                "relevance_score": relevance_pct,
+                "type": auth_type,
+                "snippet": snippet,
+            })
+
+        context_str = "\n\n---\n\n".join(passages)
+        return context_str, sources
 
     except Exception as e:
         logger.error(f"Error during retrieval: {e}")
-        return "I apologise, but I am currently unable to access the tax knowledge database. Please try again later."
+        return (
+            "I apologise, but I am currently unable to access the tax knowledge database. Please try again later.",
+            [],
+        )

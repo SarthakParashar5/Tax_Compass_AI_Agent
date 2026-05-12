@@ -1,5 +1,5 @@
 """
-Compass AI — LangGraph Agent Orchestrator
+Tax Compass — LangGraph Agent Orchestrator
 
 The main graph — equivalent to the Copilot Studio agent engine.
 Replaces the entire Copilot Studio "Overview" page.

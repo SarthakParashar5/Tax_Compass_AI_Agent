@@ -1,5 +1,5 @@
 """
-Compass AI — Streamlit Testing UI
+Tax Compass — Streamlit Testing UI
 
 A premium chat interface for testing the LangGraph agent
 while the Next.js frontend + NestJS backend are being built.

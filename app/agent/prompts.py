@@ -1,5 +1,5 @@
 """
-Compass AI — System Prompts & Instructions
+Tax Compass — System Prompts & Instructions
 
 Direct port of the Copilot Studio "Instructions" block
 into the LangGraph agent.  Every word here mirrors the
