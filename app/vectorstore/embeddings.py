@@ -2,7 +2,7 @@
 Tax Compass — Embedding Service
 
 Initialises the embedding model used for converting
-tax legislation text into vectors for ChromaDB storage.
+tax legislation text into vectors for Qdrant storage.
 """
 
 from langchain_huggingface import HuggingFaceEmbeddings
@@ -25,7 +25,7 @@ def get_embedding_model() -> HuggingFaceEmbeddings:
         logger.info(f"🔄 Loading embedding model: {EMBEDDING_MODEL}")
         _embeddings = HuggingFaceEmbeddings(
             model_name=f"sentence-transformers/{EMBEDDING_MODEL}",
-            model_kwargs={"device": "cpu"},
+            model_kwargs={"device": "cpu"}, # to be changed to cuda when deployed on AWS
             encode_kwargs={"normalize_embeddings": True},
         )
         logger.success(f"✅ Embedding model loaded: {EMBEDDING_MODEL}")

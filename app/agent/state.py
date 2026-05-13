@@ -62,7 +62,7 @@ class AgentState(TypedDict):
     document_result : dict | None
         PDF generation result (documentId, status, price, downloadUrl).
     retrieved_context : str
-        RAG-retrieved authoritative knowledge text from ChromaDB.
+        RAG-retrieved authoritative knowledge text from Qdrant.
     sources : list[dict]
         Structured source metadata from retrieval (source name, topic,
         relevance_score, type, snippet). Passed to the API response so

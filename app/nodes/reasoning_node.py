@@ -1,7 +1,7 @@
 """
 Tax Compass — Reasoning Node (Core LLM)
 
-The core LLM node that invokes Ollama cloud/local models with:
+The core LLM node that invokes Claude Opus via Anthropic API with:
 - The master system prompt (Copilot Studio Instructions)
 - Mode-specific sub-prompts (per detected topic)
 - RAG-retrieved authoritative context
@@ -13,11 +13,11 @@ This is the "brain" of Compass AI.
 """
 
 
-from langchain_ollama import ChatOllama
+from langchain_anthropic import ChatAnthropic
 from langchain_core.messages import SystemMessage, AIMessage
 from loguru import logger
 
-from app.config import OLLAMA_BASE_URL, OLLAMA_MODEL
+from app.config import ANTHROPIC_API_KEY, CLAUDE_MODEL
 from app.agent.prompts import (
     COMPASS_SYSTEM_PROMPT,
     RAG_CONTEXT_TEMPLATE,
@@ -35,20 +35,20 @@ from app.tools.payment_tool import ALL_PAYMENT_TOOLS
 ALL_TOOLS = ALL_PDF_TOOLS + ALL_PAYMENT_TOOLS
 
 
-def get_llm(with_tools: bool = True) -> ChatOllama:
+def get_llm(with_tools: bool = True) -> ChatAnthropic:
     """
-    Return a configured Ollama LLM instance.
+    Return a configured Claude LLM instance via Anthropic API.
 
     Parameters
     ----------
     with_tools : bool
         If True, bind PDF + payment tools to the LLM.
     """
-    llm = ChatOllama(
-        model=OLLAMA_MODEL,
-        base_url=OLLAMA_BASE_URL,
-        temperature=1.0,          # Gemma4 recommended: 1.0
-        num_predict=4096,
+    llm = ChatAnthropic(
+        model=CLAUDE_MODEL,
+        api_key=ANTHROPIC_API_KEY,
+        temperature=0.3,
+        max_tokens=4096,
     )
 
     if with_tools:
@@ -70,10 +70,9 @@ def _get_mode_prompt(intent: str) -> str:
 
 
 
-
 def reasoning_node(state: dict) -> dict:
     """
-    Core reasoning node — sends the full conversation to Ollama
+    Core reasoning node — sends the full conversation to Claude
     with:
     1. Master system prompt (full Copilot Studio instructions)
     2. Mode-specific sub-prompt (Trust intake, CGT research, etc.)

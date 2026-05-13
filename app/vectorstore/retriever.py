@@ -1,7 +1,7 @@
 """
 Tax Compass — Vector Store Retriever & Knowledge Ingestion
 
-Manages the ChromaDB vector store for Australian tax
+Manages the Qdrant vector store for Australian tax
 legislation knowledge.  Equivalent to Copilot Studio's
 "Knowledge" section (uploaded files / websites).
 
@@ -29,7 +29,7 @@ HOW TO ADD YOUR COPILOT STUDIO TEXT FILES:
    - Read automatically on startup
    - Split into chunks (~500 words each)
    - Embedded using the HuggingFace model
-   - Stored in ChromaDB for vector search
+   - Stored in Qdrant for vector search
 
 3. Metadata tags:
    - ``source``: filename
@@ -41,38 +41,72 @@ HOW TO ADD YOUR COPILOT STUDIO TEXT FILES:
 from typing import List
 from pathlib import Path
 import hashlib
+import uuid
 
-import chromadb
+from qdrant_client import QdrantClient
+from qdrant_client.models import (
+    Distance,
+    VectorParams,
+    PointStruct,
+    Filter,
+    FieldCondition,
+    MatchValue,
+)
 from loguru import logger
 
-from app.config import CHROMA_PERSIST_DIR
+from app.config import QDRANT_URL, QDRANT_API_KEY, QDRANT_COLLECTION_NAME
 from app.vectorstore.embeddings import get_embedding_model
 
 
-# ── Singleton client & collection ──
-_chroma_client = None
-_collection = None
-
-COLLECTION_NAME = "compass_ai_knowledge"
+# ── Singleton client ──
+_qdrant_client = None
 
 # ── Path to external knowledge files ──
 KNOWLEDGE_DIR = Path(__file__).resolve().parent.parent.parent / "knowledge_sources"
 
+# ── Embedding dimension for all-MiniLM-L6-v2 ──
+EMBEDDING_DIMENSION = 384
 
-def _get_collection():
-    """Return the ChromaDB collection (lazy init)."""
-    global _chroma_client, _collection
-    if _collection is None:
-        _chroma_client = chromadb.PersistentClient(path=CHROMA_PERSIST_DIR)
-        _collection = _chroma_client.get_or_create_collection(
-            name=COLLECTION_NAME,
-            metadata={"hnsw:space": "cosine"},
+
+def _get_client() -> QdrantClient:
+    """Return the Qdrant client (lazy init)."""
+    global _qdrant_client
+    if _qdrant_client is None:
+        if QDRANT_API_KEY:
+            _qdrant_client = QdrantClient(
+                url=QDRANT_URL,
+                api_key=QDRANT_API_KEY,
+                timeout=60,  # 60s timeout for cloud (international latency)
+            )
+        else:
+            # Local Qdrant (no auth)
+            _qdrant_client = QdrantClient(url=QDRANT_URL, timeout=60)
+
+        logger.info(f"🗄️  Qdrant client connected → {QDRANT_URL}")
+    return _qdrant_client
+
+
+def _ensure_collection():
+    """Create the collection if it doesn't exist."""
+    client = _get_client()
+    collections = [c.name for c in client.get_collections().collections]
+
+    if QDRANT_COLLECTION_NAME not in collections:
+        logger.info(f"📦 Creating Qdrant collection: {QDRANT_COLLECTION_NAME}")
+        client.create_collection(
+            collection_name=QDRANT_COLLECTION_NAME,
+            vectors_config=VectorParams(
+                size=EMBEDDING_DIMENSION,
+                distance=Distance.COSINE,
+            ),
         )
+        logger.success(f"✅ Collection '{QDRANT_COLLECTION_NAME}' created")
+    else:
+        count = client.get_collection(QDRANT_COLLECTION_NAME).points_count
         logger.info(
-            f"🗄️  ChromaDB collection '{COLLECTION_NAME}' ready "
-            f"({_collection.count()} documents)"
+            f"🗄️  Qdrant collection '{QDRANT_COLLECTION_NAME}' ready "
+            f"({count} points)"
         )
-    return _collection
 
 
 # ──────────────────────────────────────────────────────────────
@@ -293,12 +327,20 @@ def _chunk_text(text: str, chunk_size: int = 1500, overlap: int = 200) -> List[s
 
 
 # ──────────────────────────────────────────────────────────────
+# Deterministic ID helper
+# ──────────────────────────────────────────────────────────────
+def _str_to_uuid(text: str) -> str:
+    """Convert a string to a deterministic UUID string for Qdrant point IDs."""
+    return str(uuid.uuid5(uuid.NAMESPACE_DNS, text))
+
+
+# ──────────────────────────────────────────────────────────────
 # Knowledge file ingestion
 # ──────────────────────────────────────────────────────────────
 def _ingest_knowledge_files() -> int:
     """
     Read all .txt files from ``knowledge_sources/`` directory,
-    chunk them, embed them, and store in ChromaDB.
+    chunk them, embed them, and store in Qdrant.
 
     Returns the number of chunks ingested.
     """
@@ -316,7 +358,7 @@ def _ingest_knowledge_files() -> int:
 
     logger.info(f"📚 Found {len(txt_files)} knowledge source files to ingest")
 
-    collection = _get_collection()
+    client = _get_client()
     embedding_model = get_embedding_model()
     total_chunks = 0
 
@@ -337,29 +379,37 @@ def _ingest_knowledge_files() -> int:
         chunks = _chunk_text(content)
         logger.info(f"   📝 Split into {len(chunks)} chunks")
 
+        points_batch = []
         for i, chunk in enumerate(chunks):
             # Create deterministic ID based on file + content
-            chunk_id = hashlib.md5(f"{filename}_{i}_{chunk[:100]}".encode()).hexdigest()
+            chunk_id = _str_to_uuid(f"{filename}_{i}_{chunk[:100]}")
 
-            # Check if already exists
-            existing = collection.get(ids=[chunk_id])
-            if existing and existing["ids"]:
-                continue
+            embedding = embedding_model.embed_documents([chunk])[0]
 
-            embedding = embedding_model.embed_documents([chunk])
-
-            collection.add(
-                ids=[chunk_id],
-                documents=[chunk],
-                embeddings=embedding,
-                metadatas=[{
-                    "source": filename,
-                    "topic": _detect_topic_from_filename(filename),
-                    "type": "authoritative",
-                    "chunk_index": i,
-                }],
+            points_batch.append(
+                PointStruct(
+                    id=chunk_id,
+                    vector=embedding,
+                    payload={
+                        "text": chunk,
+                        "source": filename,
+                        "topic": _detect_topic_from_filename(filename),
+                        "type": "authoritative",
+                        "chunk_index": i,
+                    },
+                )
             )
-            total_chunks += 1
+
+        # Upsert in small batches (32) to avoid timeout on cloud
+        batch_size = 32
+        for j in range(0, len(points_batch), batch_size):
+            batch = points_batch[j : j + batch_size]
+            client.upsert(
+                collection_name=QDRANT_COLLECTION_NAME,
+                points=batch,
+            )
+            total_chunks += len(batch)
+            logger.debug(f"   ↳ Upserted batch {j // batch_size + 1} ({len(batch)} points)")
 
     logger.success(f"✅ Ingested {total_chunks} new chunks from knowledge files")
     return total_chunks
@@ -392,50 +442,46 @@ def _detect_topic_from_filename(filename: str) -> str:
 # ──────────────────────────────────────────────────────────────
 def initialise_vectorstore() -> None:
     """
-    Seed the ChromaDB collection with:
+    Seed the Qdrant collection with:
     1. Core ATO seed knowledge (hardcoded above)
     2. External .txt files from knowledge_sources/
 
     Called once at application startup.
     """
-    collection = _get_collection()
+    _ensure_collection()
+    client = _get_client()
     embedding_model = get_embedding_model()
 
     # ── Seed core knowledge ──
-    existing_count = collection.count()
-    seed_needed = 0
+    logger.info(f"🌱 Seeding {len(_SEED_DOCUMENTS)} core knowledge documents…")
 
+    points_batch = []
     for doc in _SEED_DOCUMENTS:
-        existing = collection.get(ids=[doc["id"]])
-        if existing and existing["ids"]:
-            continue
-        seed_needed += 1
+        point_id = _str_to_uuid(doc["id"])
+        embedding = embedding_model.embed_documents([doc["text"]])[0]
 
-    if seed_needed > 0:
-        logger.info(f"🌱 Seeding {seed_needed} core knowledge documents…")
-
-        for doc in _SEED_DOCUMENTS:
-            existing = collection.get(ids=[doc["id"]])
-            if existing and existing["ids"]:
-                continue
-
-            embedding = embedding_model.embed_documents([doc["text"]])
-
-            collection.add(
-                ids=[doc["id"]],
-                documents=[doc["text"]],
-                embeddings=embedding,
-                metadatas=[doc["metadata"]],
+        points_batch.append(
+            PointStruct(
+                id=point_id,
+                vector=embedding,
+                payload={
+                    "text": doc["text"],
+                    **doc["metadata"],
+                },
             )
+        )
 
-        logger.success(f"✅ Seeded {seed_needed} core documents")
-    else:
-        logger.info(f"🗄️  Core seed data already present ({existing_count} docs total)")
+    # Upsert (idempotent — safe to re-run)
+    client.upsert(
+        collection_name=QDRANT_COLLECTION_NAME,
+        points=points_batch,
+    )
+    logger.success(f"✅ Seeded {len(points_batch)} core documents")
 
     # ── Ingest external knowledge files ──
     _ingest_knowledge_files()
 
-    final_count = collection.count()
+    final_count = client.get_collection(QDRANT_COLLECTION_NAME).points_count
     logger.success(f"📊 Total knowledge base: {final_count} documents")
 
 
@@ -448,7 +494,7 @@ def retrieve_relevant_context(
     """
     Retrieve the most relevant knowledge passages for a user query.
 
-    Includes graceful degradation - returns fallback message if ChromaDB fails.
+    Includes graceful degradation - returns fallback message if Qdrant fails.
 
     Parameters
     ----------
@@ -467,32 +513,30 @@ def retrieve_relevant_context(
           Each dict has: source, topic, relevance_score, type, snippet.
     """
     try:
-        collection = _get_collection()
+        client = _get_client()
         embedding_model = get_embedding_model()
 
         query_embedding = embedding_model.embed_query(query)
 
-        results = collection.query(
-            query_embeddings=[query_embedding],
-            n_results=top_k,
-            include=["documents", "metadatas", "distances"],
+        results = client.search(
+            collection_name=QDRANT_COLLECTION_NAME,
+            query_vector=query_embedding,
+            limit=top_k,
         )
 
-        if not results["documents"] or not results["documents"][0]:
+        if not results:
             return "No relevant knowledge found in knowledge base.", []
 
         passages: List[str] = []
         sources: List[dict] = []
 
-        for doc, meta, distance in zip(
-            results["documents"][0],
-            results["metadatas"][0],
-            results["distances"][0],
-        ):
-            source = meta.get("source", "Unknown")
-            topic = meta.get("topic", "general")
-            auth_type = meta.get("type", "general")
-            relevance_pct = round((1 - distance) * 100, 1)
+        for hit in results:
+            payload = hit.payload
+            source = payload.get("source", "Unknown")
+            topic = payload.get("topic", "general")
+            auth_type = payload.get("type", "general")
+            doc_text = payload.get("text", "")
+            relevance_pct = round(hit.score * 100, 1)
             relevance = f"{relevance_pct:.0f}%"
 
             authority_badge = ""
@@ -501,11 +545,11 @@ def retrieve_relevant_context(
 
             passages.append(
                 f"[Source: {source} | Topic: {topic} | "
-                f"Relevance: {relevance}{authority_badge}]\n{doc}"
+                f"Relevance: {relevance}{authority_badge}]\n{doc_text}"
             )
 
             # Structured source for API response
-            snippet = doc.strip()[:200] + ("…" if len(doc.strip()) > 200 else "")
+            snippet = doc_text.strip()[:200] + ("…" if len(doc_text.strip()) > 200 else "")
             sources.append({
                 "source": source,
                 "topic": topic,

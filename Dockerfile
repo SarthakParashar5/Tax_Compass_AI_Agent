@@ -15,7 +15,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 
 # Create directories for runtime data
-RUN mkdir -p /app/generated_pdfs /app/chroma_db
+RUN mkdir -p /app/generated_pdfs
 
 # Expose FastAPI port
 EXPOSE 8000
