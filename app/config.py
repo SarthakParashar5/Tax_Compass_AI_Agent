@@ -18,7 +18,7 @@ load_dotenv(dotenv_path=_env_path, override=True)
 # LLM Provider (Anthropic Claude — Direct API)
 # ──────────────────────────────────────────────
 ANTHROPIC_API_KEY: str = os.getenv("ANTHROPIC_API_KEY", "")
-CLAUDE_MODEL: str = os.getenv("CLAUDE_MODEL", "claude-opus-4-20250514")
+CLAUDE_MODEL: str = os.getenv("CLAUDE_MODEL", "claude-sonnet-4-6")
 
 # ──────────────────────────────────────────────
 # NestJS Backend

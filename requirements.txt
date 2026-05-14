@@ -37,6 +37,9 @@ python-multipart>=0.0.20
 # ── Logging ──
 loguru>=0.7.0
 
+# ── LangSmith Observability ──
+langsmith>=0.3.0
+
 # ── Azure Monitor & Telemetry ──
 azure-monitor-opentelemetry>=1.4.0
 

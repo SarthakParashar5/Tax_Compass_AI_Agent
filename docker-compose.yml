@@ -1,0 +1,30 @@
+# ──────────────────────────────────────────────
+# Tax Compass AI Agent — Docker Compose
+# ──────────────────────────────────────────────
+# Usage:
+#   1. Copy .env.example → .env and fill in your API keys
+#   2. docker compose up --build
+#   3. Agent runs at: http://localhost:8000
+#   4. Health check:  http://localhost:8000/compass/health
+# ──────────────────────────────────────────────
+
+services:
+  compass-ai-agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: compass-ai-agent
+    ports:
+      - "${TAX_COMPASS_PORT:-8000}:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./generated_pdfs:/app/generated_pdfs
+      - ./knowledge_sources:/app/knowledge_sources:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import httpx; r = httpx.get('http://localhost:8000/compass/health'); r.raise_for_status()"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s

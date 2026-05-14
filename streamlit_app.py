@@ -23,7 +23,7 @@ st.set_page_config(
 )
 
 # ── Import agent components (after page config) ──
-from app.config import validate_config, OLLAMA_MODEL
+from app.config import validate_config, CLAUDE_MODEL
 from app.vectorstore.retriever import initialise_vectorstore
 from app.agent.graph import compass_agent
 
@@ -740,7 +740,7 @@ with st.sidebar:
     st.markdown(f"""
     <div class="sidebar-card">
         <div class="sidebar-card-title">🤖 LLM Model</div>
-        <div class="model-badge">🧪 {OLLAMA_MODEL}</div>
+        <div class="model-badge">🧪 {CLAUDE_MODEL}</div>
     </div>
     """, unsafe_allow_html=True)
 
@@ -925,7 +925,7 @@ if not st.session_state.messages:
             <div style="font-size: 3rem; margin-bottom: 1rem;">🧭</div>
             <h3 style="color: #f1f5f9; font-weight: 600; margin-bottom: 0.5rem;">Welcome to Compass AI</h3>
             <p style="color: #94a3b8; max-width: 500px; margin: 0 auto; line-height: 1.6;">
-                Your Australian tax assistant powered by LangGraph & Ollama.
+                Your Australian tax assistant powered by LangGraph & Claude.
                 Ask me about tax law, deductions, GST, trust documents, SMSF, or anything tax-related.
             </p>
             <div style="margin-top: 1.5rem; display: flex; justify-content: center; gap: 8px; flex-wrap: wrap;">

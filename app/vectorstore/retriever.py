@@ -334,6 +334,28 @@ def _str_to_uuid(text: str) -> str:
     return str(uuid.uuid5(uuid.NAMESPACE_DNS, text))
 
 
+def _points_exist(client: QdrantClient, point_ids: list) -> bool:
+    """
+    Check if specific point IDs already exist in the Qdrant collection.
+    Returns True if ALL points exist.
+    """
+    try:
+        result = client.retrieve(
+            collection_name=QDRANT_COLLECTION_NAME,
+            ids=point_ids,
+            with_payload=False,
+            with_vectors=False,
+        )
+        return len(result) == len(point_ids)
+    except Exception:
+        return False
+
+
+def _get_file_content_hash(content: str) -> str:
+    """Return a short SHA-256 hash of the file content for change detection."""
+    return hashlib.sha256(content.encode("utf-8")).hexdigest()[:16]
+
+
 # ──────────────────────────────────────────────────────────────
 # Knowledge file ingestion
 # ──────────────────────────────────────────────────────────────
@@ -342,7 +364,10 @@ def _ingest_knowledge_files() -> int:
     Read all .txt files from ``knowledge_sources/`` directory,
     chunk them, embed them, and store in Qdrant.
 
-    Returns the number of chunks ingested.
+    Skips files that are already ingested and unchanged
+    (detected via content hash stored in Qdrant payload).
+
+    Returns the number of NEW chunks ingested.
     """
     if not KNOWLEDGE_DIR.exists():
         logger.info(
@@ -356,7 +381,7 @@ def _ingest_knowledge_files() -> int:
         logger.info("📂 knowledge_sources/ exists but contains no .txt files")
         return 0
 
-    logger.info(f"📚 Found {len(txt_files)} knowledge source files to ingest")
+    logger.info(f"📚 Found {len(txt_files)} knowledge source files to check")
 
     client = _get_client()
     embedding_model = get_embedding_model()
@@ -364,7 +389,6 @@ def _ingest_knowledge_files() -> int:
 
     for file_path in txt_files:
         filename = file_path.name
-        logger.info(f"📄 Processing: {filename}")
 
         try:
             content = file_path.read_text(encoding="utf-8")
@@ -376,6 +400,24 @@ def _ingest_knowledge_files() -> int:
             logger.warning(f"   ⚠️  {filename} is empty — skipping")
             continue
 
+        # ── Check if this file is already ingested with same content ──
+        content_hash = _get_file_content_hash(content)
+        marker_id = _str_to_uuid(f"file_marker_{filename}")
+
+        try:
+            existing = client.retrieve(
+                collection_name=QDRANT_COLLECTION_NAME,
+                ids=[marker_id],
+                with_payload=True,
+                with_vectors=False,
+            )
+            if existing and existing[0].payload.get("content_hash") == content_hash:
+                logger.info(f"   ⏭️  {filename} — already ingested (unchanged), skipping")
+                continue
+        except Exception:
+            pass  # First time — proceed with ingestion
+
+        logger.info(f"📄 Processing: {filename}")
         chunks = _chunk_text(content)
         logger.info(f"   📝 Split into {len(chunks)} chunks")
 
@@ -400,6 +442,21 @@ def _ingest_knowledge_files() -> int:
                 )
             )
 
+        # ── Store a marker point with the content hash ──
+        # (zero-vector marker — used only for change detection, not search)
+        points_batch.append(
+            PointStruct(
+                id=marker_id,
+                vector=[0.0] * EMBEDDING_DIMENSION,
+                payload={
+                    "text": "",
+                    "source": filename,
+                    "type": "file_marker",
+                    "content_hash": content_hash,
+                },
+            )
+        )
+
         # Upsert in small batches (32) to avoid timeout on cloud
         batch_size = 32
         for j in range(0, len(points_batch), batch_size):
@@ -411,7 +468,10 @@ def _ingest_knowledge_files() -> int:
             total_chunks += len(batch)
             logger.debug(f"   ↳ Upserted batch {j // batch_size + 1} ({len(batch)} points)")
 
-    logger.success(f"✅ Ingested {total_chunks} new chunks from knowledge files")
+    if total_chunks:
+        logger.success(f"✅ Ingested {total_chunks} new chunks from knowledge files")
+    else:
+        logger.info("📚 All knowledge files already up-to-date — no re-ingestion needed")
     return total_chunks
 
 
@@ -447,38 +507,45 @@ def initialise_vectorstore() -> None:
     2. External .txt files from knowledge_sources/
 
     Called once at application startup.
+    Skips seeding if data already exists (fast startup on re-runs).
     """
     _ensure_collection()
     client = _get_client()
-    embedding_model = get_embedding_model()
 
-    # ── Seed core knowledge ──
-    logger.info(f"🌱 Seeding {len(_SEED_DOCUMENTS)} core knowledge documents…")
-
-    points_batch = []
-    for doc in _SEED_DOCUMENTS:
-        point_id = _str_to_uuid(doc["id"])
-        embedding = embedding_model.embed_documents([doc["text"]])[0]
-
-        points_batch.append(
-            PointStruct(
-                id=point_id,
-                vector=embedding,
-                payload={
-                    "text": doc["text"],
-                    **doc["metadata"],
-                },
-            )
+    # ── Check if seed data already exists ──
+    seed_ids = [_str_to_uuid(doc["id"]) for doc in _SEED_DOCUMENTS]
+    if _points_exist(client, seed_ids):
+        logger.info(
+            f"⏭️  Seed data already exists ({len(_SEED_DOCUMENTS)} docs) — skipping re-embedding"
         )
+    else:
+        # ── Seed core knowledge (first time or after collection reset) ──
+        embedding_model = get_embedding_model()
+        logger.info(f"🌱 Seeding {len(_SEED_DOCUMENTS)} core knowledge documents…")
 
-    # Upsert (idempotent — safe to re-run)
-    client.upsert(
-        collection_name=QDRANT_COLLECTION_NAME,
-        points=points_batch,
-    )
-    logger.success(f"✅ Seeded {len(points_batch)} core documents")
+        points_batch = []
+        for doc in _SEED_DOCUMENTS:
+            point_id = _str_to_uuid(doc["id"])
+            embedding = embedding_model.embed_documents([doc["text"]])[0]
 
-    # ── Ingest external knowledge files ──
+            points_batch.append(
+                PointStruct(
+                    id=point_id,
+                    vector=embedding,
+                    payload={
+                        "text": doc["text"],
+                        **doc["metadata"],
+                    },
+                )
+            )
+
+        client.upsert(
+            collection_name=QDRANT_COLLECTION_NAME,
+            points=points_batch,
+        )
+        logger.success(f"✅ Seeded {len(points_batch)} core documents")
+
+    # ── Ingest external knowledge files (skips unchanged files) ──
     _ingest_knowledge_files()
 
     final_count = client.get_collection(QDRANT_COLLECTION_NAME).points_count
