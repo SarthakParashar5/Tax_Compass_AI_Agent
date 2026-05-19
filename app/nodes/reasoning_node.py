@@ -9,13 +9,22 @@ The core LLM node that invokes Claude Opus via Anthropic API with:
 - Retry logic with exponential backoff
 - Circuit breaker for resilience
 
-This is the "brain" of Compass AI.
+This is the "brain" of Tax Compass.
 """
 
 
 from langchain_anthropic import ChatAnthropic
 from langchain_core.messages import SystemMessage, AIMessage
 from loguru import logger
+from tenacity import (
+    retry,
+    stop_after_attempt,
+    wait_exponential,
+    retry_if_exception_type,
+    before_sleep_log,
+)
+import logging
+import httpx
 
 from app.config import ANTHROPIC_API_KEY, CLAUDE_MODEL
 from app.agent.prompts import (
@@ -70,6 +79,41 @@ def _get_mode_prompt(intent: str) -> str:
 
 
 
+# ── Retry wrapper for Anthropic API resilience ──
+_std_logger = logging.getLogger("tenacity.retry")
+
+@retry(
+    stop=stop_after_attempt(3),
+    wait=wait_exponential(multiplier=2, min=2, max=30),
+    retry=retry_if_exception_type((
+        httpx.HTTPStatusError,
+        httpx.ConnectError,
+        httpx.TimeoutException,
+        ConnectionError,
+        TimeoutError,
+    )),
+    before_sleep=before_sleep_log(_std_logger, logging.WARNING),
+    reraise=True,
+)
+def _invoke_with_retry(llm, messages):
+    """Invoke Claude with automatic retry on transient failures."""
+    try:
+        return llm.invoke(messages)
+    except Exception as e:
+        error_str = str(e).lower()
+        # Retry on rate limits and server errors
+        if "429" in error_str or "500" in error_str or "overloaded" in error_str:
+            logger.warning(f"⚡ Anthropic API transient error, retrying: {e}")
+            raise
+        # Don't retry on auth errors, bad requests, etc.
+        if "401" in error_str or "403" in error_str or "400" in error_str:
+            logger.error(f"❌ Anthropic API permanent error: {e}")
+            raise
+        # Retry on unknown errors (network issues)
+        logger.warning(f"⚡ Unknown error during LLM invoke, retrying: {e}")
+        raise
+
+
 def reasoning_node(state: dict) -> dict:
     """
     Core reasoning node — sends the full conversation to Claude
@@ -96,6 +140,10 @@ def reasoning_node(state: dict) -> dict:
     intent = state.get("intent", "general_chat")
     session_mode = state.get("session_mode", "compass_ai")
 
+    # ── CRAG state ──
+    retrieval_grade = state.get("retrieval_grade", "relevant")
+    web_search_used = state.get("web_search_used", False)
+
     system_parts = [COMPASS_SYSTEM_PROMPT]
 
     # ── Inject Research Session prompt when in research mode ──
@@ -110,6 +158,25 @@ def reasoning_node(state: dict) -> dict:
     topic_display = intent.replace("_", " ").title()
     system_parts.append(f"\n\n**Currently active topic: {topic_display}**")
     system_parts.append(f"\n**Active session mode: {session_mode.replace('_', ' ').title()}**")
+
+    # ── CRAG context quality indicator ──
+    if web_search_used:
+        system_parts.append(
+            "\n\n⚠️ **CONTEXT SOURCE: Web Search Fallback** — The knowledge base "
+            "did not contain directly relevant documents for this query. The context "
+            "below was retrieved via web search from authoritative Australian tax "
+            "websites (ATO, legislation.gov.au). Verify citations carefully and note "
+            "the web search source to the user."
+        )
+        logger.info("🌐 Context source: web search fallback")
+    elif retrieval_grade == "partial":
+        system_parts.append(
+            "\n\n⚠️ **CONTEXT QUALITY: Partially Relevant** — Some retrieved documents "
+            "were filtered out by the relevance grader as not directly applicable. "
+            "The remaining context below has been validated as relevant. If the context "
+            "is insufficient, clearly state the limitation."
+        )
+        logger.info("📊 Context quality: partial (some docs filtered)")
 
     if retrieved_context and retrieved_context != "No relevant knowledge found in knowledge base.":
         last_user_msg = ""
@@ -134,7 +201,14 @@ def reasoning_node(state: dict) -> dict:
     use_tools = intent != "platform_support"
     llm = get_llm(with_tools=use_tools)
 
-    response = llm.invoke(full_messages)
-    logger.info(f"🧠 Reasoning complete — topic: {intent}, session_mode: {session_mode}, tool_calls: {bool(response.tool_calls) if hasattr(response, 'tool_calls') else False}")
+    response = _invoke_with_retry(llm, full_messages)
+    logger.info(
+        f"🧠 Reasoning complete — topic: {intent}, "
+        f"session_mode: {session_mode}, "
+        f"crag_grade: {retrieval_grade}, "
+        f"web_search: {web_search_used}, "
+        f"tool_calls: {bool(response.tool_calls) if hasattr(response, 'tool_calls') else False}"
+    )
 
     return {"messages": [response]}
+

@@ -1,14 +1,32 @@
 # ──────────────────────────────────────────────
-# Tax Compass AI Agent — Docker Compose
+# Tax Compass AI Agent — Docker Compose (Production)
 # ──────────────────────────────────────────────
 # Usage:
 #   1. Copy .env.example → .env and fill in your API keys
 #   2. docker compose up --build
 #   3. Agent runs at: http://localhost:8000
 #   4. Health check:  http://localhost:8000/compass/health
+#   5. Metrics:       http://localhost:8000/metrics
 # ──────────────────────────────────────────────
 
 services:
+  # ── Redis (Persistent Conversation Memory) ──
+  redis:
+    image: redis/redis-stack-server:latest
+    container_name: compass-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    command: redis-server --appendonly yes
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+  # ── AI Agent ──
   compass-ai-agent:
     build:
       context: .
@@ -18,9 +36,18 @@ services:
       - "${TAX_COMPASS_PORT:-8000}:8000"
     env_file:
       - .env
+    environment:
+      # Override Redis URL to use the Docker service
+      - REDIS_URL=redis://redis:6379/0
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
     volumes:
       - ./generated_pdfs:/app/generated_pdfs
       - ./knowledge_sources:/app/knowledge_sources:ro
+    depends_on:
+      redis:
+        condition: service_healthy
     restart: unless-stopped
     healthcheck:
       test: ["CMD", "python", "-c", "import httpx; r = httpx.get('http://localhost:8000/compass/health'); r.raise_for_status()"]
@@ -28,3 +55,7 @@ services:
       timeout: 10s
       retries: 3
       start_period: 60s
+
+volumes:
+  redis_data:
+    driver: local

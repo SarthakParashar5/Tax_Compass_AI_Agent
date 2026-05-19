@@ -76,3 +76,18 @@ class AgentState(TypedDict):
     document_result: Optional[Dict[str, Any]]
     retrieved_context: str
     sources: Optional[List[Dict[str, Any]]]
+
+    # ── CRAG (Corrective RAG) fields ──
+    retrieval_grade: Optional[str]
+    """
+    Relevance grade from the CRAG grader node.
+    Values: "relevant" | "partial" | "irrelevant"
+    """
+    graded_documents: Optional[List[Dict[str, Any]]]
+    """Per-document grading results from the relevance grader."""
+    refined_query: Optional[str]
+    """Rewritten query from the query refiner node."""
+    query_refined: Optional[bool]
+    """Whether the query has already been refined (max 1 retry)."""
+    web_search_used: Optional[bool]
+    """Whether web search fallback was triggered."""

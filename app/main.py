@@ -1,31 +1,47 @@
 """
-Tax Compass — FastAPI Server
+Tax Compass — FastAPI Server (Production Hardened)
 
 The HTTP interface for the Tax Compass LangGraph agent.
-This replaces Copilot Studio's "Channels" / "Publish" layer.
 
 Endpoints
 ─────────
 POST /compass/chat          → Send a message, get agent response
 POST /compass/conversation  → Start a new conversation session
 GET  /compass/health        → Health check
+GET  /compass/documents/download/{filename} → Download generated PDF
 
-Your NestJS backend (or Next.js frontend) calls these endpoints.
+Production Features
+───────────────────
+- API Key authentication (X-API-Key header)
+- Request ID tracking (X-Request-ID header)
+- Rate limiting (configurable per endpoint)
+- Prometheus metrics (/metrics)
+- Retry logic for LLM calls (in reasoning_node)
+- Redis-backed conversation memory (with MemorySaver fallback)
+- S3 PDF storage (with local fallback)
 """
 
 import re
 import time
 import uuid
 from contextlib import asynccontextmanager
+from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
 from loguru import logger
+from slowapi import Limiter, _rate_limit_exceeded_handler
+from slowapi.util import get_remote_address
+from slowapi.errors import RateLimitExceeded
 
 from app.config import (
     TAX_COMPASS_PORT,
     TAX_COMPASS_HOST,
     FRONTEND_ORIGIN,
+    RATE_LIMIT_CHAT,
+    RATE_LIMIT_GENERAL,
+    PDF_STORAGE_DIR,
     validate_config,
 )
 from app.agent.graph import compass_agent
@@ -43,6 +59,17 @@ from app.schemas.response_models import (
     HealthResponse,
 )
 
+# ── Middleware imports ──
+from app.middleware.auth import APIKeyAuthMiddleware
+from app.middleware.request_id import RequestIDMiddleware
+
+
+# ──────────────────────────────────────────────
+# Rate Limiter
+# ──────────────────────────────────────────────
+limiter = Limiter(key_func=get_remote_address)
+
+
 # ──────────────────────────────────────────────
 # Application lifespan (startup / shutdown)
 # ──────────────────────────────────────────────
@@ -52,6 +79,12 @@ async def lifespan(app: FastAPI):
     logger.info("🚀 Tax Compass Agent starting up…")
     validate_config()
     initialise_vectorstore()
+    
+    # Initialize Redis Checkpointer indices (required for Redis Stack)
+    if hasattr(compass_agent.checkpointer, "setup"):
+        logger.info("🗂️  Initializing Redis Checkpointer indices...")
+        await compass_agent.checkpointer.setup()
+        
     logger.success("✅ Tax Compass Agent is ready!")
 
     yield
@@ -71,22 +104,46 @@ app = FastAPI(
         "Replaces Copilot Studio with a fully custom, production-grade "
         "agent supporting chat, RAG, PDF generation, and payment workflows."
     ),
-    version="1.0.0",
+    version="2.0.0",
     lifespan=lifespan,
 )
 
-# ── CORS — allow Next.js frontend & NestJS backend ──
+# ── Wire rate limiter ──
+app.state.limiter = limiter
+app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
+
+# ── Middleware stack (order matters — outermost first) ──
+# 1. Request ID (outermost — runs first, traces everything)
+app.add_middleware(RequestIDMiddleware)
+
+# 2. API Key Auth
+app.add_middleware(APIKeyAuthMiddleware)
+
+# 3. CORS — allow Next.js frontend & NestJS backend
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "https://tax.compass.deepmindz.co",  # Production frontend
+        FRONTEND_ORIGIN,
         "http://localhost:3000",   # NestJS backend
-        
     ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
+    expose_headers=["X-Request-ID"],  # Let frontend read request ID
 )
+
+# ── Prometheus metrics ──
+try:
+    from prometheus_fastapi_instrumentator import Instrumentator
+    Instrumentator(
+        should_group_status_codes=True,
+        should_ignore_untemplated=True,
+        excluded_handlers=["/metrics", "/compass/health"],
+    ).instrument(app).expose(app, endpoint="/metrics")
+    logger.info("📊 Prometheus metrics enabled at /metrics")
+except ImportError:
+    logger.warning("⚠️  prometheus-fastapi-instrumentator not installed — metrics disabled")
 
 
 # ──────────────────────────────────────────────
@@ -94,13 +151,15 @@ app.add_middleware(
 # ──────────────────────────────────────────────
 
 @app.get("/compass/health", response_model=HealthResponse)
-async def health_check():
+@limiter.limit(RATE_LIMIT_GENERAL)
+async def health_check(request: Request):
     """Health check endpoint for load balancers / monitoring."""
     return HealthResponse()
 
 
 @app.post("/compass/conversation", response_model=ConversationStartResponse)
-async def start_conversation(request: ConversationStartRequest = None):
+@limiter.limit(RATE_LIMIT_GENERAL)
+async def start_conversation(request: Request, body: ConversationStartRequest = None):
     """
     Start a new conversation session.
 
@@ -112,7 +171,7 @@ async def start_conversation(request: ConversationStartRequest = None):
     - **research** — Deep research mode. Confidence scores + structured analysis.
     - **order_document** — Trust/SMSF document intake workflow.
     """
-    session_mode = (request.session_mode if request else None) or "compass_ai"
+    session_mode = (body.session_mode if body else None) or "compass_ai"
     thread_id = f"thread_{uuid.uuid4().hex[:12]}"
 
     # ── Mode-specific welcome messages ──
@@ -149,12 +208,13 @@ async def start_conversation(request: ConversationStartRequest = None):
         thread_id=thread_id,
         session_mode=session_mode,
         welcome_message=welcome_message,
-        deep_research_enabled=(session_mode == "compass_ai"),
+        deep_research_enabled=(session_mode == "research"),
     )
 
 
 @app.post("/compass/chat", response_model=ChatResponse)
-async def chat(request: ChatRequest):
+@limiter.limit(RATE_LIMIT_CHAT)
+async def chat(request: Request, body: ChatRequest):
     """
     Send a message to Compass AI and receive a response.
 
@@ -165,22 +225,33 @@ async def chat(request: ChatRequest):
     - **sources** — knowledge sources referenced during RAG retrieval
     - **response_time_ms** — total processing time in milliseconds
     """
+    # ── Input validation ──
+    if len(body.message) > 10_000:
+        raise HTTPException(
+            status_code=400,
+            detail={
+                "error": "message_too_long",
+                "message": "Message must be under 10,000 characters",
+            },
+        )
+
+    request_id = getattr(request.state, "request_id", "unknown")
     logger.info(
-        f"💬 Chat [{request.thread_id}]: {request.message[:80]}…"
+        f"💬 Chat [{body.thread_id}] [req={request_id}]: {body.message[:80]}…"
     )
 
-    config = {"configurable": {"thread_id": request.thread_id}}
+    config = {"configurable": {"thread_id": body.thread_id}}
 
-    session_mode = request.session_mode or "compass_ai"
+    session_mode = body.session_mode or "compass_ai"
 
     try:
         start_time = time.perf_counter()
 
         input_state = {
-            "messages": [("user", request.message)],
+            "messages": [("user", body.message)],
             "intent": "",
             "session_mode": session_mode,
-            "user_info": request.user_info or {},
+            "user_info": body.user_info or {},
             "document_result": None,
             "retrieved_context": "",
             "sources": [],
@@ -268,16 +339,17 @@ async def chat(request: ChatRequest):
             )
 
         logger.success(
-            f"✅ Response [{request.thread_id}] [mode={session_mode}] "
-            f"[{response_time_ms}ms] [{len(sources)} sources] "
+            f"✅ Response [{body.thread_id}] [req={request_id}] "
+            f"[mode={session_mode}] [{response_time_ms}ms] "
+            f"[{len(sources)} sources] "
             f"[confidence={confidence}] [topic={topic}]: "
             f"{ai_response[:80]}…"
         )
 
         return ChatResponse(
-            query=request.message,
+            query=body.message,
             response=ai_response,
-            thread_id=request.thread_id,
+            thread_id=body.thread_id,
             session_mode=session_mode,
             intent=result.get("intent"),
             topic=topic,
@@ -289,11 +361,43 @@ async def chat(request: ChatRequest):
         )
 
     except Exception as e:
-        logger.error(f"❌ Error processing chat: {e}")
+        logger.error(f"❌ Error processing chat [req={request_id}]: {e}")
         raise HTTPException(
             status_code=500,
-            detail=f"Agent error: {str(e)}",
+            detail={
+                "error": "agent_error",
+                "message": str(e),
+                "request_id": request_id,
+            },
         )
+
+
+@app.get("/compass/documents/download/{filename}")
+@limiter.limit(RATE_LIMIT_GENERAL)
+async def download_pdf(request: Request, filename: str):
+    """
+    Download a generated PDF document by filename.
+
+    Used when PDFs are stored locally (S3 uses pre-signed URLs instead).
+    """
+    # Sanitize filename to prevent path traversal
+    safe_name = Path(filename).name
+    filepath = Path(PDF_STORAGE_DIR) / safe_name
+
+    if not filepath.exists():
+        raise HTTPException(
+            status_code=404,
+            detail={
+                "error": "document_not_found",
+                "message": f"Document '{safe_name}' not found",
+            },
+        )
+
+    return FileResponse(
+        path=str(filepath),
+        filename=safe_name,
+        media_type="application/pdf",
+    )
 
 
 # ──────────────────────────────────────────────
@@ -305,7 +409,7 @@ if __name__ == "__main__":
     uvicorn.run(
         "app.main:app",
         host=TAX_COMPASS_HOST,
-        port= TAX_COMPASS_PORT,
+        port=TAX_COMPASS_PORT,
         reload=True,
         log_level="info",
     )

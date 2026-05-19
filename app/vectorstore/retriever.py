@@ -585,11 +585,12 @@ def retrieve_relevant_context(
 
         query_embedding = embedding_model.embed_query(query)
 
-        results = client.search(
+        response = client.query_points(
             collection_name=QDRANT_COLLECTION_NAME,
-            query_vector=query_embedding,
+            query=query_embedding,
             limit=top_k,
         )
+        results = response.points
 
         if not results:
             return "No relevant knowledge found in knowledge base.", []

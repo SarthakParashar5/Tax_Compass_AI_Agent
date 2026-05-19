@@ -16,7 +16,7 @@ from loguru import logger
 
 # ── Must set page config FIRST (before any other st calls) ──
 st.set_page_config(
-    page_title="Compass AI — Tax Assistant",
+    page_title="Tax Compass — Assistant",
     page_icon="🧭",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -721,7 +721,7 @@ with st.sidebar:
     st.markdown("""
     <div style="text-align: center; padding: 1rem 0 1.5rem 0;">
         <div style="font-size: 2.5rem; margin-bottom: 0.25rem;">🧭</div>
-        <div style="font-size: 1.1rem; font-weight: 700; background: linear-gradient(135deg, #6366f1, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Compass AI</div>
+        <div style="font-size: 1.1rem; font-weight: 700; background: linear-gradient(135deg, #6366f1, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Tax Compass</div>
         <div style="color: #64748b; font-size: 0.7rem; margin-top: 2px;">Testing Console v1.0</div>
     </div>
     """, unsafe_allow_html=True)
@@ -878,7 +878,7 @@ _research_badge = '<span class="research-badge">🔬 Research Session Active</sp
 
 hero_html = (
     '<div class="' + hero_class + '">'
-    '    <p class="hero-title">🧭 Compass AI — Tax Assistant</p>'
+    '    <p class="hero-title"> Tax Compass — Assistant</p>'
     '    <p class="hero-subtitle">' + _hero_subtitle + '</p>'
     '    <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">'
     '        <div class="status-badge">'
@@ -923,7 +923,7 @@ if not st.session_state.messages:
         st.markdown("""
         <div style="text-align: center; padding: 3rem 2rem;">
             <div style="font-size: 3rem; margin-bottom: 1rem;">🧭</div>
-            <h3 style="color: #f1f5f9; font-weight: 600; margin-bottom: 0.5rem;">Welcome to Compass AI</h3>
+            <h3 style="color: #f1f5f9; font-weight: 600; margin-bottom: 0.5rem;">Welcome to Tax Compass</h3>
             <p style="color: #94a3b8; max-width: 500px; margin: 0 auto; line-height: 1.6;">
                 Your Australian tax assistant powered by LangGraph & Claude.
                 Ask me about tax law, deductions, GST, trust documents, SMSF, or anything tax-related.
@@ -984,6 +984,7 @@ if "pending_message" in st.session_state:
                 "user_info": {},
                 "document_result": None,
                 "retrieved_context": "",
+                "sources": [],
             }
             
             full_response = ""
@@ -992,9 +993,18 @@ if "pending_message" in st.session_state:
             try:
                 # Use astream_events to get real-time tokens
                 async for event in compass_agent.astream_events(input_state, config, version="v2"):
-                    # Capture token streams from the LLM
-                    if event["event"] == "on_chat_model_stream":
-                        chunk = event["data"]["chunk"].content
+                    # Capture token streams from the LLM (only from reasoning_node)
+                    node_name = event.get("metadata", {}).get("langgraph_node", "")
+                    if event["event"] == "on_chat_model_stream" and node_name == "reasoning_node":
+                        raw = event["data"]["chunk"].content
+                        # Anthropic may return str or list of content blocks
+                        if isinstance(raw, list):
+                            chunk = "".join(
+                                block.get("text", "") if isinstance(block, dict) else str(block)
+                                for block in raw
+                            )
+                        else:
+                            chunk = raw or ""
                         if chunk:
                             full_response += chunk
                             message_placeholder.markdown(full_response + "▌")
@@ -1053,7 +1063,7 @@ if "pending_message" in st.session_state:
 # ──────────────────────────────────────────────
 # Chat input
 # ──────────────────────────────────────────────
-if prompt := st.chat_input("Ask Compass AI about Australian tax law..."):
+if prompt := st.chat_input("Ask Tax Compass about Australian tax law..."):
     # Add user message
     st.session_state.messages.append({"role": "user", "content": prompt})
 
@@ -1074,6 +1084,7 @@ if prompt := st.chat_input("Ask Compass AI about Australian tax law..."):
                 "user_info": {},
                 "document_result": None,
                 "retrieved_context": "",
+                "sources": [],
             }
             
             full_response = ""
@@ -1082,9 +1093,18 @@ if prompt := st.chat_input("Ask Compass AI about Australian tax law..."):
             try:
                 # Use astream_events to get real-time tokens
                 async for event in compass_agent.astream_events(input_state, config, version="v2"):
-                    # Capture token streams from the LLM
-                    if event["event"] == "on_chat_model_stream":
-                        chunk = event["data"]["chunk"].content
+                    # Capture token streams from the LLM (only from reasoning_node)
+                    node_name = event.get("metadata", {}).get("langgraph_node", "")
+                    if event["event"] == "on_chat_model_stream" and node_name == "reasoning_node":
+                        raw = event["data"]["chunk"].content
+                        # Anthropic may return str or list of content blocks
+                        if isinstance(raw, list):
+                            chunk = "".join(
+                                block.get("text", "") if isinstance(block, dict) else str(block)
+                                for block in raw
+                            )
+                        else:
+                            chunk = raw or ""
                         if chunk:
                             full_response += chunk
                             message_placeholder.markdown(full_response + "▌")

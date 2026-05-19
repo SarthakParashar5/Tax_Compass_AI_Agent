@@ -24,5 +24,8 @@ chroma_db/
 .DS_Store
 Thumbs.db
 
+# ── Docker image exports ──
+*.tar
+
 # ── Gemini / AI ──
 .gemini/

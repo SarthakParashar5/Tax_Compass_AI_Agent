@@ -4,10 +4,36 @@ Tax Compass — Retrieval Node (General RAG)
 General-purpose knowledge retrieval for queries that
 don't match a specific topic.  Searches the full
 authoritative knowledge base.
+
+CRAG Enhancement:
+When a ``refined_query`` exists in state (set by the
+query refiner node), retrieval uses the refined query
+instead of the raw user message for improved recall.
 """
 
 from loguru import logger
 from app.vectorstore.retriever import retrieve_relevant_context
+
+
+def _extract_query(state: dict) -> str:
+    """
+    Extract the query to use for retrieval.
+    Prefers refined_query (CRAG) over raw user message.
+    """
+    # ── Use refined query if available (CRAG retry path) ──
+    refined = state.get("refined_query", "")
+    if refined:
+        logger.info("🔄 Using CRAG-refined query for retrieval")
+        return refined
+
+    # ── Fall back to raw user message ──
+    messages = state.get("messages", [])
+    for msg in reversed(messages):
+        if hasattr(msg, "type") and msg.type == "human":
+            return msg.content
+        elif isinstance(msg, tuple) and msg[0] == "user":
+            return msg[1]
+    return ""
 
 
 def general_retrieval_node(state: dict) -> dict:
@@ -15,16 +41,7 @@ def general_retrieval_node(state: dict) -> dict:
     Retrieve relevant authoritative content from the
     entire knowledge base for general tax queries.
     """
-    messages = state.get("messages", [])
-
-    user_query = ""
-    for msg in reversed(messages):
-        if hasattr(msg, "type") and msg.type == "human":
-            user_query = msg.content
-            break
-        elif isinstance(msg, tuple) and msg[0] == "user":
-            user_query = msg[1]
-            break
+    user_query = _extract_query(state)
 
     if not user_query:
         logger.warning("⚠️  Retrieval node: no user message found")
@@ -44,16 +61,7 @@ def personal_tax_node(state: dict) -> dict:
     deductions, residency, CGT, offsets, Medicare levy,
     salary packaging, superannuation.
     """
-    messages = state.get("messages", [])
-
-    user_query = ""
-    for msg in reversed(messages):
-        if hasattr(msg, "type") and msg.type == "human":
-            user_query = msg.content
-            break
-        elif isinstance(msg, tuple) and msg[0] == "user":
-            user_query = msg[1]
-            break
+    user_query = _extract_query(state)
 
     logger.info("👤 Personal Tax mode — retrieving individual tax knowledge")
 
@@ -72,16 +80,7 @@ def business_tax_node(state: dict) -> dict:
     GST, Division 7A, PSI rules, FBT, entity obligations,
     small business concessions.
     """
-    messages = state.get("messages", [])
-
-    user_query = ""
-    for msg in reversed(messages):
-        if hasattr(msg, "type") and msg.type == "human":
-            user_query = msg.content
-            break
-        elif isinstance(msg, tuple) and msg[0] == "user":
-            user_query = msg[1]
-            break
+    user_query = _extract_query(state)
 
     logger.info("🏢 Business Tax mode — retrieving business/GST knowledge")
 
@@ -100,16 +99,7 @@ def tax_planning_node(state: dict) -> dict:
     distribution timing, entity comparison, income vs capital,
     loss utilization, CGT concessions, Part IVA.
     """
-    messages = state.get("messages", [])
-
-    user_query = ""
-    for msg in reversed(messages):
-        if hasattr(msg, "type") and msg.type == "human":
-            user_query = msg.content
-            break
-        elif isinstance(msg, tuple) and msg[0] == "user":
-            user_query = msg[1]
-            break
+    user_query = _extract_query(state)
 
     logger.info("📊 Tax Planning mode — retrieving planning/structuring knowledge")
 
@@ -120,4 +110,3 @@ def tax_planning_node(state: dict) -> dict:
     context, sources = retrieve_relevant_context(query=enriched_query, top_k=4)
 
     return {"retrieved_context": context, "sources": sources}
-
